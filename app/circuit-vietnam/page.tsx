@@ -72,7 +72,10 @@ export default async function CircuitsIndex() {
     {
     "@type": "CollectionPage",
     name: "Circuits au Vietnam",
-    url: site.url + TRIP_BASE,
+    /* `lien` : TRIP_BASE est un préfixe de chemin, pas une adresse. Sans lui
+       le JSON-LD déclarait /circuit-vietnam là où le canonical déclare
+       /circuit-vietnam/. */
+    url: site.url + lien(TRIP_BASE),
     isPartOf: { "@id": siteId(site.url) },
     breadcrumb: breadcrumb(site.url, [
       { name: "Accueil" },

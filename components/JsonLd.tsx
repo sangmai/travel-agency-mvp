@@ -1,4 +1,4 @@
-import { tripUrl, type Site, type Trip } from "@/lib/content";
+import { tripUrl, type Site, type Trip, lien } from "@/lib/content";
 
 /**
  * A single `@graph` whose `@id`s cross-reference each other: that is what makes
@@ -19,7 +19,12 @@ export function breadcrumb(url: string, trail: { name: string; path?: string }[]
       "@type": "ListItem",
       position: i + 1,
       name: t.name,
-      item: url + (t.path ?? ""),
+      /* `lien` et pas une concaténation brute : sans lui le fil d'Ariane
+         déclarait /blog là où le canonical déclare /blog/, et Google
+         récoltait l'adresse redirigeante dans le balisage même de la page.
+         Le fil de la racine devient aussi « …com/ », qui est la forme que
+         porte le canonical de l'accueil. */
+      item: url + lien(t.path ?? "/"),
     })),
   };
 }

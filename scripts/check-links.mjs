@@ -46,13 +46,43 @@ const aCorriger = (href) =>
   !/[#?]/.test(href) &&
   !/\.[a-z0-9]+$/i.test(href);
 
+/* Les href ne sont pas le seul endroit où le site donne des adresses à un
+   moteur. Le JSON-LD en donne aussi — fil d'Ariane, @id, url — et c'est par là
+   que la faute est revenue après avoir été corrigée sur les href : douze
+   adresses redirigeantes signalées par Search Console, dont « /blog » répété
+   sur les vingt-huit articles par le fil d'Ariane.
+
+   On balaie donc aussi les adresses absolues du domaine, où qu'elles soient
+   dans la page. Les ancres (#) et les fichiers (extension) sont écartés par la
+   même règle que les href. */
+const SITE = JSON.parse(
+  readFileSync(path.join(ROOT, "content", "site.json"), "utf8"),
+).url.replace(/\/$/, "");
+
 const fautes = new Map();
 for (const f of pages(OUT)) {
-  for (const m of readFileSync(f, "utf8").matchAll(/href="([^"]+)"/g)) {
-    if (!aCorriger(m[1])) continue;
-    const page = f.replace(OUT, "").replace(/\/index\.html$/, "/") || "/";
-    if (!fautes.has(m[1])) fautes.set(m[1], new Set());
-    fautes.get(m[1]).add(page);
+  const html = readFileSync(f, "utf8");
+  const page = f.replace(OUT, "").replace(/\/index\.html$/, "/") || "/";
+  const noter = (adresse) => {
+    if (!fautes.has(adresse)) fautes.set(adresse, new Set());
+    fautes.get(adresse).add(page);
+  };
+
+  for (const m of html.matchAll(/href="([^"]+)"/g)) {
+    if (aCorriger(m[1])) noter(m[1]);
+  }
+
+  /* Adresses absolues : on retire le domaine et on applique la même règle. */
+  /* La contre-oblique est exclue de la classe : le payload RSC de Next encode
+     les guillemets en \", et sans cette exclusion chaque adresse en ressort
+     suffixée d'une contre-oblique — ce qui lui fait aussi perdre son
+     extension, et un .jpg finit signalé comme une page. */
+  const abs = new RegExp(
+    SITE.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(/[^\"'\\s<>\\\\]*)",
+    "g",
+  );
+  for (const m of html.matchAll(abs)) {
+    if (aCorriger(m[1])) noter(`${SITE}${m[1]}`);
   }
 }
 
