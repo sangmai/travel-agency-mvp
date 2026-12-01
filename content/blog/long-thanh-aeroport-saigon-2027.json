@@ -4,8 +4,8 @@
   "description": "Plus de 90 % des vols internationaux de Hô Chi Minh-Ville basculent vers un nouvel aéroport d'ici fin octobre 2027. Il est à 43 km du centre, contre 8 pour l'ancien. Ce que cela change à une arrivée et à un départ.",
   "ogTitle": "Long Thanh : votre vol pour Saïgon change d'aéroport en 2027",
   "ogDescription": "43 km au lieu de 8, et une heure à une heure trente de route. Le transfert se fait par étapes pendant toute l'année 2027.",
-  "photo": "aeroport-hcmv",
-  "photoAlt": "Avion au roulage sur la piste de Tân Sơn Nhất, les tours de Hô Chi Minh-Ville en arrière-plan — cet aéroport est à huit kilomètres du centre, Long Thanh à quarante-trois",
+  "photo": "long-thanh",
+  "photoAlt": "Vue aérienne de l'aéroport de Long Thanh en fin de chantier, son terminal en forme de fleur de lotus et ses pistes, un an avant d'absorber l'essentiel des vols de Saïgon",
   "datePublished": "2026-12-01",
   "dateModified": "2026-12-01",
   "author": "",
@@ -27,7 +27,7 @@
             ],
             "lignes": [
               [
-                "Ouverture, 1ᵉʳ décembre 2026",
+                "Ouverture, 24 décembre 2026",
                 "Environ 19 % — une première vague de lignes"
               ],
               [
@@ -44,6 +44,9 @@
         },
         {
           "p": "Tân Sơn Nhất ne ferme pas. Il garde les vols intérieurs et une part du trafic régional. Mais pour un Paris–Saïgon en 2027, la probabilité d'atterrir à Long Thanh augmente de mois en mois, et elle devient très forte après octobre."
+        },
+        {
+          "p": "Un signe de la prudence ambiante, et il vous concerne directement : **trente-quatre compagnies étrangères ont demandé à repousser leur transfert à l'hiver 2027**, le temps de préparer leurs escales. C'est exactement la raison pour laquelle on ne peut pas répondre « Long Thanh » ou « Tân Sơn Nhất » dans l'absolu : la réponse dépend de votre compagnie et de votre mois."
         }
       ]
     },
@@ -65,6 +68,9 @@
         },
         {
           "p": "Autrement dit : en 2027, on rejoint Long Thanh en voiture. C'est le transfert que nous organisons de toute façon, et il est compris dans nos circuits — mais il devient une heure et demie au lieu de vingt minutes, et cela change le programme de la journée."
+        },
+        {
+          "photo": "aeroport-hcmv"
         }
       ]
     },
@@ -121,7 +127,7 @@
   "faq": [
     {
       "q": "Quand l'aéroport de Long Thanh remplace-t-il Tân Sơn Nhất ?",
-      "a": "Par étapes, pendant toute l'année 2027. L'ouverture a eu lieu le 1ᵉʳ décembre 2026 avec environ 19 % du trafic international de la région, la part monte à environ 55 % courant 2027, et dépasse 90 % à partir de fin octobre 2027. Tân Sơn Nhất ne ferme pas : il conserve les vols intérieurs et une partie du trafic régional. Ce sont des étapes annoncées, et le projet a déjà pris du retard une fois."
+      "a": "Par étapes, pendant toute l'année 2027. L'ouverture a eu lieu le 24 décembre 2026 avec environ 19 % du trafic international de la région, la part monte à environ 55 % courant 2027, et dépasse 90 % à partir de fin octobre 2027. Tân Sơn Nhất ne ferme pas : il conserve les vols intérieurs et une partie du trafic régional. Ce sont des étapes annoncées, et le projet a déjà pris du retard une fois."
     },
     {
       "q": "À quelle distance Long Thanh est-il du centre de Hô Chi Minh-Ville ?",

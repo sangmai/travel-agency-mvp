@@ -492,5 +492,18 @@
       1920
     ],
     "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoQAAoAA4BaJZwC7ADcZOxy/XXkgAD+TyYGllVPFr9bJPkqNvmJnE45+zdt0bkCEgCTYn793rDUkpmM+E6trkP58RqbwzvSdEemnOZ2XiAAAA=="
+  },
+  "long-thanh": {
+    "w": 2000,
+    "h": 1333,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoQAAsAA4BaJYgCdADcWm0ykAAAANtiOJRxoSCLfOWsa5AZCF4RuK5mIFlTuaXD19RF2NKPRXDYqBHATf0Xxv2JAAA="
   }
 }
