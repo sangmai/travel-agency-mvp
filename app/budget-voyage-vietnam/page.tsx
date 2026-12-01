@@ -168,6 +168,22 @@ export default async function BudgetPage() {
                 <span className="num" key="f">{p.fourchette}</span>,
                 p.detail,
               ])}
+              /* Le poste le plus cher du tableau est aussi le seul que nous ne
+                 vendons pas, donc celui sur lequel le lecteur décide seul.
+                 Search Console montre la page qui le traite à la position 13
+                 avec soixante et onze impressions : c'est la mieux placée du
+                 site, et rien ne pointait vers elle depuis ici. */
+              note={
+                <>
+                  Le premier poste est celui sur lequel vous avez le plus de
+                  prise, et il est exclu de nos devis&nbsp;:{" "}
+                  <a href={lien("/blog/vols-paris-vietnam")}>
+                    durées, compagnies, décalage horaire et billet
+                    multi-destinations
+                  </a>{" "}
+                  sont détaillés à part.
+                </>
+              }
             />
           </div>
         </section>

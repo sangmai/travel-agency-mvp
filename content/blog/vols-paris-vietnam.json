@@ -1,13 +1,13 @@
 {
   "slug": "vols-paris-vietnam",
   "title": "Vols Paris–Vietnam : ce qui change en 2027",
-  "description": "Deux compagnies seulement assurent le direct depuis Paris. Vietjet annonce son arrivée en 2027 avec des tarifs low-cost. Ce que cela vaut réellement, et le billet qu'il faut prendre dans tous les cas.",
+  "description": "Deux compagnies assurent le direct, vers deux aéroports seulement. Durées, décalage horaire, correspondances vers Da Nang et Phu Quoc, et le billet multi-destinations qui supprime un vol intérieur.",
   "ogTitle": "Vols Paris–Vietnam : ce qui change en 2027",
   "ogDescription": "Un troisième transporteur direct arrive. Avant de guetter le prix d'appel, il y a un choix de billet qui compte davantage.",
   "photo": "halong",
   "photoAlt": "Îlots calcaires de la baie d'Halong vus du ciel, un bateau isolé sur l'eau turquoise, au nord du Vietnam",
   "datePublished": "2026-11-23",
-  "dateModified": "2026-11-23",
+  "dateModified": "2026-12-01",
   "author": "",
   "chapo": "Un troisième transporteur direct s'annonce, mais ce n'est pas ce qui changera le plus votre voyage.",
   "lede": "**Aujourd'hui, deux compagnies seulement relient Paris au Vietnam sans escale : Vietnam Airlines et Air France.** Onze heures vingt jusqu'à Hanoï, douze heures vingt-cinq jusqu'à Hô Chi Minh-Ville, et un duopole qui tient les prix. Vietjet annonce son entrée sur la ligne en 2027, avec quatre à sept vols hebdomadaires sur les deux destinations et un modèle low-cost. C'est une bonne nouvelle, mais elle vient après une autre décision, bien plus déterminante pour un circuit : le type de billet que vous achetez.",
@@ -49,6 +49,58 @@
         {
           "citation": "Un billet moins cher qui fait rater la correspondance pour Hué n'est pas un billet moins cher.",
           "source": "Temps de trajet au Vietnam"
+        }
+      ]
+    },
+    {
+      "h2": "Les aéroports où l'on n'arrive pas directement",
+      "blocs": [
+        {
+          "p": "**Deux aéroports seulement reçoivent un vol depuis Paris : Hanoï et Hô Chi Minh-Ville.** Tous les autres se rejoignent par une correspondance, et c'est une contrainte d'itinéraire avant d'être une contrainte de billet."
+        },
+        {
+          "tableau": {
+            "legende": "Les cinq aéroports que les voyageurs demandent",
+            "colonnes": [
+              "Aéroport",
+              "Code",
+              "Depuis Paris"
+            ],
+            "lignes": [
+              [
+                "Hanoï — Nội Bài",
+                "HAN",
+                "Direct, environ 11 h 20"
+              ],
+              [
+                "Hô Chi Minh-Ville — Tân Sơn Nhất",
+                "SGN",
+                "Direct, environ 12 h 25"
+              ],
+              [
+                "Da Nang",
+                "DAD",
+                "Correspondance. Aucun direct depuis l'Europe"
+              ],
+              [
+                "Nha Trang — Cam Ranh",
+                "CXR",
+                "Correspondance"
+              ],
+              [
+                "Phu Quoc",
+                "PQC",
+                "Correspondance, mais voir la remarque ci-dessous"
+              ]
+            ],
+            "note": "Une correspondance intérieure ajoute deux à quatre heures porte à porte selon l'attente, et elle n'est pas protégée si elle a été achetée séparément du vol international."
+          }
+        },
+        {
+          "p": "Da Nang est le cas qui revient le plus souvent chez nous, pour une raison simple : c'est là que se trouve notre agence, et c'est la porte du Centre — Hué, le col des Nuages, Hoi An. Il n'existe aucun vol direct depuis l'Europe. On y arrive par Hanoï ou Saïgon, avec un vol intérieur d'un peu plus d'une heure, ou par une correspondance régionale."
+        },
+        {
+          "p": "Phu Quoc mérite une remarque à part, et elle peut changer un billet. L'île exempte de visa toutes les nationalités pendant trente jours **à condition d'y arriver directement depuis l'étranger** — une correspondance passant par la zone de transit international d'un autre aéroport vietnamien conserve le bénéfice, un vol intérieur ordinaire non. Le détail de cette règle, et le piège qu'elle contient, sont dans notre article sur [Phu Quoc](/blog/phu-quoc-apec-2027/)."
         }
       ]
     },
@@ -150,6 +202,22 @@
     {
       "q": "Vendez-vous les vols internationaux ?",
       "a": "Non. Ils sont explicitement exclus de nos circuits, qui commencent à votre arrivée à l'aéroport et s'achèvent à votre départ. Nous n'avons donc aucun intérêt commercial à vous orienter vers une compagnie plutôt qu'une autre, et c'est précisément pour cela que nous pouvons écrire cet article. En revanche nous calons toujours le programme sur vos horaires réels une fois les billets pris."
+    },
+    {
+      "q": "Combien de temps dure un vol Paris–Vietnam ?",
+      "a": "Environ onze heures vingt pour Paris–Hanoï et douze heures vingt-cinq pour Paris–Hô Chi Minh-Ville, en vol direct. Avec une escale par un hub du Golfe ou d'Asie, comptez quatre à huit heures de plus porte à porte selon la durée de la correspondance. Pour les autres villes — Da Nang, Nha Trang, Phu Quoc — il faut ajouter un vol intérieur d'un peu plus d'une heure, puisqu'aucune d'elles ne reçoit de vol direct depuis l'Europe."
+    },
+    {
+      "q": "Quel est le décalage horaire entre la France et le Vietnam ?",
+      "a": "Six heures en hiver et cinq heures en été, le Vietnam étant à UTC+7 toute l'année et ne pratiquant pas le changement d'heure. Le décalage joue en votre faveur à l'aller : on part le soir de Paris et on arrive dans la journée du lendemain, si bien qu'une arrivée matinale ne coûte presque pas de journée. Au retour c'est l'inverse, avec une nuit courte en avion et une arrivée en France dans la matinée — ne prévoyez rien le jour même."
+    },
+    {
+      "q": "Vietnam Airlines ou Air France : laquelle choisir ?",
+      "a": "Les deux appartiennent à la même alliance, SkyTeam, et opèrent la même liaison : à prestation égale, le choix se fait sur l'horaire et sur le prix du jour, pas sur la compagnie. Le critère qui compte davantage est ailleurs : si vous prenez un vol intérieur au Vietnam, achetez-le sur le même billet que le vol international quand c'est possible. Une correspondance achetée à part n'est pas protégée en cas de retard, et c'est ce qui coûte cher."
+    },
+    {
+      "q": "Peut-on voler directement de Paris à Da Nang ?",
+      "a": "Non, et aucune compagnie ne dessert Da Nang sans escale depuis l'Europe. On y arrive par Hanoï ou Hô Chi Minh-Ville avec un vol intérieur d'un peu plus d'une heure, ou par une correspondance régionale depuis un hub asiatique. C'est l'aéroport du Centre — Hué, le col des Nuages et Hoi An sont à portée de route — et c'est aussi là qu'est installée notre agence."
     }
   ]
 }

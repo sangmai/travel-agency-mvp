@@ -114,12 +114,33 @@ export default async function CircuitsIndex() {
           <div className="wrap wrap--wide">
             <Fil items={[{ label: "Accueil", href: "/" }, { label: "Circuits au Vietnam" }]} />
 
-            <h1 className="d1 list__h1">Nos circuits au Vietnam</h1>
+            {/* Le H1 portait « Nos circuits au Vietnam » quand le title de la
+                page porte déjà « sur mesure ». Search Console montrait alors
+                trente-cinq impressions réparties sur « voyage sur mesure
+                vietnam » et « circuit sur mesure vietnam », aux positions 38
+                et 36 : la requête est commerciale, la page qui doit y répondre
+                est celle-ci, et elle ne prononçait pas les mots. */}
+            <h1 className="d1 list__h1">Nos circuits au Vietnam, privés et sur mesure</h1>
             <p className="lede">
               Six itinéraires privés, de {span.short} à {span.long} jours, à
               partir de {euro(span.min)} par personne hors vols internationaux.
               Chacun est un point de départ : la durée, les étapes et la gamme
               d&apos;hébergement se réajustent sans frais jusqu&apos;au départ.
+            </p>
+            {/* Dit en toutes lettres ce que « sur mesure » recouvre ici, parce
+                que le terme est employé par tout le monde pour des choses très
+                différentes — du catalogue qu'on décale d'un jour au voyage
+                écrit à partir de rien. */}
+            <p className="lede">
+              Sur mesure veut dire ici&nbsp;: un itinéraire écrit pour vous, un
+              véhicule et un guide francophone qui ne servent que votre groupe,
+              et vos dates plutôt qu&apos;un départ fixe. Vous pouvez partir de
+              l&apos;un de ces six circuits ou d&apos;une page blanche&nbsp;:
+              c&apos;est le même travail, et{" "}
+              <a href={lien("/blog/voyage-sur-mesure-ou-circuit-organise")}>
+                nous expliquons ici à partir de quand cela vaut le coup
+              </a>{" "}
+              — à deux voyageurs, rarement en dessous.
             </p>
 
             <ul className="list__proof">
