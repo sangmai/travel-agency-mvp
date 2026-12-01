@@ -406,5 +406,53 @@
       "licence": "Pexels",
       "page": "https://www.pexels.com/photo/da-nang-city-name-at-beach-26550067/"
     }
+  },
+  "aeroport-hcmv": {
+    "file": "aeroport-hcmv.jpg",
+    "alt": "Avion au roulage sur une piste de Hô Chi Minh-Ville, les tours de la ville en arrière-plan",
+    "place": "Hô Chi Minh-Ville",
+    "lat": 10.82,
+    "credit": {
+      "title": "Commercial Airplane on Runway with Cityscape",
+      "author": "Tuan Vy Spotter",
+      "licence": "Pexels",
+      "page": "https://www.pexels.com/photo/commercial-airplane-on-runway-with-cityscape-32318712/"
+    }
+  },
+  "avion-noibai": {
+    "file": "avion-noibai.jpg",
+    "alt": "Boeing 787 de Vietnam Airlines au contact à l'aéroport de Nội Bài, à Hanoï, au crépuscule",
+    "place": "Hanoï",
+    "lat": 21.22,
+    "credit": {
+      "title": "Vietnam Airlines Jet at Noi Bai Airport During Twilight",
+      "author": "Go Journal",
+      "licence": "Pexels",
+      "page": "https://www.pexels.com/photo/vietnam-airlines-jet-at-noi-bai-airport-during-twilight-38064187/"
+    }
+  },
+  "tet-lion": {
+    "file": "tet-lion.jpg",
+    "alt": "Danse du lion dans une rue de Hanoï pendant les fêtes du Tết",
+    "place": "Hanoï",
+    "lat": 21.03,
+    "credit": {
+      "title": "Traditional Lion Dance during Tet Festival in Hanoi",
+      "author": "Simon Duc Nguyen",
+      "licence": "Pexels",
+      "page": "https://www.pexels.com/photo/traditional-lion-dance-during-tet-festival-in-hanoi-35156523/"
+    }
+  },
+  "metro-hanoi": {
+    "file": "metro-hanoi.jpg",
+    "alt": "Station aérienne du métro de Hanoï, rame à quai au-dessus de la végétation, en plein jour",
+    "place": "Hanoï",
+    "lat": 21.03,
+    "credit": {
+      "title": "Overground Metro Station in Hanoi, Vietnam",
+      "author": "Quang Viet Nguyen",
+      "licence": "Pexels",
+      "page": "https://www.pexels.com/photo/overground-metro-station-in-hanoi-vietnam-17703402/"
+    }
   }
 }

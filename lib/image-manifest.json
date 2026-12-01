@@ -440,5 +440,57 @@
       1920
     ],
     "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAQAgCdASoQAAsAA4BaJYgCdGuAAt8gZztwAP7g0V0OR5AH+osvHQe96E4EQQzkSl4yx1atJNhYJJVrkAAAAA=="
+  },
+  "aeroport-hcmv": {
+    "w": 2400,
+    "h": 1600,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAQCdASoQAAsAA4BaJYwAAlXoDCkAAP6OzO7GDIpeefR9Tbj5ZNzrM9CCcjAUTRDn1sfaPI2CuB9mIYF39qIAAAA="
+  },
+  "avion-noibai": {
+    "w": 2400,
+    "h": 1600,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQAAsAA4BaJZgCdAEPDX9N2LB8AADOJmBWmTTGKyWQRQxXLfnQn/biSeOaeFFqlkj1KywNdKJpWuRpUqwwzcK1ijwwMWYbtEU5Id6QuAA="
+  },
+  "tet-lion": {
+    "w": 2400,
+    "h": 1493,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAQCdASoQAAoAA4BaJYgCdACKSQReQAD+5GFQlhLzuBzNVbefwagXlj8aoJt+BRfguiIh99NIe74Ei3zeHEJteJZTL8MgpNpUjcg0WdZxGPEbD8AkWLTIAAA="
+  },
+  "metro-hanoi": {
+    "w": 2400,
+    "h": 1450,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoQAAoAA4BaJZwC7ADcZOxy/XXkgAD+TyYGllVPFr9bJPkqNvmJnE45+zdt0bkCEgCTYn793rDUkpmM+E6trkP58RqbwzvSdEemnOZ2XiAAAA=="
   }
 }
