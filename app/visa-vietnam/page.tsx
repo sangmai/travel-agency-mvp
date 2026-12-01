@@ -174,6 +174,30 @@ export default async function Visa() {
                   nous relisons votre dossier avant envoi si vous le souhaitez.
                 </p>
               </article>
+              {/* Ajouté quand la résolution a été votée, et formulé pour que
+                  la page reste juste si rien ne sort : ce qui est voté n'est
+                  pas ce qui s'applique au guichet, et c'est exactement la
+                  confusion que les articles de presse ont créée. */}
+              <article className="guide__bloc">
+                <h3 className="d3">La réforme du 1ᵉʳ janvier 2027</h3>
+                <p>
+                  Une résolution adoptée fin 2026 prend effet le 1ᵉʳ janvier
+                  2027. Elle demande au gouvernement d&apos;élargir les
+                  exemptions de visa et d&apos;ouvrir des régimes
+                  expérimentaux pour les travailleurs à distance, les séjours
+                  médicaux et les longs séjours touristiques.
+                </p>
+                <p>
+                  Ce qu&apos;elle ne fait pas&nbsp;: changer quoi que ce soit
+                  au guichet. Une résolution fixe un cap, les textes
+                  d&apos;application fixent les règles, et ils n&apos;étaient
+                  pas parus à la dernière relecture de cette page. Pour un
+                  ressortissant français en 2027, la situation reste donc celle
+                  décrite plus haut — dispense de quarante-cinq jours, ou
+                  e-visa. Nous relisons cette page chaque trimestre, et la date
+                  de mise à jour figure en haut.
+                </p>
+              </article>
             </div>
           </div>
         </section>

@@ -89,6 +89,10 @@ import aPhuQuocApec from "@/content/blog/phu-quoc-apec-2027.json";
 import aQuyNhon from "@/content/blog/quy-nhon.json";
 import aSurMesure from "@/content/blog/voyage-sur-mesure-ou-circuit-organise.json";
 import aLuxeNord from "@/content/blog/luxe-vietnam-etapes-sans-cinq-etoiles.json";
+import a2027 from "@/content/blog/voyage-vietnam-2027-ce-qui-change.json";
+import aLongThanh from "@/content/blog/long-thanh-aeroport-saigon-2027.json";
+import aDates2027 from "@/content/blog/dates-voyage-vietnam-2027.json";
+import aMetro from "@/content/blog/metro-hanoi-saigon-voyageur.json";
 import aHaGiangSansMoto from "@/content/blog/ha-giang-sans-moto.json";
 import aEco from "@/content/blog/voyage-vietnam-eco-responsable.json";
 import aLaosCambodge from "@/content/blog/laos-ou-cambodge-avec-le-vietnam.json";
@@ -116,6 +120,10 @@ const GUIDES: Guide[] = [gQuandPartirAuVietnam, gBudgetVoyageVietnam, gVisaVietn
 /* Articles, newest first: the index shows them in that order and the sitemap
    reads their real modification date. */
 const ARTICLES: Article[] = [
+  a2027,
+  aLongThanh,
+  aDates2027,
+  aMetro,
   aHaGiangSansMoto,
   aEco,
   aLaosCambodge,

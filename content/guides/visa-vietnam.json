@@ -7,7 +7,7 @@
   "photo": "hanoi",
   "photoAlt": "Vieille ville de Hanoï",
   "datePublished": "2026-10-28",
-  "dateModified": "2026-11-06",
+  "dateModified": "2026-12-01",
   "author": "",
   "faq": [
     {
@@ -33,6 +33,14 @@
     {
       "q": "Les enfants ont-ils besoin de leur propre document ?",
       "a": "Oui. Chaque enfant, quel que soit son âge, doit avoir son passeport individuel valable six mois, et bénéficie de la même dispense de 45 jours. L'inscription d'un enfant sur le passeport d'un parent n'existe plus en France. Pour un mineur voyageant avec un seul parent, prévoyez en plus une autorisation de sortie du territoire et le livret de famille."
+    },
+    {
+      "q": "Le visa pour le Vietnam change-t-il en 2027 ?",
+      "a": "Une résolution adoptée fin 2026 entre en vigueur le 1ᵉʳ janvier 2027. Elle prévoit d'élargir les exemptions de visa et d'ouvrir des régimes expérimentaux pour les travailleurs à distance, les séjours médicaux et les longs séjours touristiques. Mais elle demande au gouvernement de prendre les textes d'application, et ceux-ci n'étaient pas parus à la dernière relecture de cette page : rien ne change au guichet. Pour un Français, la situation reste la dispense de quarante-cinq jours ou l'e-visa."
+    },
+    {
+      "q": "Phu Quoc est-elle vraiment sans visa ?",
+      "a": "Pour l'île seule, oui : toutes les nationalités y bénéficient d'une exemption de trente jours, à condition d'arriver directement de l'étranger ou par la zone de transit international d'un autre aéroport vietnamien. L'exemption ne vaut que pour Phu Quoc, ne se prolonge pas, et ne se transforme pas en visa sur place. Dès que l'itinéraire touche le continent, le régime général s'applique. C'est une règle d'île, pas une règle de pays."
     }
   ]
 }

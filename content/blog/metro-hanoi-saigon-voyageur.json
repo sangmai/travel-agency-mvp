@@ -1,0 +1,137 @@
+{
+  "slug": "metro-hanoi-saigon-voyageur",
+  "title": "Métro de Hanoï et de Saïgon : utile pour un voyageur ?",
+  "description": "Trois lignes ouvertes, aucune ne dessert le vieux quartier de Hanoï, le lac Hoan Kiem ni un aéroport. Ce qu'on peut en faire malgré tout, et ce qui change en 2027.",
+  "ogTitle": "Métro de Hanoï et de Saïgon : utile pour un voyageur ?",
+  "ogDescription": "La réponse honnête est « presque pas ». Il y a deux exceptions, et elles valent le détour.",
+  "photo": "hanoi-opera",
+  "photoAlt": "Façade de l'opéra de Hanoï, copie réduite du Palais Garnier achevée en 1911, dans un quartier qu'aucune ligne de métro ne dessert encore",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "author": "",
+  "chapo": "Trois lignes ouvertes, et presque aucune ne va où vont les voyageurs.",
+  "lede": "**La réponse courte est non, et il faut la donner avant la longue.** Hanoï a deux tronçons en service, Hô Chi Minh-Ville une ligne, et aucun ne dessert le vieux quartier de Hanoï, le lac Hoan Kiem, ni un aéroport. Ces métros ont été construits pour des habitants qui vont travailler, pas pour des visiteurs qui vont d'un site à l'autre. Cela dit, il existe deux usages où ils battent le taxi, et un troisième arrive en 2027. Les voici, sans enthousiasme excessif.",
+  "sections": [
+    {
+      "h2": "Ce qui roule aujourd'hui",
+      "blocs": [
+        {
+          "p": "**Trois tronçons en service dans deux villes, et c'est tout.**"
+        },
+        {
+          "tableau": {
+            "legende": "Les lignes ouvertes fin 2026",
+            "colonnes": [
+              "Ville",
+              "Ligne",
+              "Trajet",
+              "Ouverture"
+            ],
+            "lignes": [
+              [
+                "Hanoï",
+                "2A",
+                "Cát Linh → Yên Nghĩa (Hà Đông), 13 km, 12 stations",
+                "Novembre 2021"
+              ],
+              [
+                "Hanoï",
+                "3, section aérienne",
+                "Nhổn → Cầu Giấy, 8,5 km, 8 stations",
+                "Août 2024"
+              ],
+              [
+                "Hô Chi Minh-Ville",
+                "1",
+                "Bến Thành → Suối Tiên, 19,7 km",
+                "Décembre 2024"
+              ]
+            ],
+            "note": "Aucune de ces lignes ne rejoint un aéroport. À Hanoï, aucune n'atteint le vieux quartier ni le lac Hoan Kiem — les deux endroits où un visiteur passe l'essentiel de son temps."
+          }
+        },
+        {
+          "p": "C'est la phrase qui désamorce la plupart des questions qu'on nous pose : le métro de Hanoï ne va pas là où vous allez. La ligne 2A part de Cát Linh, près du Temple de la Littérature, et file vers le sud-ouest à travers des quartiers résidentiels. La ligne 3 dessert l'ouest. Le cœur touristique n'est sur ni l'une ni l'autre."
+        }
+      ]
+    },
+    {
+      "h2": "Les deux cas où il bat le taxi",
+      "blocs": [
+        {
+          "p": "**Et ce ne sont pas des cas de transport, ce sont des cas de curiosité.**"
+        },
+        {
+          "ul": [
+            "**La ligne 1 de Saïgon, entre Bến Thành et l'opéra.** Deux stations au cœur du district 1, climatisées, à l'heure, sans la circulation de surface. Sur ce tronçon précis, c'est plus rapide et plus confortable qu'un taxi aux heures de pointe, et cela coûte quelques milliers de dongs.",
+            "**La ligne 2A de Hanoï, pour le trajet lui-même.** Treize kilomètres en viaduc au-dessus de la ville, à hauteur des premiers étages : on voit les toits, les terrasses, les câbles, la vie des balcons. Ce n'est pas un transport, c'est une demi-heure d'observation pour l'équivalent de quelques centimes."
+          ]
+        },
+        {
+          "p": "Le second usage est le seul que nous proposons spontanément, et à un moment précis : un après-midi libre à Hanoï, quand il fait trop chaud pour marcher et qu'on a déjà fait le musée d'ethnographie. Ce n'est pas une excursion, c'est une bonne heure."
+        },
+        {
+          "p": "En dehors de ces deux cas, le taxi par application reste l'outil. Les montants, les pourboires d'usage et les moyens de paiement sont sur notre article [argent au Vietnam](/blog/argent-vietnam/)."
+        }
+      ]
+    },
+    {
+      "h2": "Ce qui change en 2027",
+      "blocs": [
+        {
+          "p": "**La section souterraine de la ligne 3 de Hanoï doit rejoindre la gare centrale, et c'est le premier tronçon qui servira vraiment à un voyageur.**"
+        },
+        {
+          "p": "Elle est annoncée pour 2027, avec une correspondance avec la ligne 2A à Cát Linh prévue en décembre de la même année. L'intérêt tient en un mot : **la gare**. C'est de là que partent les trains de nuit vers Hué et Da Nang, et y arriver sans traverser la ville en voiture avec les valises change une fin de journée."
+        },
+        {
+          "p": "Pourquoi nous programmons ce train plutôt qu'un vol intérieur sur certains circuits — gain d'une nuit d'hôtel et d'une demi-journée — est détaillé dans notre article [train de nuit ou avion](/blog/train-nuit-ou-avion-vietnam/)."
+        },
+        {
+          "p": "À Hô Chi Minh-Ville, la ligne 2 n'est pas attendue avant 2030. Et le projet de métro express entre les deux aéroports, Tân Sơn Nhất et le nouveau Long Thanh, en est au stade de l'étude : il ne roulera pas en 2027, ce qui a des conséquences pratiques décrites dans notre article sur [Long Thanh](/blog/long-thanh-aeroport-saigon-2027/)."
+        }
+      ]
+    },
+    {
+      "h2": "En pratique, si vous voulez essayer",
+      "blocs": [
+        {
+          "p": "**Rien à préparer, et c'est l'un des rares endroits du pays où tout est déjà simple.**"
+        },
+        {
+          "ol": [
+            "**Le billet s'achète au distributeur de la station**, à l'unité ou à la journée, en espèces ou par carte selon les stations. Les montants sont dérisoires au regard d'un budget de voyage.",
+            "**Les stations sont signalées en vietnamien et en anglais**, les annonces aussi. Le français n'y figure pas.",
+            "**Les heures de pointe sont celles de n'importe quelle ville** : 7 h – 8 h 30 et 17 h – 18 h 30. En dehors, les rames sont vides.",
+            "**Les grands bagages passent**, mais les tourniquets sont étroits. Avec deux valises de soute, prenez une voiture."
+          ]
+        },
+        {
+          "p": "Un mot enfin sur ce que ces lignes disent du pays, parce que c'est peut-être leur meilleur usage. Hanoï et Saïgon construisent leurs premiers kilomètres de métro au moment où elles atteignent huit et neuf millions d'habitants. Prendre la 2A au-dessus des toits, c'est voir une ville en train de changer d'échelle — et c'est un meilleur résumé du Vietnam contemporain que bien des musées."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Le métro de Hanoï est-il utile pour visiter la ville ?",
+      "a": "Presque pas. Les deux tronçons en service — la ligne 2A de Cát Linh à Yên Nghĩa et la section aérienne de la ligne 3 — ne desservent ni le vieux quartier, ni le lac Hoan Kiem, ni l'aéroport de Nội Bài, c'est-à-dire aucun des endroits où un visiteur passe son temps. Ils ont été construits pour les trajets domicile-travail. La ligne 2A vaut en revanche le trajet pour lui-même : treize kilomètres en viaduc à hauteur des premiers étages, pour quelques centimes."
+    },
+    {
+      "q": "Le métro de Hô Chi Minh-Ville va-t-il à l'aéroport ?",
+      "a": "Non. La ligne 1, ouverte en décembre 2024, relie Bến Thành à Suối Tiên sur 19,7 kilomètres et ne dessert pas Tân Sơn Nhất. La ligne 2 n'est pas attendue avant 2030, et le métro express envisagé entre Tân Sơn Nhất et le nouvel aéroport de Long Thanh en est au stade de l'étude : il ne roulera pas en 2027. Pour les aéroports, c'est la voiture."
+    },
+    {
+      "q": "Quelles lignes de métro sont ouvertes au Vietnam ?",
+      "a": "Trois tronçons dans deux villes. À Hanoï, la ligne 2A de Cát Linh à Yên Nghĩa depuis novembre 2021, treize kilomètres et douze stations, et la section aérienne de la ligne 3 de Nhổn à Cầu Giấy depuis août 2024, huit kilomètres et demi. À Hô Chi Minh-Ville, la ligne 1 de Bến Thành à Suối Tiên depuis décembre 2024. C'est tout ce qui roule à ce jour."
+    },
+    {
+      "q": "Qu'est-ce qui change pour le métro vietnamien en 2027 ?",
+      "a": "La section souterraine de la ligne 3 de Hanoï doit rejoindre la gare centrale, avec une correspondance avec la ligne 2A à Cát Linh annoncée pour décembre 2027. C'est le premier tronçon qui servira réellement à un voyageur : c'est de cette gare que partent les trains de nuit vers Hué et Da Nang, et y accéder sans traverser la ville en voiture avec les bagages change une fin de journée."
+    },
+    {
+      "q": "Comment acheter un ticket de métro au Vietnam ?",
+      "a": "Au distributeur de la station, à l'unité ou à la journée, en espèces ou par carte selon les stations. Les montants sont dérisoires au regard d'un budget de voyage. Les stations et les annonces sont en vietnamien et en anglais, pas en français. Les grands bagages passent mais les tourniquets sont étroits : avec deux valises de soute, prenez une voiture."
+    }
+  ]
+}
