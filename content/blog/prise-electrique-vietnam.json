@@ -1,0 +1,105 @@
+{
+  "slug": "prise-electrique-vietnam",
+  "title": "Prises et électricité au Vietnam : faut-il un adaptateur ?",
+  "description": "220 volts, 50 hertz, exactement comme en France : aucun transformateur nécessaire. Mais les prises sont de type A, C et F, et une fiche française à broche de terre n'entre pas partout.",
+  "ogTitle": "Prises et électricité au Vietnam : faut-il un adaptateur ?",
+  "ogDescription": "Même voltage qu'en France, donc pas de transformateur. Un adaptateur à trois euros règle le reste.",
+  "photo": "hanoi-matin",
+  "photoAlt": "Rue de Hanoï au petit matin, avec ses faisceaux de câbles électriques suspendus au-dessus des trottoirs",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "author": "",
+  "chapo": "Même voltage qu'en France. Un adaptateur à trois euros règle tout le reste.",
+  "lede": "**Le Vietnam est en 220 volts et 50 hertz, exactement comme la France : aucun transformateur n'est nécessaire, et tous vos appareils fonctionnent tels quels.** La seule question est celle de la forme des trous. Le pays utilise des prises de type A, C et F, et si un chargeur européen à deux broches rondes entre presque partout, une fiche française munie de sa broche de terre ne rentre pas dans une prise plate. Un adaptateur universel à quelques euros suffit — et beaucoup d'hôtels en prêtent.",
+  "sections": [
+    {
+      "h2": "Ce qu'il faut retenir en trois lignes",
+      "blocs": [
+        {
+          "ul": [
+            "**220 V, 50 Hz** — identique à la France. Pas de convertisseur, pas de transformateur, rien à acheter de ce côté.",
+            "**Prises de type A, C et F** — la plupart des prises modernes sont des modèles hybrides qui acceptent aussi bien les broches plates américaines que les broches rondes européennes.",
+            "**Un chargeur à deux broches rondes** (téléphone, ordinateur portable, appareil photo) entre directement dans l'immense majorité des prises du pays."
+          ]
+        },
+        {
+          "p": "Le seul cas qui coince est la **fiche française à broche de terre mâle** — celle des sèche-cheveux, fers à repasser ou chargeurs d'appareils plus lourds. Cette broche l'empêche d'entrer dans une prise plate ou dans un modèle à deux trous simples. C'est le seul motif réel d'emporter un adaptateur."
+        }
+      ]
+    },
+    {
+      "h2": "Ce que vous trouverez réellement",
+      "blocs": [
+        {
+          "tableau": {
+            "legende": "Selon où vous dormez",
+            "colonnes": [
+              "Lieu",
+              "Ce qu'on y trouve"
+            ],
+            "lignes": [
+              [
+                "Hôtels 3 à 5 étoiles",
+                "Prises hybrides universelles, souvent des ports USB intégrés au chevet. Rien à prévoir"
+              ],
+              [
+                "Maisons d'hôtes",
+                "Prises hybrides dans la plupart des cas, parfois une seule par chambre"
+              ],
+              [
+                "Chez l'habitant, montagne",
+                "Prises simples, parfois une seule pour la pièce commune. Une multiprise rend service"
+              ],
+              [
+                "Jonque en baie",
+                "Électricité coupée une partie de la nuit sur certains bateaux, le générateur s'arrêtant"
+              ],
+              [
+                "Train de nuit",
+                "Une prise par compartiment, parfois deux. À partager à quatre"
+              ]
+            ],
+            "note": "Les coupures de courant restent courantes en montagne et lors des orages. Elles durent de quelques minutes à quelques heures, et ne sont pas un signe de mauvaise adresse."
+          }
+        },
+        {
+          "p": "Deux conseils qui valent plus que l'adaptateur lui-même. **Une batterie externe** dispense de chercher une prise sur une journée de route, et c'est le vrai sujet dans les étapes de montagne — voir ce que recouvre [une nuit chez l'habitant](/blog/nuit-chez-l-habitant-vietnam/). Et **une petite multiprise européenne** transforme l'unique prise d'une chambre en quatre : c'est l'objet le plus utile du bagage, et il dispense d'acheter plusieurs adaptateurs."
+        }
+      ]
+    },
+    {
+      "h2": "Ce qu'il ne faut pas faire",
+      "blocs": [
+        {
+          "ol": [
+            "**Acheter un convertisseur de tension.** Inutile : le voltage est le même qu'en France. Les boutiques d'aéroport en vendent à des voyageurs qui n'en ont pas besoin.",
+            "**Compter sur l'adaptateur de l'hôtel.** Beaucoup en prêtent, aucun ne le garantit, et il n'y en a jamais assez le soir de l'arrivée d'un groupe.",
+            "**Brancher un appareil à forte puissance sur une installation ancienne.** Dans une maison d'hôtes de montagne, un sèche-cheveux de voyage fait parfois sauter le disjoncteur de la maison entière.",
+            "**Laisser charger sans surveillance pendant une coupure annoncée.** Les retours de courant brutaux existent, et c'est la seule situation où un appareil risque réellement quelque chose."
+          ]
+        },
+        {
+          "p": "Pour la connexion elle-même — carte SIM, eSIM et couverture réelle, y compris dans les zones où l'électricité est intermittente — tout est dans notre article [internet au Vietnam](/blog/internet-vietnam/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Faut-il un adaptateur pour le Vietnam depuis la France ?",
+      "a": "Pour un chargeur de téléphone ou d'ordinateur à deux broches rondes, non dans la majorité des cas : les prises vietnamiennes sont le plus souvent des modèles hybrides qui acceptent les broches plates comme les broches rondes. En revanche une fiche française munie de sa broche de terre mâle — sèche-cheveux, fer à repasser — n'entre pas dans une prise plate. Un adaptateur universel à quelques euros règle la question une fois pour toutes."
+    },
+    {
+      "q": "Quel voltage au Vietnam ? Faut-il un transformateur ?",
+      "a": "220 volts et 50 hertz, exactement comme en France. Aucun convertisseur ni transformateur n'est nécessaire, et tous vos appareils fonctionnent tels quels. C'est l'achat inutile le plus fréquent avant un départ : les boutiques d'aéroport vendent des convertisseurs de tension à des voyageurs qui n'en auront aucun usage."
+    },
+    {
+      "q": "Quel type de prise électrique au Vietnam ?",
+      "a": "Les types A, C et F coexistent. Le type A est la fiche plate à deux lames d'origine américaine, les types C et F les fiches rondes européennes. La plupart des prises modernes sont des modèles hybrides acceptant les deux, ce qui rend le pays plus simple que sa fiche technique ne le laisse croire. La France utilise le type E, avec sa broche de terre, qui est le seul cas problématique."
+    },
+    {
+      "q": "Y a-t-il des coupures de courant au Vietnam ?",
+      "a": "Oui, surtout en montagne et pendant les orages, de quelques minutes à quelques heures. Ce n'est pas un signe de mauvaise adresse mais une réalité du réseau dans les zones isolées. Deux objets règlent le problème : une batterie externe, indispensable sur les journées de route, et une petite multiprise européenne qui transforme l'unique prise d'une chambre en quatre — c'est l'accessoire le plus utile du bagage."
+    }
+  ]
+}
