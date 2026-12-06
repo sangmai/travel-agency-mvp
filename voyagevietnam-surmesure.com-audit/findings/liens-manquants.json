@@ -1,0 +1,569 @@
+{
+  "_avertissement": "Candidats classés par nombre de lieux communs. Le classement favorise mécaniquement le circuit le plus large (Nord-Centre-Sud) : il indique où chercher, il ne décide pas. Le choix du circuit et la phrase qui portera le lien sont éditoriaux.",
+  "articles": [
+    {
+      "article": "/blog/argent-vietnam/",
+      "lieux_cites": [
+        "Ha Giang",
+        "Hanoï",
+        "Hoi An",
+        "Hué",
+        "Pu Luong"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 3
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-en-famille/",
+          "lieux_communs": 3
+        }
+      ]
+    },
+    {
+      "article": "/blog/assurance-vietnam/",
+      "lieux_cites": [
+        "Con Dao",
+        "Hoi An",
+        "Phu Quoc",
+        "Pu Luong"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-collection-signature/",
+          "lieux_communs": 2
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 1
+        }
+      ]
+    },
+    {
+      "article": "/blog/dates-voyage-vietnam-2027/",
+      "lieux_cites": [
+        "Baie de Lan Ha",
+        "Con Dao",
+        "Da Nang",
+        "Hanoï",
+        "Hoi An",
+        "Hô Chi Minh-Ville"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-collection-signature/",
+          "lieux_communs": 6
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 5
+        }
+      ]
+    },
+    {
+      "article": "/blog/drone-vietnam-regles/",
+      "lieux_cites": [
+        "Cao Bang",
+        "Da Nang",
+        "Ha Giang",
+        "Hanoï",
+        "Hoi An",
+        "Hué"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 5
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-du-nord-au-sud/",
+          "lieux_communs": 5
+        }
+      ]
+    },
+    {
+      "article": "/blog/guide-vietnam/",
+      "lieux_cites": [
+        "Con Dao",
+        "Ha Giang",
+        "Hanoï",
+        "Hoi An",
+        "Hué",
+        "Phu Quoc"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-collection-signature/",
+          "lieux_communs": 4
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 3
+        }
+      ]
+    },
+    {
+      "article": "/blog/ha-giang-sans-moto/",
+      "lieux_cites": [
+        "Dong Van",
+        "Ha Giang",
+        "Hanoï",
+        "Pu Luong"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-authentique-hors-sentiers/",
+          "lieux_communs": 3
+        },
+        {
+          "circuit": "/circuit-vietnam/montagnes-et-baies-du-nord/",
+          "lieux_communs": 2
+        }
+      ]
+    },
+    {
+      "article": "/blog/internet-vietnam/",
+      "lieux_cites": [
+        "Baie de Lan Ha",
+        "Dong Van",
+        "Ha Giang",
+        "Hanoï",
+        "Hué",
+        "Phong Nha"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-authentique-hors-sentiers/",
+          "lieux_communs": 4
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 3
+        }
+      ]
+    },
+    {
+      "article": "/blog/itineraire-vietnam-trop-charge/",
+      "lieux_cites": [
+        "Ba Be",
+        "Baie d'Halong",
+        "Baie de Lan Ha",
+        "Cao Bang",
+        "Dong Van",
+        "Ha Giang"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-du-nord-au-sud/",
+          "lieux_communs": 6
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 5
+        }
+      ]
+    },
+    {
+      "article": "/blog/long-thanh-aeroport-saigon-2027/",
+      "lieux_cites": [
+        "Can Tho",
+        "Chau Doc",
+        "Da Nang",
+        "Hanoï",
+        "Hué",
+        "Hô Chi Minh-Ville"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 6
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-du-nord-au-sud/",
+          "lieux_communs": 5
+        }
+      ]
+    },
+    {
+      "article": "/blog/luxe-vietnam-etapes-sans-cinq-etoiles/",
+      "lieux_cites": [
+        "Ba Be",
+        "Baie de Lan Ha",
+        "Ban Gioc",
+        "Cao Bang",
+        "Con Dao",
+        "Da Nang"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-collection-signature/",
+          "lieux_communs": 7
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 6
+        }
+      ]
+    },
+    {
+      "article": "/blog/marches-ateliers-cuisine-vietnam/",
+      "lieux_cites": [
+        "Can Tho",
+        "Dong Van",
+        "Ha Giang",
+        "Hoi An",
+        "Hué",
+        "Hô Chi Minh-Ville"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 4
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-du-nord-au-sud/",
+          "lieux_communs": 4
+        }
+      ]
+    },
+    {
+      "article": "/blog/metro-hanoi-saigon-voyageur/",
+      "lieux_cites": [
+        "Da Nang",
+        "Hanoï",
+        "Hué",
+        "Hô Chi Minh-Ville"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 4
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-du-nord-au-sud/",
+          "lieux_communs": 4
+        }
+      ]
+    },
+    {
+      "article": "/blog/nuit-chez-l-habitant-vietnam/",
+      "lieux_cites": [
+        "Ba Be",
+        "Dong Van",
+        "Ha Giang",
+        "Mai Chau",
+        "Pu Luong"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-authentique-hors-sentiers/",
+          "lieux_communs": 3
+        },
+        {
+          "circuit": "/circuit-vietnam/montagnes-et-baies-du-nord/",
+          "lieux_communs": 2
+        }
+      ]
+    },
+    {
+      "article": "/blog/nuit-jonque-baie/",
+      "lieux_cites": [
+        "Baie de Lan Ha",
+        "Hanoï"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 2
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-en-famille/",
+          "lieux_communs": 2
+        }
+      ]
+    },
+    {
+      "article": "/blog/prise-electrique-vietnam/",
+      "lieux_cites": [],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 0
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-en-famille/",
+          "lieux_communs": 0
+        }
+      ]
+    },
+    {
+      "article": "/blog/prison-hoa-lo-hanoi/",
+      "lieux_cites": [
+        "Hanoï",
+        "Hué"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 2
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-en-famille/",
+          "lieux_communs": 2
+        }
+      ]
+    },
+    {
+      "article": "/blog/provinces-vietnam-fusion/",
+      "lieux_cites": [
+        "Ban Gioc",
+        "Cao Bang",
+        "Da Nang",
+        "Dong Van",
+        "Ha Giang",
+        "Hanoï"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-authentique-hors-sentiers/",
+          "lieux_communs": 5
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 4
+        }
+      ]
+    },
+    {
+      "article": "/blog/quand-partir-nord-vietnam/",
+      "lieux_cites": [
+        "Baie d'Halong",
+        "Baie de Lan Ha",
+        "Dong Van",
+        "Ha Giang",
+        "Hanoï",
+        "Hô Chi Minh-Ville"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-du-nord-au-sud/",
+          "lieux_communs": 4
+        },
+        {
+          "circuit": "/circuit-vietnam/montagnes-et-baies-du-nord/",
+          "lieux_communs": 4
+        }
+      ]
+    },
+    {
+      "article": "/blog/que-rapporter-de-hoi-an/",
+      "lieux_cites": [
+        "Hoi An"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 1
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-en-famille/",
+          "lieux_communs": 1
+        }
+      ]
+    },
+    {
+      "article": "/blog/quy-nhon/",
+      "lieux_cites": [
+        "Con Dao",
+        "Da Nang",
+        "Ha Giang",
+        "Hanoï",
+        "Hoi An",
+        "Hué"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-collection-signature/",
+          "lieux_communs": 6
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 5
+        }
+      ]
+    },
+    {
+      "article": "/blog/sante-vietnam/",
+      "lieux_cites": [
+        "Ha Giang",
+        "Hoi An"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 1
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-en-famille/",
+          "lieux_communs": 1
+        }
+      ]
+    },
+    {
+      "article": "/blog/son-doong-visiter/",
+      "lieux_cites": [
+        "Hanoï",
+        "Hué",
+        "Phong Nha"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 2
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-en-famille/",
+          "lieux_communs": 2
+        }
+      ]
+    },
+    {
+      "article": "/blog/temps-trajet-vietnam/",
+      "lieux_cites": [
+        "Baie de Lan Ha",
+        "Can Tho",
+        "Cao Bang",
+        "Chau Doc",
+        "Con Dao",
+        "Da Nang"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 8
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-du-nord-au-sud/",
+          "lieux_communs": 8
+        }
+      ]
+    },
+    {
+      "article": "/blog/tet-trung-thu/",
+      "lieux_cites": [
+        "Hanoï",
+        "Hoi An",
+        "Hô Chi Minh-Ville"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 3
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-du-nord-au-sud/",
+          "lieux_communs": 3
+        }
+      ]
+    },
+    {
+      "article": "/blog/train-nuit-ou-avion-vietnam/",
+      "lieux_cites": [
+        "Da Nang",
+        "Dong Van",
+        "Ha Giang",
+        "Hanoï",
+        "Hué",
+        "Hô Chi Minh-Ville"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 4
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-du-nord-au-sud/",
+          "lieux_communs": 4
+        }
+      ]
+    },
+    {
+      "article": "/blog/vegetarien-vegan-vietnam/",
+      "lieux_cites": [
+        "Da Nang",
+        "Hoi An",
+        "Hué"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 3
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-en-famille/",
+          "lieux_communs": 3
+        }
+      ]
+    },
+    {
+      "article": "/blog/vols-paris-vietnam/",
+      "lieux_cites": [
+        "Da Nang",
+        "Hanoï",
+        "Hoi An",
+        "Hué",
+        "Hô Chi Minh-Ville",
+        "Phu Quoc"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 5
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-du-nord-au-sud/",
+          "lieux_communs": 5
+        }
+      ]
+    },
+    {
+      "article": "/blog/voyage-vietnam-2027-ce-qui-change/",
+      "lieux_cites": [
+        "Da Nang",
+        "Hanoï",
+        "Hoi An",
+        "Hué",
+        "Hô Chi Minh-Ville",
+        "Phu Quoc"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 5
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-du-nord-au-sud/",
+          "lieux_communs": 5
+        }
+      ]
+    },
+    {
+      "article": "/blog/voyage-vietnam-eco-responsable/",
+      "lieux_cites": [
+        "Hanoï",
+        "Pu Luong"
+      ],
+      "candidats": [
+        {
+          "circuit": "/circuit-vietnam/montagnes-et-baies-du-nord/",
+          "lieux_communs": 2
+        },
+        {
+          "circuit": "/circuit-vietnam/vietnam-et-cambodge/",
+          "lieux_communs": 1
+        }
+      ]
+    }
+  ]
+}

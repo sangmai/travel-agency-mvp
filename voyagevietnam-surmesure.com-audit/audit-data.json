@@ -1,19 +1,18 @@
 {
   "summary": {
     "health_score": 90,
-    "business_type": "Local service / travel agency (referral brand + licensed operator)",
+    "business_type": "Travel agency (local service, Da Nang) — content-led",
     "top_findings": [
-      "All five critical findings from the 31 October audit are resolved: review markup, cache lifetimes, identity, Search Console, image/logo.",
-      "CrUX still returns no data after four weeks — real traffic is below the eligibility threshold, and that is the actual bottleneck.",
-      "Mobile home-page performance regressed 93 -> 87, LCP 3.1s -> 3.5s, confirmed over three runs.",
-      "docs/google-business-profile.md contains the literal string 'undefined' four times, in a document meant to be pasted into a public Google listing.",
-      "The GetYourGuide widget is correctly click-to-load: zero third-party requests before the click, verified on production."
+      "33 réserves de longueur (9 titres > 60 c, 24 descriptions > 160 c) sur 68 pages, toutes sur le même lot d'articles de blog",
+      "Données terrain CrUX disponibles pour la première fois, et toutes au vert : LCP p75 736 ms, CLS 0,00, FCP 695 ms, TTFB 459 ms",
+      "Aucune mesure d'indexation : Search Console non branchée, angle mort inchangé depuis le 31 octobre",
+      "0 lien cassé et 0 JSON-LD invalide sur 69 pages parcourues",
+      "388 questions FAQPage pour 388 <details> rendus — balisage et page concordent"
     ],
     "quick_wins": [
-      "Fix the four 'undefined' values in the Google Business Profile sheet (scripts/make-gbp-sheet.mjs reads fields that moved into site.operator).",
-      "Add an og:image to /blog/.",
-      "Shorten two meta descriptions over 165 characters.",
-      "Query one resource of each type when checking cache headers — the repo crawler only reads the HTML document's header."
+      "Reprendre les 6 pires descriptions (210 à 224 c)",
+      "Rattacher au sitemap la page liée qui n'y figure pas",
+      "Ajouter un contrôle de longueur au prebuild pour fermer le sujet"
     ]
   },
   "categories": [
@@ -21,131 +20,97 @@
       "name": "Technical SEO",
       "score": 96,
       "what_works": [
-        "40 pages crawled, 0 broken internal links",
-        "Cache lifetimes correct per resource type: immutable year on fingerprinted assets, one day plus background revalidation on photos",
-        "www redirects 301 to apex",
-        "Search Console verified by DNS TXT",
-        "Six security and cache headers present, none missing"
+        "0 lien cassé sur 69 pages",
+        "Tous les en-têtes de sécurité présents",
+        "robots.txt avec Content-Signal",
+        "0 page hors domaine, 0 orpheline au sitemap"
       ],
       "findings": [
         {
-          "title": "The repo crawler reports only the HTML document's Cache-Control",
+          "title": "Une page liée mais absente du sitemap",
           "severity": "Low",
-          "description": "scripts/check-seo.py prints 'max-age=0, must-revalidate' regardless of how static assets are cached, which reads as an unfixed problem.",
-          "recommendation": "Query one resource of each type with curl -I; consider extending the script."
+          "description": "Le crawler en signale une : atteignable et indexable, mais hors plan du site.",
+          "recommendation": "La rattacher au sitemap."
         }
       ]
     },
     {
       "name": "Content Quality",
-      "score": 84,
+      "score": 86,
       "what_works": [
-        "40 pages, none under 300 words",
-        "New 1,500-word tool page",
-        "217 FAQ questions marked up and 217 <details> rendered — exact match",
-        "Identity resolved: brand and operator are separate entities, relationship stated in the header"
+        "40 → 68 pages",
+        "Dossiers chiffrés et sourcés",
+        "Angle éditorial tranché"
       ],
-      "findings": [
-        {
-          "title": "No named author on the guides",
-          "severity": "Medium",
-          "description": "author resolves to the organisation node, not a Person, so E-E-A-T's experience criterion has nothing to measure.",
-          "recommendation": "Name someone who has actually read and will stand behind the page; the JSON-LD switches to Person on its own."
-        }
-      ]
+      "findings": []
     },
     {
       "name": "On-Page SEO",
-      "score": 94,
+      "score": 82,
       "what_works": [
-        "Titles and descriptions within limits on 36 of 40 pages",
-        "Single h1, no skipped heading levels",
-        "Canonical consistent with URL"
+        "0 page sans H1 unique sur 68",
+        "0 description trop courte"
       ],
       "findings": [
         {
-          "title": "Four metadata reserves on forty pages",
-          "severity": "Low",
-          "description": "/blog/ has no og:image; two descriptions exceed 165 characters; /credits-photos/ is noindex so its short description is moot.",
-          "recommendation": "Fix the three that matter."
+          "title": "33 réserves de longueur sur 24 pages",
+          "severity": "High",
+          "description": "9 titres au-delà de 60 caractères (jusqu'à 79) et 24 descriptions au-delà de 160 (jusqu'à 224). Toutes sur le même lot d'articles ; aucune des cinq pages écrites avec mesure de longueur n'y figure.",
+          "recommendation": "Reprendre les 24 pages listées dans findings/longueurs.json, puis ajouter un contrôle de longueur au prebuild — sans quoi le défaut reviendra au prochain lot."
         }
       ]
     },
     {
       "name": "Schema / Structured Data",
-      "score": 92,
+      "score": 94,
       "what_works": [
-        "No Review nodes and no aggregateRating anywhere",
-        "Brand Organization and operator TravelAgency separated, linked by parentOrganization",
-        "Licence attributed to its holder via hasCredential",
-        "image and logo present on the brand node",
-        "All internal @id references resolve"
+        "0 bloc JSON-LD invalide",
+        "66 FAQPage, 66 BreadcrumbList, 38 BlogPosting, 6 TouristTrip",
+        "Une seule entité Organization / TravelAgency"
       ],
-      "findings": [
-        {
-          "title": "image and logo absent from the operator node",
-          "severity": "Low",
-          "description": "TravelAgency now describes Jasmin Travel's business, not the site's. Both fields are recommended for LocalBusiness.",
-          "recommendation": "Ask Jasmin for their own images, or leave empty. Do not fill it with a stock photo of Ha Long bay."
-        }
-      ]
+      "findings": []
     },
     {
       "name": "Performance (CWV)",
-      "score": 82,
+      "score": 95,
       "what_works": [
-        "Desktop 99 home / 100 planner",
-        "CLS 0 everywhere",
-        "TBT 3ms home, 8.5ms planner",
-        "Planner page scores 97 mobile despite carrying the site's only client component"
+        "LCP p75 736 ms (bon, 99,1 % des visites)",
+        "CLS p75 0,00 (bon)",
+        "FCP p75 695 ms",
+        "TTFB p75 459 ms"
       ],
       "findings": [
         {
-          "title": "Mobile home-page performance regressed",
-          "severity": "Medium",
-          "description": "86/88/88 over three runs with LCP stable at 3.49s, against 93 and 3.1s on 31 October. Measured contributors: 12KB render-blocking CSS costing 179ms, and a new third party — Cloudflare Web Analytics, 10.6KB, 11.6ms main thread. Together they do not account for 400ms; the rest is the hero image, with 509KB of images on the page against 0 on the planner page.",
-          "recommendation": "Do not optimise the hero until CrUX returns field data. Lab LCP is not real LCP."
-        },
-        {
-          "title": "CrUX still has no data after four weeks",
-          "severity": "High",
-          "description": "'Insufficient Chrome traffic volume for eligibility'. The previous plan said to revisit in 4-6 weeks; the answer is that traffic has not reached the threshold.",
-          "recommendation": "Treat traffic as the bottleneck, not speed. Watch Search Console impressions, now that the property is verified."
+          "title": "CrUX disponible au niveau de l'origine seulement",
+          "severity": "Info",
+          "description": "La page d'accueil et un article de blog renvoient des valeurs identiques : c'est le repli sur l'origine. Le nouveau gabarit de blog ne peut pas être isolé.",
+          "recommendation": "Remesurer dans quelques semaines, quand le volume par URL suffira."
         }
       ]
     },
     {
       "name": "AI Search Readiness",
-      "score": 84,
+      "score": 88,
       "what_works": [
-        "217 FAQ answers present in the HTML even when collapsed",
-        "55 tables — the format most reused in generative answers",
-        "Content-Signal header declares search=yes, ai-input=yes, ai-train=no",
-        "No robot-specific blocks; all pass through User-agent: *",
-        "llms.txt mentions the new tool page"
+        "388 questions FAQPage concordant avec 388 <details>",
+        "87 tableaux",
+        "Content-Signal déclaré dans robots.txt"
       ],
-      "findings": [
-        {
-          "title": "Brand presence is still nil",
-          "severity": "Medium",
-          "description": "No Wikipedia, Reddit, YouTube or LinkedIn presence. Brand mentions correlate with AI citation far more strongly than backlinks.",
-          "recommendation": "YouTube, then Reddit — participate rather than publish. No code fixes this."
-        }
-      ]
+      "findings": []
     },
     {
       "name": "Images",
       "score": 90,
       "what_works": [
-        "WebP, six widths, alt text on every image in main",
-        "Photos cached one day with a week of background revalidation"
+        "320 images sur 331 avec alt utile",
+        "Les 11 restantes sont un fond décoratif, alt vide à juste titre"
       ],
       "findings": [
         {
-          "title": "509KB of images on the home page",
-          "severity": "Medium",
-          "description": "Six image requests against zero on the planner page, which scores ten points higher on mobile.",
-          "recommendation": "Revisit once CrUX has field data; the loading strategy is already correct."
+          "title": "Cinq photos au-delà de 400 Ko",
+          "severity": "Low",
+          "description": "La plus lourde à 620 Ko (hue-1920.webp). Aucun effet mesurable sur le terrain.",
+          "recommendation": "Recompresser à l'occasion."
         }
       ]
     }
@@ -154,37 +119,32 @@
     "phases": [
       {
         "name": "Phase 1: Critical Fixes",
-        "timeframe": "This week",
+        "timeframe": "Week 1",
         "items": [
-          "Fix four 'undefined' values in docs/google-business-profile.md, and decide which legal name the Google listing should carry",
-          "Add og:image to /blog/ and shorten two meta descriptions"
+          "Reprendre les 24 pages de findings/longueurs.json",
+          "Ajouter un contrôle de longueur au prebuild"
         ]
       },
       {
-        "name": "Phase 2: The real subject",
-        "timeframe": "Ongoing",
+        "name": "Phase 2: High-Impact Improvements",
+        "timeframe": "Weeks 2-3",
         "items": [
-          "Treat traffic as the bottleneck: brand presence on YouTube, Reddit, LinkedIn",
-          "Watch Search Console impressions now the property is verified",
-          "Name a real author on the guides"
+          "Brancher un compte de service Google pour Search Console",
+          "Rattacher la page hors sitemap"
         ]
       },
       {
-        "name": "Phase 3: When CrUX speaks",
-        "timeframe": "6 weeks",
+        "name": "Phase 3: Content & Authority",
+        "timeframe": "Month 2",
         "items": [
-          "Retry CrUX; the day it returns data the site crossed a real threshold",
-          "Only then work the hero image weight",
-          "Ask Jasmin for operator images, or leave the fields empty"
+          "Remesurer CrUX par URL sur le gabarit de blog"
         ]
       },
       {
         "name": "Phase 4: Monitoring & Iteration",
         "timeframe": "Ongoing",
         "items": [
-          "Re-run check-seo.py after each deploy",
-          "Check one resource of each type when verifying cache headers",
-          "Quarterly guide review; move dateModified only when the text is reopened"
+          "Recompresser les cinq photos les plus lourdes"
         ]
       }
     ]

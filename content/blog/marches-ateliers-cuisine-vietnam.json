@@ -15,50 +15,110 @@
     {
       "h2": "La règle qui commande tout : l'heure",
       "blocs": [
-        { "p": "**Ce qui sépare une matinée de marché réussie d'une déception tient à deux heures de décalage.** Un marché vietnamien est d'abord un lieu de gros. Les restaurateurs et les revendeurs s'y approvisionnent avant l'aube ; ce qui reste à dix heures, ce sont les invendus et les étals à touristes." },
-        { "p": "Cai Rang, dans le delta du Mékong, est le cas le plus net. Le départ du quai se fait à 5 h 30, le marché de gros bat son plein entre 6 h et 7 h 30 — chaque barque hisse au bout d'une perche l'échantillon de ce qu'elle vend — et tout est fini à huit heures. Les photographies aériennes qui circulent ont été prises dans cette fenêtre de quatre-vingt-dix minutes." },
-        { "p": "D'où une conséquence que les brochures évitent : Can Tho est à 2 h 45 de route de Saigon, et non à une excursion d'une journée. Y aller et en revenir dans la journée, c'est partir à quatre heures du matin ou arriver après la fin. Une nuit sur place change l'excursion en voyage — [le détail des trajets est ici](/blog/temps-trajet-vietnam/)." },
-        { "photo": "mekong-barque" }
+        {
+          "p": "**Ce qui sépare une matinée de marché réussie d'une déception tient à deux heures de décalage.** Un marché vietnamien est d'abord un lieu de gros. Les restaurateurs et les revendeurs s'y approvisionnent avant l'aube ; ce qui reste à dix heures, ce sont les invendus et les étals à touristes."
+        },
+        {
+          "p": "Cai Rang, dans le delta du Mékong, est le cas le plus net. Le départ du quai se fait à 5 h 30, le marché de gros bat son plein entre 6 h et 7 h 30 — chaque barque hisse au bout d'une perche l'échantillon de ce qu'elle vend — et tout est fini à huit heures. Les photographies aériennes qui circulent ont été prises dans cette fenêtre de quatre-vingt-dix minutes."
+        },
+        {
+          "p": "D'où une conséquence que les brochures évitent : Can Tho est à 2 h 45 de route de Saigon, et non à une excursion d'une journée. Y aller et en revenir dans la journée, c'est partir à quatre heures du matin ou arriver après la fin. Une nuit sur place change l'excursion en voyage — [le détail des trajets est ici](/blog/temps-trajet-vietnam/)."
+        },
+        {
+          "photo": "mekong-barque"
+        }
       ]
     },
     {
       "h2": "Les marchés qui valent le réveil",
       "blocs": [
-        { "p": "Tous ne se valent pas, et certains que l'on cite partout sont devenus des galeries de souvenirs. Voici ceux où il se passe encore quelque chose, et à quelle condition." },
+        {
+          "p": "Tous ne se valent pas, et certains que l'on cite partout sont devenus des galeries de souvenirs. Voici ceux où il se passe encore quelque chose, et à quelle condition."
+        },
         {
           "tableau": {
             "legende": "Ce qu'il faut savoir avant d'y aller",
-            "colonnes": ["Marché", "Quand", "Ce qu'on y voit"],
+            "colonnes": [
+              "Marché",
+              "Quand",
+              "Ce qu'on y voit"
+            ],
             "lignes": [
-              ["Cai Rang, Can Tho", "Quai à 5 h 30, fini à 8 h", "Marché de gros flottant, à la perche"],
-              ["Dong Van, Ha Giang", "Le dimanche uniquement", "Marché ethnique de montagne"],
-              ["Meo Vac, Ha Giang", "Le dimanche", "Le même monde, avec les buffles"],
-              ["Hoi An", "Au petit matin", "Point de départ des cours de cuisine"],
-              ["Mai Chau", "Selon le jour", "Petit marché local, sans mise en scène"],
-              ["Ben Thanh, Saigon", "Toute la journée", "Souvenirs surtout. À voir sans illusion"],
-              ["Cho Lon, Saigon", "Toute la journée", "Le quartier chinois, beaucoup plus calme"]
+              [
+                "Cai Rang, Can Tho",
+                "Quai à 5 h 30, fini à 8 h",
+                "Marché de gros flottant, à la perche"
+              ],
+              [
+                "Dong Van, Ha Giang",
+                "Le dimanche uniquement",
+                "Marché ethnique de montagne"
+              ],
+              [
+                "Meo Vac, Ha Giang",
+                "Le dimanche",
+                "Le même monde, avec les buffles"
+              ],
+              [
+                "Hoi An",
+                "Au petit matin",
+                "Point de départ des cours de cuisine"
+              ],
+              [
+                "Mai Chau",
+                "Selon le jour",
+                "Petit marché local, sans mise en scène"
+              ],
+              [
+                "Ben Thanh, Saigon",
+                "Toute la journée",
+                "Souvenirs surtout. À voir sans illusion"
+              ],
+              [
+                "Cho Lon, Saigon",
+                "Toute la journée",
+                "Le quartier chinois, beaucoup plus calme"
+              ]
             ]
           }
         },
-        { "p": "Les deux marchés du dimanche de Ha Giang méritent qu'on construise l'itinéraire autour d'eux plutôt que l'inverse. Ce sont des marchés d'échange entre villages, pas des marchés d'approvisionnement urbain : on y vient à pied depuis les hameaux, on y vend un buffle, on y boit de l'alcool de maïs à neuf heures du matin. Passer un mardi au même endroit, c'est voir une place vide." },
-        { "p": "Ben Thanh, à l'inverse, est le marché le plus cité du pays et le moins intéressant pour qui vient pour la nourriture. Nous l'indiquons pour les derniers achats en fin de séjour, pas comme une expérience culinaire. Cho Lon, le quartier chinois, en donne beaucoup plus pour le même temps." }
+        {
+          "p": "Les deux marchés du dimanche de Ha Giang méritent qu'on construise l'itinéraire autour d'eux plutôt que l'inverse. Ce sont des marchés d'échange entre villages, pas des marchés d'approvisionnement urbain : on y vient à pied depuis les hameaux, on y vend un buffle, on y boit de l'alcool de maïs à neuf heures du matin. Passer un mardi au même endroit, c'est voir une place vide."
+        },
+        {
+          "p": "Ben Thanh, à l'inverse, est le marché le plus cité du pays et le moins intéressant pour qui vient pour la nourriture. Nous l'indiquons pour les derniers achats en fin de séjour, pas comme une expérience culinaire. Cho Lon, le quartier chinois, en donne beaucoup plus pour le même temps."
+        }
       ]
     },
     {
       "h2": "Un seul atelier suffit, et voici lequel",
       "blocs": [
-        { "p": "**C'est le conseil que personne ne donne, parce qu'il ne se vend pas.** Au-delà d'un cours de cuisine, le gain décroît très vite : le deuxième répète le premier avec d'autres plats, et ce qu'on retient d'un voyage culinaire tient davantage aux repas pris en chemin qu'aux ateliers." },
-        { "p": "Si vous n'en faites qu'un, faites-le à Hoi An. Le format habituel commence par le marché au petit matin avec le chef — c'est la partie qui compte —, puis une traversée en barque jusqu'au village maraîcher de Tra Que, et la cuisine proprement dite ensuite. Comptez 25 à 40 € par personne pour une demi-journée." },
-        { "p": "Ce qui fait la différence entre un bon et un mauvais atelier n'est pas le menu mais la proportion : un cours qui commence directement aux fourneaux vous vend une recette, un cours qui commence au marché vous apprend à lire un étal. Demandez cette précision avant de réserver, c'est la seule qui compte." },
-        { "p": "Hoi An propose d'autres ateliers, et deux tiennent la route pour des raisons différentes : la fabrication de lanternes en bambou et soie, qui occupe une après-midi et dont on repart avec la sienne, et l'essayage chez un tailleur, qui n'a rien de culinaire mais demande d'être lancé tôt dans le séjour pour laisser le temps des retouches." },
-        { "photo": "cuisine" }
+        {
+          "p": "**C'est le conseil que personne ne donne, parce qu'il ne se vend pas.** Au-delà d'un cours de cuisine, le gain décroît très vite : le deuxième répète le premier avec d'autres plats, et ce qu'on retient d'un voyage culinaire tient davantage aux repas pris en chemin qu'aux ateliers."
+        },
+        {
+          "p": "Si vous n'en faites qu'un, faites-le à Hoi An. Le format habituel commence par le marché au petit matin avec le chef — c'est la partie qui compte —, puis une traversée en barque jusqu'au village maraîcher de Tra Que, et la cuisine proprement dite ensuite. Comptez 25 à 40 € par personne pour une demi-journée."
+        },
+        {
+          "p": "Ce qui fait la différence entre un bon et un mauvais atelier n'est pas le menu mais la proportion : un cours qui commence directement aux fourneaux vous vend une recette, un cours qui commence au marché vous apprend à lire un étal. Demandez cette précision avant de réserver, c'est la seule qui compte."
+        },
+        {
+          "p": "Hoi An propose d'autres ateliers, et deux tiennent la route pour des raisons différentes : la fabrication de lanternes en bambou et soie, qui occupe une après-midi et dont on repart avec la sienne, et l'essayage chez un tailleur, qui n'a rien de culinaire mais demande d'être lancé tôt dans le séjour pour laisser le temps des retouches."
+        },
+        {
+          "photo": "cuisine"
+        }
       ]
     },
     {
       "h2": "Manger dans la rue sans y laisser son voyage",
       "blocs": [
-        { "p": "**La cuisine de rue est sûre, à une condition, et le critère n'est pas celui qu'on croit.** Ce n'est pas la propreté apparente qui protège, c'est la rotation : là où les habitants font la queue, tout a été préparé dans la journée." },
-        { "p": "Les vrais risques sont ailleurs, et ils sont faciles à éviter :" },
+        {
+          "p": "**La cuisine de rue est sûre, à une condition, et le critère n'est pas celui qu'on croit.** Ce n'est pas la propreté apparente qui protège, c'est la rotation : là où les habitants font la queue, tout a été préparé dans la journée."
+        },
+        {
+          "p": "Les vrais risques sont ailleurs, et ils sont faciles à éviter :"
+        },
         {
           "ul": [
             "**Les buffets tièdes**, qui attendent depuis des heures à température ambiante.",
@@ -66,22 +126,34 @@
             "**Les crudités dans un établissement vide**, parce qu'elles y ont attendu."
           ]
         },
-        { "p": "Nos guides emmènent systématiquement les voyageurs manger dans la rue dès le premier soir, et c'est délibéré : le faire accompagné une fois lève l'hésitation pour tout le reste du séjour. [Notre page sur la cuisine](/vietnam-cuisine/) détaille les plats région par région et les prix réels." }
+        {
+          "p": "Nos guides emmènent systématiquement les voyageurs manger dans la rue dès le premier soir, et c'est délibéré : le faire accompagné une fois lève l'hésitation pour tout le reste du séjour. [Notre page sur la cuisine](/vietnam-cuisine/) détaille les plats région par région et les prix réels."
+        }
       ]
     },
     {
       "h2": "Trois régions, trois matinées différentes",
       "blocs": [
-        { "p": "Le pays n'a pas une cuisine mais trois, et les marchés le montrent mieux qu'un menu." },
-        { "p": "Au Nord, les étals sont sobres : herbes, bouillons, nouilles de riz fraîches, peu d'épices. En montagne, le marché devient social avant d'être commercial — on y monte pour se voir autant que pour acheter." },
-        { "p": "Au Centre, autour de Hué et Hoi An, l'héritage impérial se lit dans la minutie : petites portions, préparations nombreuses, piment franc. C'est aussi la région où les cours de cuisine sont les mieux organisés." },
-        { "p": "Au Sud, tout est plus sucré, plus métissé, et l'eau commande : les marchés se tiennent sur le fleuve, les barques se chargent à la lampe frontale avant l'aube, et le marché est fini à huit heures. C'est le seul endroit du pays où il faut se lever à quatre heures pour voir une journée commencer." }
+        {
+          "p": "Le pays n'a pas une cuisine mais trois, et les marchés le montrent mieux qu'un menu."
+        },
+        {
+          "p": "Au Nord, les étals sont sobres : herbes, bouillons, nouilles de riz fraîches, peu d'épices. En montagne, le marché devient social avant d'être commercial — on y monte pour se voir autant que pour acheter."
+        },
+        {
+          "p": "Au Centre, autour de Hué et Hoi An, l'héritage impérial se lit dans la minutie : petites portions, préparations nombreuses, piment franc. C'est aussi la région où les cours de cuisine sont les mieux organisés."
+        },
+        {
+          "p": "Au Sud, tout est plus sucré, plus métissé, et l'eau commande : les marchés se tiennent sur le fleuve, les barques se chargent à la lampe frontale avant l'aube, et le marché est fini à huit heures. C'est le seul endroit du pays où il faut se lever à quatre heures pour voir une journée commencer."
+        }
       ]
     },
     {
       "h2": "Combien de temps y consacrer",
       "blocs": [
-        { "p": "**Une immersion culinaire honnête tient en trois rendez-vous sur quinze jours, pas en dix.**" },
+        {
+          "p": "**Une immersion culinaire honnête tient en trois rendez-vous sur quinze jours, pas en dix.**"
+        },
         {
           "ol": [
             "**Un marché de montagne**, si votre itinéraire passe un dimanche dans le Nord-Est. C'est le plus difficile à caler et le plus mémorable.",
@@ -89,7 +161,12 @@
             "**Un marché flottant du delta**, avec une nuit sur place la veille — sinon ne le mettez pas au programme."
           ]
         },
-        { "p": "Chacun de ces trois coûte une matinée, et deux d'entre eux imposent une contrainte de date ou d'étape. C'est exactement le genre d'arbitrage que l'on découvre trop tard : notre [outil d'itinéraire](/organiser-son-voyage-au-vietnam/) compte les nuits et les trajets de votre plan et vous dit ce qui dépasse, avant que vous ne réserviez quoi que ce soit." }
+        {
+          "p": "Chacun de ces trois coûte une matinée, et deux d'entre eux imposent une contrainte de date ou d'étape. C'est exactement le genre d'arbitrage que l'on découvre trop tard : notre [outil d'itinéraire](/organiser-son-voyage-au-vietnam/) compte les nuits et les trajets de votre plan et vous dit ce qui dépasse, avant que vous ne réserviez quoi que ce soit."
+        },
+        {
+          "p": "Le cours de Hoi An figure déjà au programme de notre circuit [en famille](/circuit-vietnam/vietnam-en-famille/), marché au petit matin compris : c'est la matinée que les enfants retiennent le mieux."
+        }
       ]
     }
   ],
