@@ -1,0 +1,130 @@
+{
+  "slug": "vietnam-apres-soixante-ans",
+  "title": "Le Vietnam après soixante ans : ce qui se prépare",
+  "description": "Le pays se visite très bien à soixante-dix ans. Ce qui se décide avant, c'est le nombre de marches, la longueur des routes et l'assurance — pas la destination.",
+  "ogTitle": "Voyager au Vietnam après soixante ans",
+  "ogDescription": "Marches, chaleur, longues routes, rapatriement : les cinq points qui décident d'un voyage réussi à partir de soixante ans.",
+  "photo": "hue",
+  "photoAlt": "Pavillon de bois à toit de tuiles orangées posé sur un lac, dans un jardin impérial de Hué",
+  "datePublished": "2026-12-07",
+  "dateModified": "2026-12-07",
+  "author": "",
+  "chapo": "La question n'est jamais l'âge. C'est le nombre de marches et la longueur des routes.",
+  "lede": "**Le Vietnam se visite très bien à soixante-dix ans, et nos voyageurs les plus âgés ne sont pas ceux qui rentrent le moins contents.** Mais le pays ne pardonne pas l'improvisation sur quatre points précis : les marches, la chaleur, les longues routes de montagne, et le rapatriement. Aucun n'interdit quoi que ce soit ; tous se décident avant de réserver, pas sur place.",
+  "sections": [
+    {
+      "h2": "Ce qui fatigue réellement, et ce n'est pas la marche",
+      "blocs": [
+        { "p": "**Ce n'est presque jamais la distance parcourue à pied qui épuise. C'est le nombre de fois où l'on refait sa valise.**" },
+        { "p": "Un itinéraire à sept étapes sur quinze jours impose six déménagements, c'est-à-dire six matins de chambre rendue à midi, de bagages en consigne et de route. Pour tout le monde c'est fatigant ; passé soixante ans, c'est ce qui décide si le voyage a été un plaisir ou une épreuve." },
+        { "p": "Le remède est connu et il ne coûte rien : moins d'étapes, plus de nuits dans chacune. Quatre étapes sur quinze jours laissent trois journées entières sur place par étape, le temps de trouver un café, de refaire un trajet qu'on a aimé, de ne rien faire un après-midi. Nous expliquons [dans quel ordre couper](/blog/itineraire-vietnam-trop-charge/) quand la liste est trop longue." },
+        { "p": "Le second facteur est le décalage horaire. Cinq ou six heures selon la saison, dans le sens le plus difficile — on part le soir et on arrive le lendemain matin. Prévoir une journée sans programme à l'arrivée n'est pas du luxe : c'est ce qui évite de passer les trois premiers jours à récupérer." }
+      ]
+    },
+    {
+      "h2": "Les sites où il y a des marches, et combien",
+      "blocs": [
+        { "p": "**C'est l'information qu'aucune brochure ne donne, et c'est celle qui permet de décider.** Le Vietnam impérial et bouddhique se construit en hauteur ; plusieurs sites majeurs se méritent par des escaliers de pierre, souvent sans rampe et glissants après la pluie." },
+        {
+          "tableau": {
+            "legende": "Ce que demande physiquement chaque étape courante",
+            "colonnes": ["Étape", "Effort réel", "Contournement"],
+            "lignes": [
+              ["Cité impériale de Hué", "Plat, mais très étendu", "Voiturette sur place, visite en deux fois"],
+              ["Tombeaux de Hué", "Escaliers, parfois raides", "Tu Duc est le plus accessible des trois"],
+              ["Vieille ville de Hoi An", "Plat, pavé irrégulier", "Aucun, et c'est l'étape la plus facile"],
+              ["Baie de Lan Ha, jonque", "Échelles de coupée, kayak optionnel", "Le kayak se refuse sans rien perdre"],
+              ["Ninh Binh, grottes en barque", "Assis tout du long", "Rien à contourner"],
+              ["Ninh Binh, Hang Mua", "Près de 500 marches", "Se saute : la barque donne le même paysage"],
+              ["Marbre, Da Nang", "Escaliers nombreux", "Ascenseur jusqu'au premier niveau"],
+              ["My Son", "Plat, chaud, peu d'ombre", "Y aller à l'ouverture"]
+            ]
+          }
+        },
+        { "p": "Un mot sur Hang Mua, à Ninh Binh, parce que c'est le piège classique : la photographie qui circule est prise au sommet, et l'escalier compte près de cinq cents marches sans ombre. Le même paysage se voit depuis une barque, assis, pour une fraction de l'effort. Renoncer au sommet ne retire rien au Vietnam." },
+        { "photo": "ninhbinh" }
+      ]
+    },
+    {
+      "h2": "La chaleur, et pourquoi la saison compte plus ici",
+      "blocs": [
+        { "p": "**Un mois mal choisi se rattrape mal à soixante-dix ans.** Le Sud ne descend jamais sous 26 °C et le Centre dépasse régulièrement 35 °C en été : ce sont des conditions que l'on supporte différemment selon l'âge." },
+        { "p": "Les deux bonnes fenêtres sont septembre à novembre et mars à mai. Novembre et mars sont les plus confortables du lot : sec, lumineux, et la chaleur reste raisonnable sur les trois régions. Juillet et août sont à éviter si le choix existe — c'est la haute saison européenne, mais aussi la plus humide." },
+        { "p": "Le Nord ajoute sa particularité : c'est la seule région à connaître un vrai hiver, 15 °C à Hanoï et moins de 10 en montagne. Froid et humide se supportent mal aussi. [Le calendrier du Nord est détaillé ici](/blog/quand-partir-nord-vietnam/), et [celui des trois régions là](/quand-partir-au-vietnam/)." },
+        { "p": "Règle pratique pour organiser les journées, quel que soit le mois : les visites qui exposent au soleil se font avant dix heures, et l'après-midi se passe à l'ombre ou à l'intérieur. C'est exactement ainsi que les Vietnamiens organisent leur journée." }
+      ]
+    },
+    {
+      "h2": "Les longues routes, et celles qu'il faut écarter",
+      "blocs": [
+        { "p": "**Certaines étapes ne se négocient pas : elles demandent des heures de route de montagne, et aucun confort de véhicule ne les raccourcit.**" },
+        {
+          "tableau": {
+            "colonnes": ["Trajet", "Durée", "Verdict"],
+            "lignes": [
+              ["Hanoï → Ninh Binh", "1 h 35", "Facile"],
+              ["Hanoï → baie de Lan Ha", "3 h 15", "Correct, une pause"],
+              ["Hué → Da Nang par le col", "3 h 30", "Belle route, arrêts fréquents"],
+              ["Hanoï → Sapa", "5 h 30", "Long, à éviter en aller-retour"],
+              ["Ha Giang → Dong Van", "5 h 30", "Route de montagne, virages"],
+              ["Dong Van → Cao Bang", "8 h", "À écarter"]
+            ],
+            "note": "Durées de porte à porte, hors arrêts. Le détail et les sources sont dans notre page sur les temps de trajet."
+          }
+        },
+        { "p": "Les boucles du Nord-Est — Ha Giang, Dong Van, Cao Bang — sont magnifiques et exigeantes : virages serrés sur plusieurs heures, routes qui montent, peu d'arrêts possibles. Nous ne les déconseillons pas par principe, mais il faut savoir ce qu'on achète. Qui a le mal des transports ou le dos fragile sera mieux ailleurs." },
+        { "p": "À l'inverse, le train de nuit Hanoï–Hué est souvent le meilleur choix après soixante ans : on dîne à Hanoï, on dort en cabine, on prend le petit-déjeuner à Hué, et aucune journée n'a été consommée. [Le calcul complet est ici](/blog/train-nuit-ou-avion-vietnam/)." }
+      ]
+    },
+    {
+      "h2": "L'assurance, et la question qu'il faut poser",
+      "blocs": [
+        { "p": "**C'est le seul point de cette page qui peut coûter très cher s'il est négligé, et la variable principale d'un contrat est l'âge bien avant la destination.**" },
+        { "p": "Deux choses à vérifier avant de souscrire, et elles ne figurent jamais en première page du contrat :" },
+        {
+          "ol": [
+            "**La limite d'âge.** Beaucoup de contrats cessent de couvrir, ou réduisent fortement leurs plafonds, à partir d'un certain âge. Le chiffre varie d'un assureur à l'autre ; il se lit dans les conditions générales, pas dans le dépliant.",
+            "**Les affections préexistantes.** C'est l'exclusion la plus fréquente et la plus lourde. Une pathologie connue et traitée peut être exclue du rapatriement, ce qui vide la garantie de son intérêt. Une déclaration en amont règle le sujet dans la plupart des cas."
+          ]
+        },
+        { "p": "Le poste qui compte n'est pas l'annulation mais le rapatriement sanitaire, et il devient très concret dès que l'étape s'éloigne d'un hôpital. [Nous détaillons les quatre garanties par ordre d'importance réelle ici](/blog/assurance-vietnam/)." },
+        { "p": "Une habitude utile sur place : la plupart des assureurs exigent leur accord avant toute hospitalisation non urgente. Appelez l'assistance avant d'aller en clinique, pas après." }
+      ]
+    },
+    {
+      "h2": "L'itinéraire que nous proposons le plus souvent",
+      "blocs": [
+        { "p": "**Quatre à cinq étapes, le train de nuit pour descendre, et le Centre comme cœur du séjour.**" },
+        { "p": "Notre circuit [du Nord au Sud](/circuit-vietnam/vietnam-du-nord-au-sud/) fonctionne bien dans ce cadre : quinze jours, Hanoï, Ninh Binh, la baie, Hué, Hoi An avec trois nuits, puis le Sud. Les deux longues distances s'y font en train de nuit et en avion, pas en voiture, et Hoi An — plat, piéton, trois nuits — tombe au moment du séjour où la fatigue commence à compter." },
+        { "p": "Ce que nous ajustons le plus souvent sur ce format : une nuit de plus à Hoi An, Hang Mua retiré du programme de Ninh Binh, et le col des Nuages fait en voiture avec arrêts plutôt qu'à la journée." },
+        { "p": "Si vous composez vous-même, notre [outil d'itinéraire](/organiser-son-voyage-au-vietnam/) compte les nuits et les trajets et signale ce qui dépasse. Il ne connaît pas votre forme ; il connaît les heures de route, ce qui est déjà la moitié de la question." }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Le Vietnam est-il adapté aux voyageurs de plus de soixante-dix ans ?",
+      "a": "Oui, à condition de construire l'itinéraire autour de deux contraintes : peu d'étapes, et pas de longue route de montagne. Ce qui fatigue n'est pas la marche mais le nombre de déménagements — quatre étapes sur quinze jours laissent trois journées pleines dans chacune. Les sites à escaliers ont presque tous un contournement."
+    },
+    {
+      "q": "Quelle est la meilleure saison pour partir au Vietnam après soixante ans ?",
+      "a": "Novembre ou mars. Ce sont les deux mois les plus confortables sur les trois régions : sec, lumineux, chaleur raisonnable. Évitez juillet et août, les plus humides, et sachez que le Nord connaît un vrai hiver — 15 °C à Hanoï, moins de 10 en montagne — qui se supporte mal aussi."
+    },
+    {
+      "q": "Quels sites du Vietnam demandent beaucoup de marches ?",
+      "a": "Hang Mua à Ninh Binh est le plus exigeant avec près de cinq cents marches sans ombre — et il se saute sans rien perdre, la barque donne le même paysage. Les tombeaux de Hué comportent des escaliers, Tu Duc étant le plus accessible des trois. La cité impériale est plate mais très étendue : une voiturette circule sur place. Hoi An et Ninh Binh en barque ne demandent aucun effort."
+    },
+    {
+      "q": "Faut-il une assurance spécifique après soixante ans ?",
+      "a": "Il faut surtout vérifier deux clauses que les dépliants ne mettent pas en avant : la limite d'âge du contrat, au-delà de laquelle les plafonds chutent ou la couverture cesse, et le traitement des affections préexistantes, qui est l'exclusion la plus fréquente. Une déclaration en amont règle généralement la seconde. Le poste qui compte est le rapatriement, pas l'annulation."
+    },
+    {
+      "q": "Le train de nuit est-il confortable pour un voyageur âgé ?",
+      "a": "La cabine à quatre couchettes molles est le standard correct : draps fournis, climatisation, porte qui ferme. La couchette supérieure se demande à éviter au moment de la réservation. Le train bouge et les arrêts de nuit réveillent — qui a le sommeil léger dormira mal — mais il évite une journée entière de route et une nuit d'hôtel."
+    },
+    {
+      "q": "Faut-il éviter les boucles du Nord-Est comme Ha Giang ?",
+      "a": "Pas par principe, mais en connaissance de cause. Ce sont cinq heures et demie de virages entre Ha Giang et Dong Van, puis huit heures entre Dong Van et Cao Bang, sur des routes de montagne avec peu d'arrêts possibles. Qui a le mal des transports ou le dos fragile trouvera mieux ailleurs — le Nord se visite aussi par Ninh Binh, la baie et Pu Luong, sans aucune de ces contraintes."
+    }
+  ]
+}

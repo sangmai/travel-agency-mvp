@@ -1,0 +1,108 @@
+{
+  "slug": "guide-michelin-vietnam",
+  "title": "Le guide Michelin au Vietnam : ce qu'il faut en retenir",
+  "description": "Onze étoiles, soixante-quatorze Bib Gourmand, trois villes. Ce que le guide change pour un voyageur — et pourquoi la partie utile n'est pas celle des étoiles.",
+  "ogTitle": "Guide Michelin Vietnam : les tables qui comptent",
+  "ogDescription": "Hanoï, Saïgon, Da Nang : 193 adresses retenues. La sélection utile en voyage n'est pas celle des étoiles, c'est celle des Bib Gourmand.",
+  "photo": "cuisine",
+  "photoAlt": "Bánh tráng nướng sur le gril : galette de riz garnie d'œuf, de ciboule et de crevettes séchées, cuisine de rue vietnamienne",
+  "datePublished": "2026-12-07",
+  "dateModified": "2026-12-07",
+  "author": "",
+  "chapo": "Onze étoiles dans trois villes, et soixante-quatorze adresses bien plus utiles.",
+  "lede": "**Le guide Michelin est arrivé au Vietnam en 2023, et sa quatrième édition retient 193 établissements dans trois villes seulement : Hanoï, Hô Chi Minh-Ville et Da Nang.** Onze d'entre eux ont une étoile. Pour un voyageur, ce ne sont pourtant pas les étoiles qui servent : ce sont les soixante-quatorze Bib Gourmand, qui distinguent la bonne cuisine à prix accessible — c'est-à-dire exactement ce qu'on vient chercher au Vietnam.",
+  "sections": [
+    {
+      "h2": "Ce que contient la sélection 2026",
+      "blocs": [
+        { "p": "**Quatrième année du guide au Vietnam, et la première à atteindre les deux chiffres en étoiles.**" },
+        {
+          "tableau": {
+            "legende": "Sélection Michelin Vietnam 2026",
+            "colonnes": ["Distinction", "Nombre", "Ce que cela signifie"],
+            "lignes": [
+              ["Une étoile", "11", "Six à Saïgon, quatre à Hanoï, une à Da Nang"],
+              ["Bib Gourmand", "74", "25 Hanoï, 26 Saïgon, 23 Da Nang"],
+              ["Étoile verte", "3", "Distinction gastronomie durable"],
+              ["Sélectionné", "110", "Retenu par les inspecteurs, sans distinction"],
+              ["Total", "193", "Sur trois villes"]
+            ],
+            "note": "Source : guide.michelin.com, sélection Vietnam 2026. Le décompte des Bib Gourmand varie selon les reprises de presse entre 72 et 74 ; le détail par ville, lui, donne 74."
+          }
+        },
+        { "p": "Aucune étoile au-delà de ces trois villes. Hué, Hoi An, Ninh Binh, le delta du Mékong : rien. Ce n'est pas un jugement sur leur cuisine, c'est que les inspecteurs n'y vont pas — le guide couvre un périmètre, pas un pays." },
+        { "p": "C'est la première chose à comprendre avant de s'en servir en voyage : une absence du guide ne dit rien. Hoi An n'a pas une seule adresse distinguée et reste l'une des meilleures étapes culinaires du pays." }
+      ]
+    },
+    {
+      "h2": "Pourquoi les Bib Gourmand sont la partie utile",
+      "blocs": [
+        { "p": "**Le Bib Gourmand distingue une bonne table à prix contenu, et c'est la catégorie qui correspond à la cuisine vietnamienne.**" },
+        { "p": "Les onze étoilés sont, pour l'essentiel, des restaurants de haute cuisine — souvent une lecture contemporaine du répertoire vietnamien, parfois une table internationale. Ils valent ce qu'ils valent, mais ils ne sont pas la raison pour laquelle on mange bien au Vietnam." },
+        { "p": "Les soixante-quatorze Bib Gourmand, eux, recensent des maisons de quartier, des spécialistes d'un seul plat, des échoppes tenues depuis deux générations. C'est exactement la cuisine dont nous parlons dans [notre page sur la cuisine vietnamienne](/vietnam-cuisine/) : un bouillon fait le matin, une carte de quatre lignes, et le prix d'un sandwich en France." },
+        { "p": "Un signal qui mérite d'être noté : Da Nang compte vingt-trois Bib Gourmand, presque autant que Hanoï et Saïgon, pour une ville bien plus petite. C'est la confirmation de ce que l'on constate sur le terrain — la côte centrale se mange très bien, et elle est la moins citée des trois." },
+        { "photo": "danang-ville" }
+      ]
+    },
+    {
+      "h2": "Comment s'en servir sans que cela déforme le voyage",
+      "blocs": [
+        { "p": "**Le risque est connu et il n'est pas théorique : courir après une liste transforme un voyage en parcours de validation.**" },
+        { "p": "Un étoilé demande une réservation, souvent plusieurs semaines à l'avance, et une soirée entière. Sur un séjour de quinze jours qui compte déjà ses nuits, c'est un arbitrage réel — [et nos itinéraires sont déjà serrés](/blog/itineraire-vietnam-trop-charge/)." },
+        { "p": "Ce que nous conseillons, et nous nous l'appliquons :" },
+        {
+          "ul": [
+            "**Un étoilé au maximum sur le séjour**, et de préférence le dernier soir, quand on a de quoi comparer.",
+            "**Les Bib Gourmand comme filet, pas comme programme.** Les consulter le jour même, pour la ville où l'on se trouve, plutôt que construire les étapes autour.",
+            "**Ne rien changer à l'itinéraire pour une adresse.** Aucune table ne justifie une nuit de plus dans une ville qu'on n'avait pas prévue.",
+            "**Se souvenir que le guide s'arrête à trois villes.** Les meilleures assiettes de notre expérience sont à Hué et à Hoi An, qui n'y figurent pas."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Ce que le guide ne dit pas, et qui compte autant",
+      "blocs": [
+        { "p": "**La règle qui protège vraiment au Vietnam n'est pas dans le guide : c'est la rotation.**" },
+        { "p": "Une échoppe où les habitants font la queue prépare tout dans la journée. Ce critère vaut pour les milliers d'adresses que Michelin ne visitera jamais, et il est plus fiable qu'une distinction pour décider où s'asseoir à midi dans une rue inconnue." },
+        { "p": "L'autre chose que le guide ne couvre pas, c'est l'heure. Beaucoup des meilleures tables vietnamiennes servent un seul plat, à un seul moment de la journée, et ferment quand le bouillon est fini. Un bún bò se mange le matin à Hué ; y aller à vingt heures, c'est trouver une salle vide — [la même logique que pour les marchés](/blog/marches-ateliers-cuisine-vietnam/)." },
+        { "p": "Pour les voyageurs de nos circuits, c'est ce que font les guides dès le premier soir : emmener manger dans la rue, une fois, accompagné. Cela lève l'hésitation pour tout le reste du séjour, et aucune liste ne remplace ça." }
+      ]
+    },
+    {
+      "h2": "Où les distinctions tombent dans un itinéraire",
+      "blocs": [
+        { "p": "**Les trois villes du guide sont, par chance, trois étapes que presque tous les itinéraires traversent.**" },
+        { "p": "Hanoï en ouverture, Da Nang au passage entre Hué et Hoi An, Saïgon à la fin : notre circuit [du Nord au Sud](/circuit-vietnam/vietnam-du-nord-au-sud/) passe par les trois sans détour. Il n'y a donc aucun arbitrage géographique à faire — seulement à décider si l'on consacre une soirée à une table, et laquelle." },
+        { "p": "Da Nang mérite une mention particulière : l'étape y est souvent traitée comme un simple point de passage entre Hué et Hoi An, alors que c'est la troisième ville du guide avec vingt-trois Bib Gourmand. Une nuit sur place plutôt qu'une traversée change la soirée." },
+        { "p": "Si vous composez votre itinéraire, notre [outil](/organiser-son-voyage-au-vietnam/) vous dira ce qu'une nuit supplémentaire à Da Nang coûte au reste du programme." }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Combien y a-t-il de restaurants étoilés Michelin au Vietnam ?",
+      "a": "Onze, tous à une étoile : six à Hô Chi Minh-Ville, quatre à Hanoï et un à Da Nang. C'est la première année que le pays atteint les deux chiffres, pour la quatrième édition du guide. La sélection complète compte 193 établissements, dont 74 Bib Gourmand et 110 simplement sélectionnés."
+    },
+    {
+      "q": "Quelles villes le guide Michelin couvre-t-il au Vietnam ?",
+      "a": "Trois seulement : Hanoï, Hô Chi Minh-Ville et Da Nang. Hué, Hoi An, Ninh Binh et le delta du Mékong n'y figurent pas, non parce qu'on y mange moins bien mais parce que les inspecteurs n'y vont pas. Une absence du guide ne dit rien de la qualité d'une table."
+    },
+    {
+      "q": "Qu'est-ce qu'un Bib Gourmand et pourquoi est-ce plus utile en voyage ?",
+      "a": "Le Bib Gourmand distingue une bonne cuisine à prix accessible. C'est la catégorie qui correspond à la cuisine vietnamienne : maisons de quartier, spécialistes d'un plat, échoppes tenues depuis deux générations. Il y en a 74 contre 11 étoilés, et elles coûtent une fraction du prix pour une expérience plus représentative du pays."
+    },
+    {
+      "q": "Faut-il réserver un restaurant étoilé au Vietnam ?",
+      "a": "Oui, souvent plusieurs semaines à l'avance, et cela occupe une soirée entière. Sur un séjour de quinze jours déjà serré, c'est un arbitrage réel. Notre conseil : un étoilé au maximum sur le séjour, de préférence le dernier soir, quand on a de quoi comparer."
+    },
+    {
+      "q": "Da Nang vaut-elle une étape pour sa cuisine ?",
+      "a": "Elle compte vingt-trois Bib Gourmand, presque autant que Hanoï et Saïgon pour une ville bien plus petite. C'est pourtant l'étape la plus souvent réduite à un point de passage entre Hué et Hoi An. Une nuit sur place plutôt qu'une traversée change réellement la soirée."
+    },
+    {
+      "q": "Comment choisir où manger quand une ville n'est pas dans le guide ?",
+      "a": "Par la rotation, pas par l'apparence : là où les habitants font la queue, tout a été préparé dans la journée. Et par l'heure : beaucoup des meilleures tables servent un seul plat à un seul moment, et ferment quand le bouillon est fini. Un bún bò se mange le matin à Hué."
+    }
+  ]
+}

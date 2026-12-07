@@ -1,0 +1,172 @@
+{
+  "slug": "voyager-seul-vietnam",
+  "title": "Voyager seul au Vietnam : ce que ça change vraiment",
+  "description": "L'un des pays les plus simples d'Asie à parcourir seul. Le vrai sujet n'est pas la sécurité : c'est le supplément solo et deux étapes à éviter.",
+  "ogTitle": "Voyager seul au Vietnam : le guide honnête",
+  "ogDescription": "Sécurité, budget, étapes où la solitude pèse : ce qu'un voyage en solo au Vietnam demande réellement.",
+  "photo": "hanoi-matin",
+  "photoAlt": "Marchande ambulante poussant son vélo chargé de fruits devant les devantures encore closes",
+  "datePublished": "2026-12-07",
+  "dateModified": "2026-12-07",
+  "author": "",
+  "chapo": "La question que l'on nous pose est la sécurité. Ce n'est pas la bonne.",
+  "lede": "**Le Vietnam est l'un des pays d'Asie les plus simples à parcourir seul, et ce n'est pas la sécurité qui pose problème.** Les deux vraies contraintes sont ailleurs : le supplément chambre individuelle, qui pèse plus lourd qu'on ne l'imagine, et deux ou trois étapes où être seul retire l'essentiel de ce qu'on est venu chercher. Voici ce qu'un départ en solo demande réellement de décider.",
+  "sections": [
+    {
+      "h2": "Ce qui n'est pas un problème",
+      "blocs": [
+        {
+          "p": "**Autant évacuer la question d'abord : le Vietnam se parcourt seul sans difficulté particulière.** C'est la première chose que l'on nous demande et c'est rarement celle qui mérite le temps de la conversation."
+        },
+        {
+          "p": "La délinquance qui touche les voyageurs est essentiellement opportuniste — un téléphone tenu à la main près d'une rue passante, un sac posé à côté d'une chaise. Les mêmes réflexes qu'à Barcelone ou Naples suffisent. Les arnaques existent et se jouent presque toutes sur le prix, pas sur la sécurité : un taxi sans compteur, un prix annoncé après la course, une excursion vendue trois fois son tarif."
+        },
+        {
+          "p": "La langue n'est pas un obstacle non plus. L'anglais est compris dans tout l'hôtellerie et la restauration touristique, et le traducteur du téléphone règle le reste — [la couverture 4G est meilleure qu'en bien des campagnes françaises](/blog/internet-vietnam/)."
+        },
+        {
+          "p": "Reste que « sans difficulté » ne veut pas dire « sans décision ». Les deux sections suivantes sont le vrai sujet."
+        }
+      ]
+    },
+    {
+      "h2": "Le supplément chambre individuelle, et son vrai montant",
+      "blocs": [
+        {
+          "p": "**C'est la contrainte qui surprend le plus, parce qu'elle ne porte pas sur une nuit mais sur toutes.**"
+        },
+        {
+          "p": "L'hôtellerie vietnamienne vend la chambre, pas le lit. Une chambre double occupée par une personne coûte à peu de chose près le prix d'une chambre double. Sur un circuit, nos prix sont affichés « par personne, base deux voyageurs en chambre double » : un voyageur seul paie donc l'écart sur chaque nuit du séjour."
+        },
+        {
+          "p": "Le même mécanisme joue sur tout ce qui se divise à deux. Le chauffeur privé, le guide francophone, le transfert d'aéroport : le coût est le même pour un ou deux passagers, mais il n'est plus partagé. C'est là que se creuse l'écart réel, bien plus que sur l'hébergement."
+        },
+        {
+          "tableau": {
+            "legende": "Ce qui change de prix, et ce qui n'en change pas",
+            "colonnes": [
+              "Poste",
+              "Seul",
+              "À deux"
+            ],
+            "lignes": [
+              [
+                "Chambre",
+                "Prix de la double",
+                "Le même, divisé par deux"
+              ],
+              [
+                "Chauffeur privé",
+                "Plein tarif",
+                "Le même, divisé par deux"
+              ],
+              [
+                "Guide francophone",
+                "Plein tarif",
+                "Le même, divisé par deux"
+              ],
+              [
+                "Croisière en jonque",
+                "Supplément cabine",
+                "Cabine double"
+              ],
+              [
+                "Vols intérieurs",
+                "Par personne",
+                "Par personne"
+              ],
+              [
+                "Repas, entrées de sites",
+                "Par personne",
+                "Par personne"
+              ]
+            ],
+            "note": "Nos tarifs affichés sont par personne sur une base de deux voyageurs ; le détail des postes est sur notre page budget."
+          }
+        },
+        {
+          "p": "La conséquence pratique est simple à formuler : un voyage en solo coûte sensiblement plus cher qu'une moitié de voyage à deux, et l'écart vient surtout des services privés. Qui veut contenir le budget a deux leviers — renoncer au chauffeur sur les segments que le train couvre, et accepter la cabine partagée en baie plutôt que la privative. Les [fourchettes par poste sont sur notre page budget](/budget-voyage-vietnam/)."
+        }
+      ]
+    },
+    {
+      "h2": "Les étapes où être seul retire quelque chose",
+      "blocs": [
+        {
+          "p": "**Trois moments du voyage sont conçus pour être partagés, et il vaut mieux le savoir avant de les programmer.**"
+        },
+        {
+          "p": "**La nuit en jonque.** Le format repose sur une poignée de cabines et des repas pris en commun ; sur un bateau de douze cabines, un voyageur seul se retrouve à table avec des couples et des familles. Beaucoup trouvent cela très bien — c'est même le meilleur endroit du voyage pour rencontrer quelqu'un. Mais la cabine individuelle se paie en supplément, et une jonque privatisée n'a aucun sens pour une personne. [Le choix du bateau se joue sur le nombre de cabines](/blog/nuit-jonque-baie/)."
+        },
+        {
+          "p": "**Les repas du soir.** C'est le point que personne ne mentionne et qui pèse le plus sur un long séjour. La cuisine vietnamienne se partage : une table de rue se commande à plusieurs plats pour plusieurs personnes, et dîner seul tous les soirs revient à passer à côté d'une partie du voyage. La parade existe et elle est bonne : les [cours de cuisine et les marchés du matin](/blog/marches-ateliers-cuisine-vietnam/) remettent du monde autour de la table."
+        },
+        {
+          "p": "**Les longues routes de montagne.** Cinq heures et demie entre Ha Giang et Dong Van, huit heures entre Dong Van et Cao Bang : ce sont les plus beaux trajets du pays et les plus silencieux quand on est seul à l'arrière. Un guide local change complètement ces journées, et c'est l'un des rares endroits où nous le recommandons sans réserve."
+        },
+        {
+          "photo": "trek"
+        }
+      ]
+    },
+    {
+      "h2": "Ce que le solo rend plus facile",
+      "blocs": [
+        {
+          "p": "**L'inverse est vrai aussi, et il serait malhonnête de ne pas le dire.**"
+        },
+        {
+          "ul": [
+            "**Les changements de dernière minute.** Rester une nuit de plus parce qu'un endroit plaît, sauter une étape parce que la pluie s'installe : à une personne, cela se décide en dix minutes.",
+            "**Les tables d'une place.** Dans une échoppe de rue pleine, une personne trouve toujours à s'asseoir. À quatre, il faut attendre.",
+            "**Le rythme.** Pas de compromis sur l'heure du lever, et c'est décisif pour tout ce qui se joue à l'aube — les marchés, les rizières, la baie avant les bateaux de la journée.",
+            "**La conversation.** Les Vietnamiens abordent plus volontiers une personne seule qu'un couple ou un groupe. C'est le bénéfice le moins mesurable et celui dont les voyageurs parlent le plus au retour."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Quel itinéraire quand on part seul",
+      "blocs": [
+        {
+          "p": "**Moins d'étapes et plus de nuits dans chacune : c'est la règle qui change le plus un voyage en solo.** Les déménagements coûtent davantage quand personne ne partage la logistique, et les étapes longues laissent le temps de se faire des habitudes dans un quartier."
+        },
+        {
+          "p": "Concrètement, une liste d'étapes qui tient à deux devient trop dense pour une personne. Si votre plan compte six ou sept étapes sur quinze jours, retirez-en une — [nous expliquons ici dans quel ordre couper](/blog/itineraire-vietnam-trop-charge/)."
+        },
+        {
+          "p": "Pour un premier voyage en solo, notre circuit [Montagnes et baies du Nord](/circuit-vietnam/montagnes-et-baies-du-nord/) est celui qui s'y prête le mieux : dix jours, cinq étapes, aucun vol intérieur, et des distances courtes qui évitent les longues journées de transport en silence."
+        },
+        {
+          "p": "Si vous composez vous-même, notre [outil d'itinéraire](/organiser-son-voyage-au-vietnam/) compte les nuits et les trajets et vous dit ce qui dépasse. Il ne connaît pas le supplément solo — c'est un calcul de temps, pas de prix — mais il évite de construire un plan qui ne tiendrait pas de toute façon."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Le Vietnam est-il sûr pour voyager seul ?",
+      "a": "Oui, y compris pour une femme seule. La délinquance qui touche les voyageurs est opportuniste — téléphone tenu en main près d'une rue passante, sac posé à côté d'une chaise — et les réflexes habituels suffisent. Les arnaques existent mais portent sur le prix : taxi sans compteur, tarif annoncé après la course, excursion vendue au triple. Rien qui justifie de renoncer à partir seul."
+    },
+    {
+      "q": "Combien coûte le supplément chambre individuelle au Vietnam ?",
+      "a": "L'hôtellerie vietnamienne vend la chambre, pas le lit : une double occupée par une personne coûte presque le prix d'une double. Mais le vrai écart vient des services privés — chauffeur, guide, transfert — dont le coût est identique à un ou deux passagers et n'est plus partagé. Un voyage en solo coûte donc nettement plus que la moitié d'un voyage à deux."
+    },
+    {
+      "q": "Faut-il un guide quand on voyage seul au Vietnam ?",
+      "a": "Pas partout, mais sur les longues routes de montagne, oui. Cinq heures et demie entre Ha Giang et Dong Van, huit entre Dong Van et Cao Bang : ce sont de très belles journées et de très longs silences quand on est seul à l'arrière. Sur les villes et Hoi An, en revanche, le guide n'apporte rien qu'on ne puisse faire à pied."
+    },
+    {
+      "q": "Peut-on faire une croisière en baie quand on voyage seul ?",
+      "a": "Oui, et c'est même le meilleur endroit du voyage pour rencontrer du monde : les repas se prennent en commun et les bateaux comptent une douzaine de cabines. Deux réserves : la cabine individuelle se paie en supplément, et une jonque privatisée n'a aucun intérêt pour une personne seule."
+    },
+    {
+      "q": "Combien d'étapes prévoir pour un voyage en solo ?",
+      "a": "Une de moins qu'à deux. Les déménagements pèsent plus lourd quand personne ne partage la logistique, et les étapes longues permettent de prendre des habitudes dans un quartier, ce qui compte davantage quand on voyage seul. Quatre à cinq étapes sur quinze jours est le bon format."
+    },
+    {
+      "q": "Est-il difficile de dîner seul au Vietnam ?",
+      "a": "Pratiquement non — il y a toujours une place dans une échoppe pleine, et une personne seule est servie sans attendre. Culturellement, c'est autre chose : la cuisine vietnamienne se commande à plusieurs plats pour plusieurs personnes, et dîner seul chaque soir fait passer à côté d'une partie du voyage. Un cours de cuisine ou une visite de marché remet du monde autour de la table."
+    }
+  ]
+}

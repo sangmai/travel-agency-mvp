@@ -1,0 +1,108 @@
+{
+  "slug": "cafe-vietnamien-ca-phe-muoi",
+  "title": "Le café vietnamien, et le café salé né à Hué",
+  "description": "Le cà phê muối a quinze ans, pas deux siècles. D'où il vient, pourquoi le sel marche, et ce qui vaut la peine d'être rapporté — ou pas.",
+  "ogTitle": "Café vietnamien : le cà phê muối et les autres",
+  "ogDescription": "Robusta, phin, lait concentré : pourquoi le café d'ici ne ressemble à aucun autre, et ce que le sel de Hué vient y faire.",
+  "photo": "hue-porte",
+  "photoAlt": "Porte ancienne aux céramiques incrustées, encadrée de grands arbres, dans l'enceinte impériale de Hué",
+  "datePublished": "2026-12-07",
+  "dateModified": "2026-12-07",
+  "author": "",
+  "chapo": "Une invention de 2010 que tout le monde prend pour une tradition.",
+  "lede": "**Le café salé de Hué a quinze ans.** On le présente volontiers comme une vieille recette impériale ; il a été créé en 2010 dans une petite adresse de la ville, pour une raison strictement technique — rendre buvable un robusta très amer. Le reste du café vietnamien obéit à la même logique : ce n'est pas une variante de l'espresso, c'est une boisson construite autour d'un grain que l'Europe n'utilise presque pas.",
+  "sections": [
+    {
+      "h2": "Pourquoi le café d'ici ne ressemble à aucun autre",
+      "blocs": [
+        { "p": "**Tout part du grain. Le Vietnam produit massivement du robusta, là où l'Europe boit surtout de l'arabica.**" },
+        { "p": "Le robusta contient davantage de caféine, moins de sucres, et donne une tasse nettement plus amère et plus corsée. Servi comme un espresso italien, il serait difficile à boire. Toute la culture caféière vietnamienne consiste à composer avec cette amertume plutôt qu'à la gommer." },
+        { "p": "D'où le phin, ce petit filtre en métal posé sur la tasse : l'eau traverse lentement, la boisson sort épaisse et concentrée, et l'attente fait partie du rituel. Et d'où le lait concentré sucré, qui n'est pas une facilité mais la réponse la plus directe à l'amertume — il était aussi, historiquement, plus facile à conserver que du lait frais sous ce climat." },
+        { "p": "Comprendre cela évite la déception classique : commander un café vietnamien en s'attendant à un allongé. Ce n'est pas la même boisson et elle ne cherche pas à l'être." }
+      ]
+    },
+    {
+      "h2": "Le cà phê muối : 2010, Hué, et une raison technique",
+      "blocs": [
+        { "p": "**L'histoire est courte et vérifiable, ce qui est rare pour une spécialité.**" },
+        { "p": "Le café salé a été créé en 2010 à Hué, dans une petite adresse tenue par Hồ Thị Thanh Hương et Trần Nguyễn Hữu Phong. L'intention n'avait rien de folklorique : équilibrer l'amertume du robusta par une crème légèrement salée, au lieu de la couvrir sous le sucre." },
+        { "p": "Le mécanisme est celui du caramel au beurre salé. Le sel ne rend pas la boisson salée — il atténue la perception de l'amertume et fait ressortir le sucré et la rondeur. C'est de la chimie du goût, pas une excentricité." },
+        { "p": "La construction se lit dans le verre, en trois couches : lait concentré sucré au fond, café du phin au milieu, crème fouettée légèrement salée au-dessus. On la remue avant de boire, ou on la laisse et chaque gorgée change." },
+        { "p": "La boisson est restée une affaire locale pendant plus de dix ans. Elle a été repérée par la presse internationale en 2023 et s'est répandue depuis dans tout le pays — Hanoï, Da Nang, Saïgon en servent partout, pendant que Hué continue de discuter de qui détient la recette d'origine." }
+      ]
+    },
+    {
+      "h2": "Les autres cafés qu'il faut avoir goûtés",
+      "blocs": [
+        { "p": "Le café salé est le plus récent. Trois autres méritent le détour, et chacun appartient à une ville." },
+        {
+          "tableau": {
+            "legende": "Ce qu'on commande, et où",
+            "colonnes": ["Nom", "Ce que c'est", "Où il est chez lui"],
+            "lignes": [
+              ["Cà phê sữa đá", "Café glacé au lait concentré", "Partout, le standard national"],
+              ["Cà phê đen đá", "Café glacé sans lait, très amer", "Partout"],
+              ["Cà phê trứng", "Café à l'œuf, crème de jaune battu", "Hanoï"],
+              ["Cà phê muối", "Café salé, crème légèrement salée", "Hué"],
+              ["Cà phê cốt dừa", "Café à la noix de coco glacée", "Saïgon et le Sud"],
+              ["Bạc xỉu", "Beaucoup de lait, peu de café", "Saïgon"]
+            ]
+          }
+        },
+        { "p": "Le café à l'œuf de Hanoï demande un mot : le jaune battu avec du lait concentré forme une mousse épaisse et tiède, servie sur le café. Cela ressemble davantage à un dessert qu'à une boisson, et c'est une invention des années 1940, née d'une pénurie de lait frais. Même logique que le café salé — une contrainte devenue une spécialité." },
+        { "p": "Le bạc xỉu mérite d'être connu pour une raison pratique : si le robusta est trop fort pour vous, c'est la commande qui règle le problème sans renoncer." }
+      ]
+    },
+    {
+      "h2": "En rapporter, et ce qui ne vaut pas la peine",
+      "blocs": [
+        { "p": "**Le café fait partie des rares choses qui voyagent bien dans une valise, à condition de choisir la bonne.**" },
+        {
+          "ul": [
+            "**Le café en grains ou moulu**, acheté chez un torréfacteur plutôt qu'en supermarché. Demandez moulu pour phin si vous repartez avec un filtre : la mouture est plus grossière que pour un espresso.",
+            "**Le phin lui-même.** Quelques euros, léger, incassable, et c'est l'ustensile sans lequel la préparation ne reproduit rien.",
+            "**Le lait concentré sucré** se trouve en France sans difficulté. Inutile d'en charger la valise."
+          ]
+        },
+        { "p": "Ce que nous déconseillons : les paquets « weasel coffee » ou café de civette vendus aux voyageurs. Le procédé authentique est marginal et cher ; ce qui se vend sous ce nom dans les boutiques à touristes n'a en général rien à voir, et le sujet pose par ailleurs une vraie question de traitement animal." },
+        { "p": "Pour le reste de ce qui tient dans une valise, [notre page sur Hoi An](/blog/que-rapporter-de-hoi-an/) détaille ce qui passe la douane et ce qui casse." }
+      ]
+    },
+    {
+      "h2": "Où le boire pendant le voyage",
+      "blocs": [
+        { "p": "**La bonne nouvelle est qu'il n'y a rien à programmer : le café est partout et coûte le prix d'une bouteille d'eau.**" },
+        { "p": "Hué est le seul arrêt qui se justifie en soi, parce que c'est là que le café salé est né et que la ville en a fait une affaire de fierté locale. Notre circuit [du Nord au Sud](/circuit-vietnam/vietnam-du-nord-au-sud/) y passe deux nuits, ce qui laisse largement le temps — et la ville s'explore bien à pied entre la citadelle et la rivière." },
+        { "p": "À Hanoï, le café à l'œuf se boit dans le vieux quartier, souvent à l'étage de maisons étroites qu'on trouve en suivant une ruelle. C'est l'une des rares expériences qui gagne à être cherchée plutôt que réservée." },
+        { "p": "Un point pratique : un café vietnamien contient nettement plus de caféine qu'un espresso. Deux dans l'après-midi suffisent à gâcher une nuit, et le décalage horaire s'en charge déjà." },
+        { "photo": "hanoi" }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce que le cà phê muối, le café salé vietnamien ?",
+      "a": "Un café en trois couches : lait concentré sucré au fond, café du phin au milieu, crème fouettée légèrement salée au-dessus. Le sel ne rend pas la boisson salée — il atténue l'amertume du robusta et fait ressortir le sucré, exactement comme dans un caramel au beurre salé."
+    },
+    {
+      "q": "D'où vient le café salé et depuis quand existe-t-il ?",
+      "a": "De Hué, et il date de 2010. Il a été créé par Hồ Thị Thanh Hương et Trần Nguyễn Hữu Phong dans une petite adresse de la ville, pour équilibrer l'amertume du robusta. Il est resté une spécialité locale plus de dix ans, a été repéré par la presse internationale en 2023, et se boit aujourd'hui dans tout le pays. Ce n'est donc pas une tradition ancienne."
+    },
+    {
+      "q": "Pourquoi le café vietnamien est-il si fort ?",
+      "a": "Parce que le pays produit surtout du robusta, qui contient plus de caféine et donne une tasse plus amère que l'arabica européen. Le phin, le lait concentré et désormais le sel sont trois façons de composer avec cette amertume. Un café vietnamien n'est pas une variante de l'espresso et ne cherche pas à l'être."
+    },
+    {
+      "q": "Quel café vietnamien goûter dans quelle ville ?",
+      "a": "Le café salé à Hué, où il est né. Le café à l'œuf à Hanoï, une invention des années 1940 née d'une pénurie de lait frais. Le café à la noix de coco et le bạc xỉu à Saïgon. Le cà phê sữa đá, café glacé au lait concentré, se boit partout et reste le standard national."
+    },
+    {
+      "q": "Que rapporter comme café du Vietnam ?",
+      "a": "Des grains ou du café moulu achetés chez un torréfacteur plutôt qu'en supermarché, et un phin — le filtre coûte quelques euros, pèse peu, et sans lui la préparation ne reproduit rien. Inutile de charger la valise de lait concentré, on en trouve en France. Évitez le café de civette vendu aux touristes : le procédé authentique est marginal, et ce qui porte ce nom en boutique n'a généralement rien à voir."
+    },
+    {
+      "q": "Le café vietnamien contient-il beaucoup de caféine ?",
+      "a": "Nettement plus qu'un espresso, parce que le robusta en contient davantage que l'arabica et que la préparation au phin est très concentrée. Deux cafés dans l'après-midi suffisent à gâcher une nuit — ce qui, en début de séjour, s'ajoute au décalage horaire."
+    }
+  ]
+}
