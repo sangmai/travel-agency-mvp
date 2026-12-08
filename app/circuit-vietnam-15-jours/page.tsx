@@ -181,7 +181,10 @@ export default async function CircuitQuinzeJours() {
                       «&nbsp;{dix.name}&nbsp;» ({dix.days} jours, à partir de{" "}
                       {euro(dix.priceFrom)}) reste au Nord&nbsp;: Hanoï, Ninh
                       Binh, Lan Ha, Pu Luong, Mai Chau. C&apos;est le bon choix
-                      si vous venez d&apos;abord pour les paysages.
+                      si vous venez d&apos;abord pour les paysages.{" "}
+                      <a className="lnk" href="/circuit-vietnam-10-jours/">
+                        Voir le circuit 10 jours
+                      </a>
                     </>
                   )}
                 </p>
@@ -198,7 +201,10 @@ export default async function CircuitQuinzeJours() {
                     <>
                       «&nbsp;{troisSemaines.name}&nbsp;» ({troisSemaines.days}{" "}
                       jours, à partir de {euro(troisSemaines.priceFrom)})
-                      descend le Mékong jusqu&apos;à Angkor.
+                      descend le Mékong jusqu&apos;à Angkor.{" "}
+                      <a className="lnk" href="/circuit-vietnam-3-semaines/">
+                        Voir le circuit 3 semaines
+                      </a>
                     </>
                   )}
                 </p>
@@ -278,7 +284,6 @@ export default async function CircuitQuinzeJours() {
             <SectionHead
               kicker="Questions fréquentes"
               title="Ce qu'on nous demande sur les quinze jours"
-              lede="Les réponses sont dans le HTML même repliées : un lecteur d'écran comme un moteur les trouve sans ouvrir quoi que ce soit."
             />
             <div className="faq">
               {guide.faq.map((f) => (

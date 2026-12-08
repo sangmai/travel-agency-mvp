@@ -308,7 +308,6 @@ export default async function VoyageDeNoces() {
             <SectionHead
               kicker="Questions fréquentes"
               title="Ce que les futurs mariés nous demandent"
-              lede="Les réponses sont dans le HTML même repliées : un lecteur d'écran comme un moteur les trouve sans ouvrir quoi que ce soit."
             />
             <div className="faq">
               {guide.faq.map((f) => (

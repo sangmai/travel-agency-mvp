@@ -221,7 +221,6 @@ export default async function HalongOuLanHa() {
             <SectionHead
               kicker="Questions fréquentes"
               title="Ce qu'on nous demande sur les deux baies"
-              lede="Les réponses sont dans le HTML même repliées : un lecteur d'écran comme un moteur les trouve sans ouvrir quoi que ce soit."
             />
             <div className="faq">
               {guide.faq.map((f) => (

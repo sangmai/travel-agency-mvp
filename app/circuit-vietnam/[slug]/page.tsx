@@ -320,7 +320,6 @@ export default async function TripPage({
             <SectionHead
               kicker="Questions fréquentes"
               title="Ce qu'on nous demande sur ce circuit"
-              lede="Les réponses sont dans le HTML même repliées : un lecteur d'écran comme un moteur les trouve sans ouvrir quoi que ce soit."
             />
             <div className="faq">
               {faq.map((f) => (

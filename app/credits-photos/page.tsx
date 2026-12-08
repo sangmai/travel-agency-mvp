@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   /* Without its own canonical, the page inherited the root's and therefore
      declared itself to be the home page. */
   alternates: { canonical: "/credits-photos" },
-  description: "Auteurs, licences et sources des photographies utilisées sur le site.",
+  description: "Auteurs, licences Creative Commons et sources d'origine de l'ensemble des photographies utilisées sur les pages du site.",
   robots: { index: false, follow: true },
 };
 

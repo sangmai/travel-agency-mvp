@@ -4,7 +4,8 @@ import { Header, MobileBar } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Photo } from "@/components/Photo";
 import { Corps, ancre, enligne, typo } from "@/components/Article";
-import { Closing, Fil, JsonLd, SectionHead } from "@/components/ui";
+import { QuoteForm } from "@/components/QuoteForm";
+import { Fil, JsonLd, SectionHead } from "@/components/ui";
 import { GuideMeta } from "@/components/GuideMeta";
 import { breadcrumb } from "@/components/JsonLd";
 import { getArticles, getSite, getTrips, articleUrl, tripUrl, BLOG_BASE, lien } from "@/lib/content";
@@ -62,6 +63,16 @@ export default async function ArticlePage({
   const [site, articles, trips] = await Promise.all([getSite(), getArticles(), getTrips()]);
   const article = articles.find((a) => a.slug === slug);
   if (!article) notFound();
+
+  const cites = new Set(
+    [...JSON.stringify(article.sections).matchAll(/\/circuit-vietnam\/([a-z0-9-]+)\//g)].map(
+      (m) => m[1],
+    ),
+  );
+  const circuitsRail = [
+    ...[...cites].map((s) => trips.find((t) => t.slug === s)).filter((t): t is NonNullable<typeof t> => Boolean(t)),
+    ...trips.filter((t) => !cites.has(t.slug)),
+  ].slice(0, 3);
 
   const url = `${site.url}${articleUrl(article.slug)}`;
 
@@ -154,6 +165,14 @@ export default async function ArticlePage({
           <div className="wrap art__grille">
             <div className="art__flux">
               <Corps sections={article.sections} />
+              <p className="cta-row cta-row--duo">
+                <a className="btn btn--amber" href="#devis">
+                  Demander mon devis gratuit
+                </a>
+                <a className="btn btn--outline" href={lien("/organiser-son-voyage-au-vietnam")}>
+                  Tester mon itinéraire
+                </a>
+              </p>
             </div>
 
             <aside className="art__rail">
@@ -198,7 +217,7 @@ export default async function ArticlePage({
               <div className="art__rail-bloc">
                 <p className="art__rail-titre">Nos circuits</p>
                 <ul className="art__rail-liste">
-                  {trips.slice(0, 3).map((t) => (
+                  {circuitsRail.map((t) => (
                     <li key={t.slug}>
                       <a href={tripUrl(t.slug)}>
                         <span className="art__rail-vig">
@@ -223,8 +242,7 @@ export default async function ArticlePage({
           <div className="wrap">
             <SectionHead
               kicker="Questions fréquentes"
-              title="Ce qu'on nous demande sur ce voyage"
-              lede="Les réponses sont dans le HTML même repliées : un lecteur d'écran comme un moteur les trouve sans ouvrir quoi que ce soit."
+              title="Ce qu'on nous demande le plus souvent"
             />
             <div className="faq">
               {article.faq.map((f) => (
@@ -237,10 +255,7 @@ export default async function ArticlePage({
           </div>
         </section>
 
-        <Closing
-          title="Deux pays, une seule demande de devis."
-          body="Dites-nous vos dates et le temps dont vous disposez : nous ajustons la répartition entre le Vietnam et le Cambodge, et nous vous disons franchement si la durée ne permet pas les deux. Devis gratuit, réponse sous 48 heures ouvrées."
-        />
+        <QuoteForm />
       </main>
 
       <Footer />

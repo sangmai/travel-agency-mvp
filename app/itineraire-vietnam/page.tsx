@@ -17,7 +17,7 @@ import { getSite, getTrips, tripUrl, TRIP_BASE, getGuide, lien} from "@/lib/cont
  * trip in the CMS makes it appear at the right tier without touching code.
  */
 
-const DUREES = [
+const DUREES: { duree: string; href?: string; verdict: string; faisable: string; renoncer: string }[] = [
   {
     duree: "7 à 9 jours",
     verdict: "Une seule région",
@@ -26,18 +26,21 @@ const DUREES = [
   },
   {
     duree: "10 à 12 jours",
+    href: "/circuit-vietnam-10-jours/",
     verdict: "Une région, en profondeur",
     faisable: "Le Nord en entier, Ha Giang ou Pu Luong compris. Ou le Centre et le Sud, en commençant par Hué.",
     renoncer: "Les trois régions. C'est la durée où l'on gagne le plus à choisir plutôt qu'à survoler.",
   },
   {
     duree: "13 à 15 jours",
+    href: "/circuit-vietnam-15-jours/",
     verdict: "Le format le plus juste",
     faisable: "Nord, Centre et Sud avec deux vols intérieurs : Hanoï, la baie, Hué, Hoi An, le delta du Mékong.",
     renoncer: "Les montagnes du Grand Nord, qui demandent quatre jours à elles seules.",
   },
   {
     duree: "16 à 21 jours",
+    href: "/circuit-vietnam-3-semaines/",
     verdict: "Tout, sans courir",
     faisable: "La traversée complète en ajoutant Ha Giang ou Phong Nha, ou une semaine au Cambodge avec Angkor.",
     renoncer: "Rien d'essentiel. Au-delà de 21 jours, mieux vaut ralentir que rallonger.",
@@ -149,7 +152,12 @@ export default async function Itineraire() {
             <DataTable
               caption="Durées hors vols internationaux. Le jour d'arrivée est rarement exploitable : le vol depuis la France dure treize heures avec escale."
               columns={["Durée sur place", "En résumé", "Ce qui est faisable", "Ce à quoi renoncer"]}
-              rows={DUREES.map((d) => [d.duree, <b key="v">{d.verdict}</b>, d.faisable, d.renoncer])}
+              rows={DUREES.map((d) => [
+                d.href ? <a key="d" className="lnk" href={d.href}>{d.duree}</a> : d.duree,
+                <b key="v">{d.verdict}</b>,
+                d.faisable,
+                d.renoncer,
+              ])}
               note={
                 <>
                   Ces paliers valent pour un circuit privé, où l&apos;on ne perd
@@ -211,7 +219,6 @@ export default async function Itineraire() {
             <SectionHead
               kicker="Questions fréquentes"
               title="Ce qu'on nous demande sur le parcours"
-              lede="Les réponses sont dans le HTML même repliées : un lecteur d'écran comme un moteur les trouve sans ouvrir quoi que ce soit."
             />
             <div className="faq">
               {guide.faq.map((f) => (

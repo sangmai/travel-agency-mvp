@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "node scripts/make-cms-config.mjs && node scripts/check-cms.mjs && node scripts/check-tet.mjs && node scripts/make-redirects.mjs && node scripts/make-icons.mjs && node scripts/make-images.mjs && node scripts/check-planner.mjs",
+    "prebuild": "node scripts/make-cms-config.mjs && node scripts/check-cms.mjs && node scripts/check-tet.mjs && node scripts/make-redirects.mjs && node scripts/make-icons.mjs && node scripts/make-images.mjs && node scripts/check-planner.mjs && node scripts/check-lengths.mjs",
     "build": "next build",
     "postbuild": "node scripts/check-links.mjs && node scripts/make-markdown.mjs",
     "start": "next start",

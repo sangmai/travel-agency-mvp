@@ -193,7 +193,6 @@ export default async function BudgetPage() {
             <SectionHead
               kicker="Questions fréquentes"
               title="Ce qu'on nous demande sur le prix"
-              lede="Les réponses sont dans le HTML même repliées : un lecteur d'écran comme un moteur les trouve sans ouvrir quoi que ce soit."
             />
             <div className="faq">
               {guide.faq.map((f) => (

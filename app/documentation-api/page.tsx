@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   title: "Documentation des interfaces",
   alternates: { canonical: "/documentation-api" },
   description:
-    "Le contenu du site en Markdown, et le dépôt d'une demande de devis. Catalogue RFC 9727 et document OpenAPI.",
+    "Accès au contenu du site en Markdown et dépôt d'une demande de devis : catalogue RFC 9727 et spécification OpenAPI publique.",
   robots: { index: false, follow: true },
 };
 
