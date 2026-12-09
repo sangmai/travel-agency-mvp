@@ -165,14 +165,6 @@ export default async function ArticlePage({
           <div className="wrap art__grille">
             <div className="art__flux">
               <Corps sections={article.sections} />
-              <p className="cta-row cta-row--duo">
-                <a className="btn btn--amber" href="#devis">
-                  Demander mon devis gratuit
-                </a>
-                <a className="btn btn--outline" href={lien("/organiser-son-voyage-au-vietnam")}>
-                  Tester mon itinéraire
-                </a>
-              </p>
             </div>
 
             <aside className="art__rail">
@@ -235,6 +227,67 @@ export default async function ArticlePage({
                 </ul>
               </div>
             </aside>
+          </div>
+        </section>
+
+        {/* Le planificateur, en pleine largeur, à la fin de l'article.
+
+            Les deux boutons étaient posés au bout de la colonne de texte,
+            sans rien autour : deux rectangles flottant dans le blanc, après
+            un paragraphe, avant une bande de couleur. Un bouton a besoin de
+            la phrase qui dit pourquoi on le presse.
+
+            Ici plutôt qu'après la FAQ, parce que c'est le moment où l'article
+            se termine et où la question « et maintenant ? » se pose. La FAQ
+            appartient encore au texte ; le formulaire de devis vient après,
+            et le second bouton y mène.
+
+            En jade comme le bloc du rail : sur ce site, le planificateur est
+            la seule chose qui se présente sur fond sombre. */}
+        <section className="sec sec--jade">
+          <div className="wrap">
+            <SectionHead
+              kicker="Avant de réserver"
+              title="Vérifiez que votre itinéraire tient"
+              lede="La plupart des plans qu'on nous envoie ne tiennent pas dans le temps disponible, et personne ne le dit avant le devis. Cet outil le dit tout de suite."
+            />
+            <ul className="art__outil-liste">
+              <li>
+                <b>Il compte les nuits.</b> Les vôtres, plus celles passées à
+                bord d&apos;un train ou d&apos;un bus de nuit — qui comptent
+                aussi, même sans hôtel.
+              </li>
+              <li>
+                <b>Il chiffre les trajets.</b> Quarante-six liaisons sourcées,
+                avec le mode qui coûte le moins de journées et non le moins
+                d&apos;heures.
+              </li>
+              <li>
+                <b>Il dit ce qui dépasse.</b> Et nomme l&apos;étape à retirer
+                quand le compte ne tombe pas juste, au lieu de vous laisser
+                rogner partout.
+              </li>
+              <li>
+                <b>Il dessine le parcours.</b> Avec les segments dont nous
+                n&apos;avons pas la durée tracés en gris, plutôt que passés
+                sous silence.
+              </li>
+            </ul>
+            <p className="cta-row cta-row--duo">
+              <a
+                className="btn btn--amber"
+                href={lien("/organiser-son-voyage-au-vietnam")}
+              >
+                Tester mon itinéraire
+              </a>
+              <a className="btn btn--glass" href="#devis">
+                Demander un devis
+              </a>
+            </p>
+            <p className="art__outil-fine">
+              Gratuit, sans inscription. Votre plan tient dans l&apos;adresse de
+              la page : vous pouvez le partager ou nous l&apos;envoyer tel quel.
+            </p>
           </div>
         </section>
 

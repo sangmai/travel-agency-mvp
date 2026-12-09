@@ -3173,6 +3173,39 @@ img {
 
    `bottom` au lieu de `top` a été essayé et ne tient pas : le rail se
    détachait et sortait de l'écran par le haut au lieu de se poser. */
+/* La bande du planificateur en fin d'article. Quatre affirmations, pas une
+   liste à puces décorative : chacune dit une chose que l'outil fait et qu'un
+   devis ne dit pas avant d'être demandé. */
+.art__outil-liste {
+  list-style: none;
+  margin: clamp(1.5rem, 3vw, 2.25rem) 0 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem clamp(1.5rem, 3vw, 2.5rem);
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  max-width: 54rem;
+}
+
+.art__outil-liste li {
+  color: var(--on-dark-2);
+  font-size: 1rem;
+  line-height: 1.55;
+  border-left: 2px solid var(--jade-2);
+  padding-left: .9rem;
+}
+
+.art__outil-liste b {
+  color: var(--on-dark);
+  font-weight: 600;
+}
+
+.art__outil-fine {
+  margin: 1rem 0 0;
+  font-size: .85rem;
+  color: var(--on-dark-3);
+  max-width: 44rem;
+}
+
 .art__rail {
   position: sticky;
   top: calc(var(--hdr) + 1.25rem);
