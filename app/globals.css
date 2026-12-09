@@ -3394,12 +3394,21 @@ ol.art__liste {
   padding: 0;
 }
 
+/* height:100% parce que c'est la carte qui porte la bordure, pas le <li>.
+   Le <li> s'étire déjà à la hauteur de sa rangée — c'est le comportement par
+   défaut d'un élément de grille — mais le <a> à l'intérieur s'arrêtait à son
+   contenu. Résultat : des cadres au ras du texte, décalés de 56 px dans une
+   même rangée selon qu'un titre tenait sur deux ou trois lignes. */
 .art__index a {
   background: var(--paper);
   border: 1px solid var(--line);
   border-radius: var(--r);
   color: inherit;
   display: grid;
+  /* La photo garde son 3/2 ; c'est le bloc de texte qui absorbe la hauteur
+     restante, et son contenu reste calé en haut. */
+  grid-template-rows: auto 1fr;
+  height: 100%;
   gap: 1.1rem;
   overflow: hidden;
   text-decoration: none;
