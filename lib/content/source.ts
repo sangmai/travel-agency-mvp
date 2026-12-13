@@ -73,6 +73,10 @@ import gCircuitVietnam15Jours from "@/content/guides/circuit-vietnam-15-jours.js
 import gCircuitVietnam3Semaines from "@/content/guides/circuit-vietnam-3-semaines.json";
 import gRizieresVietnam from "@/content/guides/rizieres-vietnam.json";
 import aVietnamCambodge from "@/content/blog/vietnam-cambodge-combiner.json";
+import aReserverAvance from "@/content/blog/reserver-a-l-avance-vietnam.json";
+import aNuitsParEtape from "@/content/blog/combien-de-nuits-par-etape.json";
+import aValise from "@/content/blog/valise-vietnam-quoi-emporter.json";
+import aCodesCulturels from "@/content/blog/codes-culturels-vietnam.json";
 import aTempsTrajet from "@/content/blog/temps-trajet-vietnam.json";
 import aNordQuandPartir from "@/content/blog/quand-partir-nord-vietnam.json";
 import aMarchesAteliers from "@/content/blog/marches-ateliers-cuisine-vietnam.json";
@@ -133,6 +137,10 @@ const GUIDES: Guide[] = [gQuandPartirAuVietnam, gBudgetVoyageVietnam, gVisaVietn
 /* Articles, newest first: the index shows them in that order and the sitemap
    reads their real modification date. */
 const ARTICLES: Article[] = [
+  aReserverAvance,
+  aNuitsParEtape,
+  aValise,
+  aCodesCulturels,
   aVoyagerSeul,
   aApresSoixante,
   aMichelin,

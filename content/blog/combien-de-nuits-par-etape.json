@@ -1,0 +1,127 @@
+{
+  "slug": "combien-de-nuits-par-etape",
+  "title": "Combien de nuits par étape au Vietnam : le tableau",
+  "description": "Deux nuits minimum à Hanoï, quatre idéales à Hoi An, une seule en baie. Le minimum et l'idéal pour vingt-trois étapes, et pourquoi l'écart compte.",
+  "ogTitle": "Combien de nuits dans chaque étape au Vietnam",
+  "ogDescription": "Hanoï, Hoi An, la baie, Ha Giang : le nombre de nuits sous lequel une étape ne vaut plus le détour.",
+  "photo": "hoian",
+  "photoAlt": "Marchande de fleurs portant deux paniers à la palanche dans une rue déserte de la vieille ville de Hoi An, au petit matin",
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-13",
+  "author": "",
+  "chapo": "Sous un certain nombre de nuits, une étape coûte plus qu'elle ne rapporte.",
+  "lede": "**La question se pose étape par étape, et la réponse n'est jamais « une nuit ».** Chaque lieu a un seuil sous lequel le trajet pour y aller coûte plus que ce qu'on y trouve, et un nombre au-delà duquel on n'y gagne plus rien. Voici les deux chiffres pour vingt-trois étapes — ceux-là mêmes que notre planificateur utilise pour vous dire quand un itinéraire ne tient pas.",
+  "sections": [
+    {
+      "h2": "Le minimum et l'idéal, et pourquoi ce sont deux chiffres",
+      "blocs": [
+        { "p": "**Le minimum est le seuil de rentabilité d'une étape ; l'idéal est le point où ajouter une nuit n'apporte plus grand-chose.** Entre les deux, c'est votre budget-temps qui tranche." },
+        { "p": "Une nuit, cela veut dire arriver en fin d'après-midi et repartir le lendemain matin : vous avez dormi dans la ville, vous ne l'avez pas vue. Pour une jonque, c'est le format normal. Pour Hué, c'est passer à côté." },
+        { "p": "D'où la règle qui gouverne le tableau ci-dessous : une étape à une seule nuit ne se justifie que si elle est un transit, un bateau, ou un point de passage obligé sur une longue route." },
+        { "p": "Un détail qui surprend : ces chiffres ne suivent pas la taille des villes. Hoi An demande plus de nuits que Hô Chi Minh-Ville, et la baie en demande moins que Ninh Binh." }
+      ]
+    },
+    {
+      "h2": "Le Nord",
+      "blocs": [
+        {
+          "tableau": {
+            "legende": "Nuits conseillées, Nord du Vietnam",
+            "colonnes": ["Étape", "Minimum", "Idéal", "Pourquoi"],
+            "lignes": [
+              ["Hanoï", "2", "3", "Le vieux quartier, le quartier français, un musée"],
+              ["Ninh Binh", "1", "2", "Les barques le matin, les grottes, un temple"],
+              ["Baie de Lan Ha", "1", "1", "Le format de la jonque, pas davantage"],
+              ["Baie d'Halong", "1", "1", "Idem, avec plus de monde"],
+              ["Pu Luong", "1", "2", "La deuxième journée est celle qui compte"],
+              ["Mai Chau", "1", "1", "Une vallée, une nuit chez l'habitant"],
+              ["Sapa", "1", "2", "Un trek demande deux nuits, pas une"],
+              ["Ha Giang", "1", "1", "Étape de passage avant le plateau"],
+              ["Dong Van", "1", "1", "Idem, au cœur de la boucle"],
+              ["Cao Bang", "1", "2", "Ban Gioc et les environs demandent la seconde"],
+              ["Ban Gioc", "1", "1", "La cascade, et l'on repart"],
+              ["Ba Be", "1", "2", "Le lac mérite une journée entière"]
+            ]
+          }
+        },
+        { "p": "Trois nuits à Hanoï plutôt que deux est l'arbitrage le plus rentable du Nord : la troisième journée est celle où l'on sort du vieux quartier, et la ville change complètement de visage. C'est aussi là qu'on récupère du décalage horaire." },
+        { "p": "À l'inverse, la baie se joue en une nuit et il ne faut pas chercher davantage. Deux nuits à bord existent et n'apportent qu'à ceux qui veulent kayaker longuement — [le choix du bateau compte bien plus que la durée](/blog/nuit-jonque-baie/)." }
+      ]
+    },
+    {
+      "h2": "Le Centre et le Sud",
+      "blocs": [
+        {
+          "tableau": {
+            "legende": "Nuits conseillées, Centre et Sud",
+            "colonnes": ["Étape", "Minimum", "Idéal", "Pourquoi"],
+            "lignes": [
+              ["Phong Nha", "1", "2", "Deux grottes demandent deux journées"],
+              ["Hué", "1", "2", "La citadelle le matin, les tombeaux l'après-midi"],
+              ["Da Nang", "1", "1", "Étape de passage, sauf pour la cuisine"],
+              ["Hoi An", "2", "4", "L'étape où le temps rapporte le plus"],
+              ["Hô Chi Minh-Ville", "1", "2", "Une journée de ville, une pour le delta"],
+              ["Can Tho", "1", "2", "La nuit sur place conditionne le marché à l'aube"],
+              ["Chau Doc", "1", "1", "Étape frontalière, une nuit suffit"],
+              ["Phu Quoc", "2", "3", "Une île se paie en jours, pas en heures"],
+              ["Con Dao", "2", "3", "Idem, et le vol y est le seul accès"]
+            ]
+          }
+        },
+        { "p": "**Hoi An est le seul endroit du pays où nous conseillons quatre nuits**, et c'est l'arbitrage le plus mal compris. La vieille ville se visite en une matinée ; ce qui demande du temps, ce sont les rizières autour à vélo, la plage, My Son au lever du jour, et les deux essayages qu'impose un vêtement sur mesure." },
+        { "p": "Can Tho mérite sa ligne pour une raison de logistique pure : le marché flottant de Cai Rang se tient à l'aube et se vide à huit heures. Sans nuit sur place, l'étape n'existe pas — [le calcul des trajets est ici](/blog/temps-trajet-vietnam/)." },
+        { "photo": "mekong-barque" }
+      ]
+    },
+    {
+      "h2": "Comment s'en servir pour construire un itinéraire",
+      "blocs": [
+        { "p": "**Additionnez les minimums, comparez à vos nuits disponibles, et vous saurez tout de suite combien d'étapes votre voyage supporte.**" },
+        { "p": "Un voyage de quinze jours contient quatorze nuits. Un itinéraire Nord-Centre-Sud classique — Hanoï, Ninh Binh, la baie, Hué, Hoi An, Saïgon — demande au minimum 2+1+1+1+2+1, soit huit nuits. Les six qui restent servent à passer du minimum vers l'idéal là où cela compte." },
+        { "p": "Ce qui compte, dans l'ordre où nous le conseillons : la troisième nuit à Hanoï, la troisième et la quatrième à Hoi An, puis la deuxième à Hué. Ce sont les trois endroits où la nuit supplémentaire change réellement la journée du lendemain." },
+        { "p": "N'oubliez pas d'ajouter les nuits de trajet : un train de nuit Hanoï–Hué consomme une nuit même sans hôtel. C'est l'oubli le plus fréquent, et il suffit à faire déborder un plan qui semblait tenir." },
+        { "p": "Notre [outil d'itinéraire](/organiser-son-voyage-au-vietnam/) fait cette addition pour vous, avec ces mêmes chiffres : vous posez vos étapes, il compte, et il nomme celle à retirer quand le total dépasse." }
+      ]
+    },
+    {
+      "h2": "Les trois erreurs qui reviennent le plus",
+      "blocs": [
+        { "p": "**Elles ne tiennent pas au nombre total de nuits mais à leur répartition.**" },
+        {
+          "ol": [
+            "**Une nuit partout.** Sept étapes à une nuit tiennent dans le compte et ne donnent aucun voyage : on arrive, on dort, on repart, sept fois. Mieux vaut quatre étapes correctement servies.",
+            "**Sacrifier Hoi An pour ajouter une ville.** C'est l'étape qui rend le plus par nuit ; la retirer pour caser un passage d'une nuit ailleurs est presque toujours une mauvaise affaire.",
+            "**Oublier la journée d'arrivée.** Le vol depuis la France arrive le lendemain matin, après une nuit en l'air et cinq à six heures de décalage. La première journée n'est pas une journée de visite, et la compter comme telle décale tout le reste."
+          ]
+        },
+        { "p": "Pour un premier voyage, notre circuit [du Nord au Sud](/circuit-vietnam/vietnam-du-nord-au-sud/) applique exactement ce tableau : quinze jours, six étapes, trois nuits à Hoi An, et les deux longues distances en train de nuit et en avion." }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Combien de nuits faut-il à Hanoï ?",
+      "a": "Deux au minimum, trois idéalement. La troisième journée est celle où l'on sort du vieux quartier pour le quartier français, le temple de la Littérature ou le musée d'Ethnographie — la ville change alors complètement de visage. C'est aussi la nuit qui absorbe le décalage horaire quand Hanoï ouvre le voyage."
+    },
+    {
+      "q": "Combien de temps rester à Hoi An ?",
+      "a": "Deux nuits au minimum, quatre idéalement — c'est la seule étape du pays où nous conseillons autant. La vieille ville se visite en une matinée ; ce qui demande du temps, ce sont les rizières à vélo, la plage d'An Bang, My Son au lever du jour, et les deux essayages qu'impose un vêtement sur mesure."
+    },
+    {
+      "q": "Faut-il une ou deux nuits dans la baie d'Halong ou de Lan Ha ?",
+      "a": "Une seule. C'est le format de la croisière en jonque, et la deuxième nuit n'apporte qu'à ceux qui veulent kayaker longuement. Le choix qui change vraiment la nuit n'est pas sa durée mais la taille du bateau : douze cabines ou trente-six ne racontent pas la même chose."
+    },
+    {
+      "q": "Combien de nuits pour le delta du Mékong ?",
+      "a": "Une nuit minimum à Can Tho, deux idéalement, et cette nuit n'est pas négociable. Le marché flottant de Cai Rang se tient à l'aube et se vide vers huit heures : sans dormir sur place, on arrive après la fin ou l'on part de Saïgon à quatre heures du matin."
+    },
+    {
+      "q": "Combien d'étapes tiennent dans quinze jours ?",
+      "a": "Quatre à cinq confortablement, six en acceptant un rythme soutenu. Quinze jours contiennent quatorze nuits ; un parcours Nord-Centre-Sud classique en consomme huit au minimum, et les six restantes servent à passer du minimum à l'idéal là où cela compte. N'oubliez pas qu'un train de nuit consomme une nuit, même sans hôtel."
+    },
+    {
+      "q": "Une étape d'une seule nuit, est-ce utile ?",
+      "a": "Seulement si c'est un transit, un bateau, ou un passage obligé sur une longue route. Une nuit signifie arriver en fin d'après-midi et repartir le lendemain matin : on dort dans la ville sans la voir. Sept étapes à une nuit tiennent dans le compte des jours et ne donnent aucun voyage."
+    }
+  ]
+}

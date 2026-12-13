@@ -1,0 +1,120 @@
+{
+  "slug": "valise-vietnam-quoi-emporter",
+  "title": "Valise pour le Vietnam : ce qui dépend de la saison",
+  "description": "Une liste universelle ne sert à rien ici : le Nord descend à 15 °C en hiver et le Centre dépasse 35 °C en été. Ce qu'il faut selon le mois et l'altitude.",
+  "ogTitle": "Que mettre dans sa valise pour le Vietnam",
+  "ogDescription": "Quatre climats dans un seul pays. La liste qui change selon la saison, l'altitude et les étapes de votre itinéraire.",
+  "photo": "hagiang",
+  "photoAlt": "Rizières en terrasses et hameaux de montagne sous les brumes du matin, sur le plateau de Ha Giang",
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-13",
+  "author": "",
+  "chapo": "Une liste universelle ne sert à rien : le pays a quatre climats à la fois.",
+  "lede": "**Le même jour de janvier, il fait 15 °C à Hanoï, moins de 10 sur le plateau de Ha Giang et 30 à Hô Chi Minh-Ville.** C'est pour cela que les listes de valise génériques ne marchent pas ici : ce qu'il faut emporter dépend du mois, de l'altitude et des étapes du parcours, pas du pays. Voici la base commune, puis ce qui s'y ajoute selon votre itinéraire.",
+  "sections": [
+    {
+      "h2": "La base, valable toute l'année",
+      "blocs": [
+        { "p": "**Moins que vous ne pensez, et une machine à laver fait le reste.** Les blanchisseries sont partout, coûtent quelques euros le kilo, et rendent le linge en vingt-quatre heures. Prévoir cinq jours de vêtements suffit pour trois semaines." },
+        {
+          "ul": [
+            "**Des vêtements légers en coton ou en lin**, pas en synthétique : la chaleur vietnamienne est humide et le synthétique ne pardonne pas.",
+            "**Un vêtement couvrant épaules et genoux.** Les pagodes et la cité impériale de Hué le demandent, et c'est la seule règle vestimentaire vraiment contraignante du voyage.",
+            "**Des chaussures fermées qui tiennent la cheville** si votre itinéraire comporte de la marche. Les escaliers de pierre des tombeaux de Hué sont glissants après la pluie.",
+            "**Des chaussures faciles à retirer.** On se déchausse en entrant dans une pagode et au bas de l'escalier d'une maison sur pilotis, toujours.",
+            "**Une veste de pluie légère**, quelle que soit la saison. Les averses de fin de journée existent toute l'année.",
+            "**Une prise ? Non.** Le voltage est le même qu'en France et les prises acceptent les fiches européennes dans la grande majorité des cas — [le détail est ici](/blog/prise-electrique-vietnam/)."
+          ]
+        },
+        { "p": "Ce qu'il ne faut pas emporter : du lait concentré, du café, un adaptateur universel coûteux, et des médicaments courants qui s'achètent sur place pour une fraction du prix." }
+      ]
+    },
+    {
+      "h2": "Ce qui change selon la saison et la région",
+      "blocs": [
+        { "p": "**C'est ici que la valise se décide réellement.** Le Vietnam s'étire sur 1 650 kilomètres et le Nord est la seule région à connaître un véritable hiver." },
+        {
+          "tableau": {
+            "legende": "Ce qui s'ajoute à la base, selon le moment et l'endroit",
+            "colonnes": ["Période", "Nord et montagnes", "Centre", "Sud"],
+            "lignes": [
+              ["Déc – fév", "Pull, veste chaude, écharpe. Sous 10 °C en altitude", "Veste légère, pluie possible", "Rien de plus"],
+              ["Mars – mai", "Veste légère le soir", "Rien de plus", "Rien de plus"],
+              ["Juin – août", "Pluie franche, chaussures qui sèchent", "Très chaud, plus de 35 °C", "Averses de fin de journée"],
+              ["Sept – nov", "Veste légère, soirées fraîches en montagne", "Saison des pluies : imperméable", "Rien de plus"]
+            ],
+            "note": "Températures issues de notre calendrier des saisons et de nos pages régionales."
+          }
+        },
+        { "p": "La ligne qui surprend le plus les voyageurs est la première. Un hiver à 15 °C avec un ciel bas et un crachin permanent se ressent plus froid qu'un hiver sec à la même température, et les hôtels vietnamiens ne sont pas chauffés. Un vrai pull, pas un gilet." },
+        { "p": "En montagne, l'écart se creuse encore : Sapa, Ha Giang et Dong Van passent sous 10 °C et la brume ferme les panoramas. [Le calendrier du Nord est détaillé ici](/blog/quand-partir-nord-vietnam/)." },
+        { "photo": "trek" }
+      ]
+    },
+    {
+      "h2": "Ce que votre itinéraire ajoute",
+      "blocs": [
+        { "p": "**Quatre étapes imposent chacune un objet que la liste générale ne contient pas.**" },
+        {
+          "ul": [
+            "**Une nuit en jonque** — un maillot de bain d'avril à octobre, et de quoi avoir chaud sur le pont de décembre à février : il y fait 15 à 18 °C et le vent de la baie n'aide pas.",
+            "**Une boucle de montagne** — des vêtements qui sèchent vite, parce que les pistes de juin à août sont glissantes et que les sangsues sont actives sur les sentiers.",
+            "**Une nuit chez l'habitant** — une lampe frontale et des chaussons ou grosses chaussettes. Les maisons sur pilotis n'ont pas de chauffage et l'on y circule déchaussé.",
+            "**Les grottes de Phong Nha** — des chaussures qui ne craignent pas l'eau et un vêtement de rechange."
+          ]
+        },
+        { "p": "Un objet que nous conseillons systématiquement et qui n'est dans aucune liste : une petite lampe. Les coupures sont rares mais les escaliers des maisons d'hôtes de montagne ne sont pas éclairés." }
+      ]
+    },
+    {
+      "h2": "Ce qui s'achète sur place, et mieux",
+      "blocs": [
+        { "p": "**Un tiers de ce que les gens emportent se trouve au Vietnam pour moins cher.** Emporter moins laisse aussi de la place au retour." },
+        {
+          "ul": [
+            "**Les ponchos de pluie**, vendus un euro à chaque coin de rue pendant la saison humide, et bien plus pratiques qu'un parapluie sur une moto-taxi.",
+            "**Les vêtements légers.** Hoi An est une ville de tailleurs : un vêtement sur mesure s'y fait en vingt-quatre heures, mais il demande deux essayages donc trois nuits — [le détail est ici](/blog/que-rapporter-de-hoi-an/).",
+            "**L'antimoustique**, disponible partout en pharmacie, souvent plus efficace sur les moustiques locaux que ce qu'on trouve en France.",
+            "**Une carte SIM ou une eSIM**, quelques euros le mois pour une couverture 4G meilleure que bien des campagnes françaises."
+          ]
+        },
+        { "p": "Les deux choses pour lesquelles il ne faut pas compter sur place : vos médicaments sur ordonnance, et des chaussures au-delà du 44 — les pointures européennes larges se trouvent mal." }
+      ]
+    },
+    {
+      "h2": "Le poids, et la contrainte qu'on oublie",
+      "blocs": [
+        { "p": "**Ce n'est pas le vol international qui limite, ce sont les vols intérieurs.** Les compagnies vietnamiennes appliquent des franchises bagages plus basses, et un sac qui passait depuis Paris peut se payer en supplément entre Hanoï et Saïgon." },
+        { "p": "Vérifiez la franchise de vos vols intérieurs au moment de la réservation, pas à l'aéroport. C'est l'une des rares dépenses imprévues que nous voyons revenir dans les retours de voyageurs." },
+        { "p": "La seconde contrainte est le format. Une valise rigide à roulettes se traîne mal dans le vieux quartier de Hanoï, où les trottoirs appartiennent aux motos et aux cuisines et où l'on marche sur la chaussée. Un sac souple passe mieux partout, surtout si l'itinéraire comporte une nuit chez l'habitant ou une jonque." },
+        { "p": "Pour savoir quelles étapes votre voyage comporte réellement — et donc quels objets de la troisième section vous concernent — notre [outil d'itinéraire](/organiser-son-voyage-au-vietnam/) construit le parcours et dit ce qui tient dans vos dates. Et notre circuit [Montagnes et baies du Nord](/circuit-vietnam/montagnes-et-baies-du-nord/) est l'exemple type d'un parcours où la liste d'hiver change tout." }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Faut-il un adaptateur de prise pour le Vietnam ?",
+      "a": "Dans la grande majorité des cas, non. Le voltage est le même qu'en France et les prises acceptent les fiches européennes. Un petit adaptateur à quelques euros règle les rares exceptions, mais l'adaptateur universel coûteux est inutile."
+    },
+    {
+      "q": "Quels vêtements pour visiter les pagodes au Vietnam ?",
+      "a": "Épaules et genoux couverts, c'est la seule règle vestimentaire vraiment contraignante du voyage. Elle vaut pour les pagodes et pour la cité impériale de Hué. Prévoyez aussi des chaussures faciles à retirer : on se déchausse en entrant dans une pagode, et au bas de l'escalier d'une maison sur pilotis."
+    },
+    {
+      "q": "Fait-il froid au Vietnam en hiver ?",
+      "a": "Au Nord, oui. Hanoï descend à 15 °C de décembre à février, avec un ciel bas et un crachin permanent qui se ressent plus froid qu'un hiver sec, et les hôtels ne sont pas chauffés. En montagne — Sapa, Ha Giang, Dong Van — on passe sous 10 °C. Le Sud, lui, ne descend jamais sous 26 °C."
+    },
+    {
+      "q": "Combien de vêtements emporter pour trois semaines au Vietnam ?",
+      "a": "Cinq jours suffisent. Les blanchisseries sont partout, coûtent quelques euros le kilo et rendent le linge en vingt-quatre heures. Privilégiez le coton ou le lin plutôt que le synthétique : la chaleur vietnamienne est humide."
+    },
+    {
+      "q": "Quel bagage choisir pour un voyage au Vietnam ?",
+      "a": "Un sac souple plutôt qu'une valise rigide, surtout si l'itinéraire comporte une nuit chez l'habitant ou une jonque. Dans le vieux quartier de Hanoï, les trottoirs appartiennent aux motos et aux cuisines : on marche sur la chaussée, et des roulettes y sont pénibles. Vérifiez aussi la franchise bagages de vos vols intérieurs, plus basse que sur le vol international."
+    },
+    {
+      "q": "Qu'est-ce qui s'achète sur place plutôt que de l'emporter ?",
+      "a": "Les ponchos de pluie, vendus un euro à chaque coin de rue en saison humide. L'antimoustique, souvent plus efficace sur les moustiques locaux. Les vêtements légers, et le sur-mesure à Hoi An. En revanche, emportez vos médicaments sur ordonnance et vos chaussures si vous chaussez plus de 44."
+    }
+  ]
+}

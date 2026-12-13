@@ -1,0 +1,116 @@
+{
+  "slug": "reserver-a-l-avance-vietnam",
+  "title": "Réserver son voyage au Vietnam : combien de temps avant",
+  "description": "La réponse n'est pas un délai unique. Quatre à six mois pour l'été, un an pour Son Doong, deux mois pour une jonque : le calendrier poste par poste.",
+  "ogTitle": "Combien de temps à l'avance réserver au Vietnam",
+  "ogDescription": "Haute saison, Tết, jonque, guide francophone, grottes : chaque poste a son délai, et certains se jouent à un an.",
+  "photo": "jonque-halong",
+  "photoAlt": "Petite jonque de croisière en bois à deux mâts, au mouillage au pied d'un piton calcaire",
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-13",
+  "author": "",
+  "chapo": "Il n'y a pas un délai, il y en a sept. Et deux se jouent à un an.",
+  "lede": "**« Combien de temps à l'avance faut-il réserver ? » est la question qu'on nous pose le plus, et elle n'a pas de réponse unique.** Ce n'est pas le voyage qu'on réserve, ce sont sept ou huit choses distinctes, et chacune a son horloge : quatre à six mois pour partir en été, deux mois pour une cabine de jonque, un an pour Son Doong, quelques semaines pour une table étoilée. Voici le calendrier, poste par poste.",
+  "sections": [
+    {
+      "h2": "Le tableau, et ce qu'il faut en retenir",
+      "blocs": [
+        { "p": "**Deux lignes seulement sont vraiment contraignantes : la saison de départ et les grottes.** Le reste s'arrange, à condition de ne pas tout faire la même semaine." },
+        {
+          "tableau": {
+            "legende": "Ce qui se réserve, et quand",
+            "colonnes": ["Ce que vous réservez", "Délai", "Ce qui se passe si vous tardez"],
+            "lignes": [
+              ["Départ en juillet-août", "4 à 6 mois", "Vols chers, hôtels de charme complets"],
+              ["Départ pendant le Tết", "Plusieurs mois", "Transports intérieurs complets, tarifs doublés"],
+              ["Son Doong", "Un an", "Les dates partent en quelques jours"],
+              ["Hang En", "Quelques mois", "Possible plus tard, mais choix réduit"],
+              ["Nuit en jonque", "Deux mois", "Il reste les grands bateaux, pas les petits"],
+              ["Guide francophone en haute saison", "Plusieurs mois", "Les bons sont pris, pas tous"],
+              ["Hôtel à Da Nang un soir de feux", "Plusieurs mois", "Front de rivière complet, tarifs en hausse"],
+              ["Table étoilée", "Plusieurs semaines", "Vous dînerez ailleurs, et souvent aussi bien"],
+              ["Départ en mars ou novembre", "3 mois", "Confortable, c'est la saison la plus souple"]
+            ],
+            "note": "Délais observés sur nos propres dossiers et sur la disponibilité constatée chez nos prestataires."
+          }
+        },
+        { "p": "La lecture utile de ce tableau n'est pas la ligne la plus longue, c'est l'écart entre les lignes. Un voyageur qui s'y prend trois mois avant aura tout sauf Son Doong — et Son Doong, [personne ne l'aura](/blog/son-doong-visiter/)." }
+      ]
+    },
+    {
+      "h2": "Ce qui décide vraiment : votre mois de départ",
+      "blocs": [
+        { "p": "**Le délai ne dépend pas de ce que vous voulez voir mais de quand vous partez.** C'est le facteur qui écrase tous les autres." },
+        { "p": "Juillet et août sont la haute saison européenne. Tout le monde part en même temps, les vols se remplissent, et les hôtels de charme — ceux qui comptent quinze chambres, pas deux cents — affichent complet les premiers. Quatre à six mois d'avance n'est pas de la prudence, c'est le délai normal." },
+        { "p": "Le Tết est un cas à part et il ne se contourne pas. Le pays s'arrête une semaine, les familles vietnamiennes se déplacent en masse, et les trains et vols intérieurs sont complets des mois à l'avance à des tarifs qui doublent. En 2027 il tombe le 6 février — [nous détaillons ce que cela change ici](/tet-vietnam/)." },
+        { "p": "À l'inverse, mars et novembre sont les deux mois les plus souples. Ce sont aussi les meilleurs pour traverser le pays : trois mois d'avance suffisent, et vous aurez le choix. C'est la fenêtre que nous recommandons quand les dates sont libres — [le calendrier région par région est ici](/quand-partir-au-vietnam/)." }
+      ]
+    },
+    {
+      "h2": "Les trois choses qui se réservent avant le reste",
+      "blocs": [
+        { "p": "**Si une seule chose compte dans votre voyage, c'est elle qu'il faut bloquer en premier, et construire le reste autour.** L'ordre inverse est la cause la plus fréquente de déception." },
+        {
+          "ol": [
+            "**Les grottes de Phong Nha.** Son Doong est le cas extrême : un seul opérateur détient le permis, mille entrées par an, et les dates s'ouvrent un an à l'avance pour partir en quelques jours. Hang En, la deuxième plus grande grotte du monde, se réserve à quelques mois pour une fraction du prix.",
+            "**La jonque, si le bateau compte.** Les petites unités d'une douzaine de cabines partent deux mois avant. Au-delà, il reste les bateaux de trente-six cabines, qui ne racontent pas la même nuit — [le nombre de cabines décide de tout](/blog/nuit-jonque-baie/).",
+            "**Le guide francophone en haute saison.** Ils sont moins nombreux que les anglophones et les meilleurs sont réservés plusieurs mois avant. Ce n'est pas une question de budget mais de calendrier."
+          ]
+        },
+        { "p": "Tout le reste — hôtels de ville, chauffeurs, transferts, vols intérieurs hors Tết — se cale ensuite sans difficulté particulière." },
+        { "photo": "phongnha" }
+      ]
+    },
+    {
+      "h2": "Ce qui ne se réserve pas à l'avance, et c'est tant mieux",
+      "blocs": [
+        { "p": "**Une partie du voyage gagne à rester ouverte, et vouloir tout verrouiller six mois avant produit un séjour rigide.**" },
+        {
+          "ul": [
+            "**Les restaurants, sauf un étoilé.** Les meilleures tables vietnamiennes ne prennent pas de réservation : on s'assoit là où les habitants font la queue.",
+            "**Les excursions à la journée.** Elles se décident la veille, en fonction de la météo et de la fatigue — et c'est précisément pour cela qu'on garde une journée libre par étape.",
+            "**Les billets de train intérieurs de courte distance.** Hué–Da Nang se prend le matin même sans difficulté. Seuls les trains de nuit méritent d'être bloqués en amont.",
+            "**Les cours de cuisine et ateliers.** Quelques jours suffisent, même en saison. [Un seul suffit de toute façon](/blog/marches-ateliers-cuisine-vietnam/)."
+          ]
+        },
+        { "p": "La règle qui résume : ce qui est rare se réserve tôt, ce qui est abondant se décide sur place. Au Vietnam, la rareté est du côté des permis, des petits bateaux et des guides — pas du côté des restaurants ni des chambres d'hôtel ordinaires." }
+      ]
+    },
+    {
+      "h2": "Et si vous êtes en retard",
+      "blocs": [
+        { "p": "**Partir dans six semaines n'est pas perdu d'avance ; cela change seulement ce qu'il faut accepter.**" },
+        { "p": "Les trois arbitrages dans l'ordre où nous les proposons : décaler d'une à deux semaines si vos dates le permettent, ce qui suffit souvent à retrouver des disponibilités. Renoncer au petit bateau pour une unité plus grande. Et accepter un guide anglophone sur une ou deux étapes plutôt que francophone partout." },
+        { "p": "Ce que nous ne proposons pas : raccourcir les étapes pour faire entrer le même programme dans ce qui reste disponible. Un itinéraire déjà serré ne supporte pas d'être comprimé — [nous expliquons ici pourquoi et dans quel ordre couper](/blog/itineraire-vietnam-trop-charge/)." },
+        { "p": "Pour voir tout de suite si vos dates tiennent, notre [outil d'itinéraire](/organiser-son-voyage-au-vietnam/) compte les nuits et les trajets et vous dit ce qui dépasse. Il ne connaît pas les disponibilités, mais il évite de demander un devis pour un plan qui ne tiendrait pas de toute façon." },
+        { "p": "Et si vous cherchez un format déjà construit, notre circuit [du Nord au Sud](/circuit-vietnam/vietnam-du-nord-au-sud/) est celui qui se cale le plus facilement : quinze jours, étapes classiques, et aucune dépendance à un permis ou à un petit bateau unique." }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Combien de temps à l'avance faut-il réserver un voyage au Vietnam ?",
+      "a": "Entre trois et six mois selon la saison. Quatre à six mois pour un départ en juillet-août, haute saison européenne où les vols et les hôtels de charme se remplissent en premier. Trois mois suffisent en mars ou novembre, qui sont les deux fenêtres les plus souples. Pour un départ pendant le Tết, comptez plusieurs mois : les transports intérieurs sont complets et les tarifs doublent."
+    },
+    {
+      "q": "Quelle est la chose à réserver en tout premier ?",
+      "a": "Celle qui est rare, pas celle qui est chère. Son Doong d'abord si c'est votre raison de venir : les dates s'ouvrent un an à l'avance et partent en quelques jours. Ensuite la jonque si le bateau compte — les petites unités partent deux mois avant — puis le guide francophone en haute saison. Tout le reste se cale autour."
+    },
+    {
+      "q": "Peut-on organiser un voyage au Vietnam en six semaines ?",
+      "a": "Oui, avec trois arbitrages : décaler les dates d'une ou deux semaines si possible, accepter un bateau plus grand en baie, et prendre un guide anglophone sur une ou deux étapes. Ce qu'il ne faut pas faire, c'est raccourcir les étapes pour faire entrer le même programme dans ce qui reste disponible."
+    },
+    {
+      "q": "Faut-il réserver les restaurants au Vietnam ?",
+      "a": "Non, sauf un restaurant étoilé, qui demande plusieurs semaines. Les meilleures tables vietnamiennes ne prennent pas de réservation : ce sont des maisons de quartier où l'on s'assoit là où les habitants font la queue. Réserver y est inutile et parfois impossible."
+    },
+    {
+      "q": "Les vols intérieurs vietnamiens se réservent-ils longtemps à l'avance ?",
+      "a": "Hors Tết, quelques semaines suffisent et les tarifs restent stables. Pendant le Tết, c'est l'inverse : les trains et les vols intérieurs sont complets des mois à l'avance, parce que les familles vietnamiennes se déplacent toutes en même temps, et les prix doublent."
+    },
+    {
+      "q": "Quand réserver une nuit en jonque dans la baie ?",
+      "a": "Deux mois avant si vous tenez à un petit bateau. Les unités d'une douzaine de cabines sont les premières complètes ; au-delà de ce délai il reste les bateaux de trente-six cabines, qui offrent une nuit très différente. Le nombre de cabines compte davantage que le nombre d'étoiles."
+    }
+  ]
+}
