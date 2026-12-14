@@ -152,6 +152,12 @@ export async function page(request: Request, env: AssetsEnv): Promise<Response> 
     if (!estUnePage(url.pathname)) return reponse;
 
     const entetes = new Headers(reponse.headers);
+    /* The asset layer serves `text/html` with no charset. The document's own
+       `<meta charset>` is right and browsers never got it wrong, but the HTTP
+       header outranks the meta tag, and an auditor reading headers alone sees
+       an undeclared encoding. Safe here: this branch only runs for
+       extension-less addresses, which are the exported HTML pages. */
+    entetes.set("content-type", "text/html; charset=utf-8");
     entetes.append("vary", "Accept");
     entetes.set(
       "link",

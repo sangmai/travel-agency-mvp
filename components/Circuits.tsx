@@ -50,7 +50,14 @@ export async function Circuits() {
               <p className="trip__price">
                 <PriceFrom amount={c.priceFrom} />
                 <br />
-                <a className="lnk" href={tripUrl(c.slug)}>Voir le détail →</a>
+                {/* Six « Voir le détail » identiques pointaient vers six
+                    circuits différents : rien n'indiquait la destination, ni à
+                    un moteur ni à un lecteur d'écran parcourant la liste des
+                    liens. Le nom est porté hors écran pour ne rien changer à
+                    la carte. */}
+                <a className="lnk" href={tripUrl(c.slug)}>
+                  Voir le détail<span className="sr-only"> du circuit {c.name}</span> →
+                </a>
               </p>
             </article>
           ))}
