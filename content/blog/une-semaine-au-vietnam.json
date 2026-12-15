@@ -1,0 +1,128 @@
+{
+  "slug": "une-semaine-au-vietnam",
+  "title": "Une semaine au Vietnam : est-ce que ça vaut le coup ?",
+  "description": "Sept jours, dont deux mangés par les vols. Ce qu'il reste vraiment, les trois itinéraires qui tiennent, et le cas où il vaut mieux renoncer.",
+  "ogTitle": "Une semaine au Vietnam : ce qui tient en 7 jours",
+  "ogDescription": "Cinq jours utiles sur sept. Une seule région, trois itinéraires possibles, et la question qu'il faut se poser avant de réserver.",
+  "photo": "ninhbinh",
+  "photoAlt": "Barques à rames glissant entre les pitons calcaires et les rizières de Trang An, à Ninh Binh",
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15",
+  "author": "",
+  "chapo": "Sept jours, dont deux dans un avion. Ce qui reste est plus court qu'on ne croit.",
+  "lede": "**Un voyage de sept jours au Vietnam en compte cinq sur place, et c'est le chiffre qui décide de tout.** Onze heures vingt de vol jusqu'à Hanoï, autant au retour, un décalage de cinq à six heures : la journée d'arrivée n'est pas une journée de visite, et celle du départ encore moins. Ce qui reste suffit à voir une région correctement, jamais le pays. Voici ce qui tient réellement, ce qui ne tient pas, et la question à se poser avant de réserver.",
+  "sections": [
+    {
+      "h2": "Le calcul que personne ne fait avant de réserver",
+      "blocs": [
+        { "p": "**Sept jours de congés ne sont pas sept jours de voyage.** Le compte honnête se pose en nuits sur place, pas en jours posés au bureau." },
+        {
+          "tableau": {
+            "legende": "Une semaine de congés, départ le samedi",
+            "colonnes": ["Jour", "Ce qui se passe", "Utile ?"],
+            "lignes": [
+              ["Samedi", "Vol de nuit depuis Paris, 11 h 20", "non"],
+              ["Dimanche", "Arrivée le matin, décalage, installation", "une demi-journée"],
+              ["Lundi → jeudi", "Les quatre vraies journées", "oui"],
+              ["Vendredi", "Dernière matinée, transfert, vol du soir", "une demi-journée"],
+              ["Samedi", "Arrivée en France le matin", "non"]
+            ],
+            "note": "Durées de vol : Paris–Hanoï en direct. Un vol avec escale ajoute quatre à huit heures."
+          }
+        },
+        { "p": "Cinq journées utiles, dont deux amputées. C'est l'équivalent d'un long week-end prolongé, pas d'un voyage en Asie — et c'est exactement pour cela que la question mérite d'être posée avant de payer les billets plutôt qu'après." },
+        { "p": "Le rapport qui dérange : vingt-trois heures d'avion pour cinq journées au sol. [Le détail des vols et des compagnies est ici](/blog/vols-paris-vietnam/)." }
+      ]
+    },
+    {
+      "h2": "La règle unique : une seule région",
+      "blocs": [
+        { "p": "**En cinq journées, le pays ne se traverse pas. Il s'agit de choisir une région et de la voir bien, plutôt que d'en apercevoir trois.**" },
+        { "p": "Le Vietnam s'étire sur 1 650 kilomètres. Relier Hanoï à Saïgon demande un vol intérieur de deux heures, plus les transferts d'aéroport de part et d'autre : une demi-journée perdue à chaque fois. Deux vols intérieurs sur cinq journées, c'est une journée entière passée en transit." },
+        { "p": "C'est la même arithmétique que celle de notre planificateur, et elle est implacable : une étape réclame au minimum une nuit, le trajet pour l'atteindre se paie en heures, et sous un certain seuil une étape coûte plus qu'elle ne rapporte." },
+        { "p": "Le Nord est le choix par défaut, pour une raison pratique : c'est la seule région où trois sites majeurs — Hanoï, la baie, Ninh Binh — tiennent dans un rayon de trois heures de route depuis l'aéroport d'arrivée. [Les temps de trajet réels sont détaillés ici](/blog/temps-trajet-vietnam/)." }
+      ]
+    },
+    {
+      "h2": "Les trois itinéraires qui tiennent",
+      "blocs": [
+        { "p": "**Chacun tient en cinq nuits et ne comporte aucun vol intérieur.** Ce sont les seuls formats que nous proposons sur cette durée." },
+        {
+          "ol": [
+            "**Hanoï, Ninh Binh, la baie de Lan Ha** — 2 nuits à Hanoï, 1 à Ninh Binh, 1 en jonque, 1 de retour à Hanoï. Le classique, et le seul qui coche les trois images que l'on a du Nord : la ville dense, les pitons calcaires, la baie au réveil.",
+            "**Hanoï et le Nord-Ouest** — 2 nuits à Hanoï, 2 à Pu Luong ou Mai Chau, 1 au retour. La montagne, les rizières en terrasses et une nuit chez l'habitant, sans la route de Ha Giang qui réclame quatre jours à elle seule.",
+            "**Le Centre : Hué, Hoi An, Da Nang** — vol international vers Hô Chi Minh-Ville ou Hanoï puis correspondance, ou vol avec escale vers Da Nang. 2 nuits à Hué, 3 à Hoi An. C'est la formule la plus reposante, et la seule qui comporte une plage."
+          ]
+        },
+        { "p": "Le troisième demande une correspondance : aucun vol direct ne relie Paris à Da Nang. Compter une demi-journée de plus à l'aller, ce qui ramène à quatre journées pleines — mais Hué et Hoi An sont à deux heures et demie l'une de l'autre, donc rien n'est perdu ensuite." },
+        { "p": "Ce que nous ne proposons pas sur sept jours : le Nord et le Sud, Ha Giang, le delta du Mékong depuis Hanoï, et tout ce qui comporte deux vols intérieurs. Non par principe, mais parce que les voyageurs qui l'ont tenté nous l'ont dit au retour." },
+        { "photo": "jonque-halong" }
+      ]
+    },
+    {
+      "h2": "Ce qu'une semaine ne permet pas, et pourquoi le dire",
+      "blocs": [
+        { "p": "**Le risque d'un premier voyage trop court n'est pas de mal voir : c'est de repartir avec l'impression d'avoir couru.**" },
+        {
+          "ul": [
+            "**La traversée Nord-Sud.** Elle demande au minimum huit nuits en comptant les trajets, et quatorze pour être agréable.",
+            "**Le delta du Mékong.** Le marché flottant de Cai Rang se tient à l'aube : sans nuit à Can Tho, l'étape n'existe pas, et Can Tho est à quatre heures de Saïgon.",
+            "**Ha Giang.** La boucle du plateau réclame quatre jours pleins, après huit heures de route depuis Hanoï.",
+            "**Deux régions.** Nord et Centre dans la même semaine, c'est un vol intérieur et deux demi-journées de transfert sur cinq journées disponibles."
+          ]
+        },
+        { "p": "Une agence a toujours intérêt à dire oui. Nous disons ici ce que nous disons au téléphone : si vous disposez de dix jours plutôt que sept, attendez. Trois jours de plus ne changent pas le voyage à la marge, ils le changent de nature — ils font passer d'une région à deux, et d'un aperçu à un parcours. [Ce que permettent dix jours est détaillé ici](/circuit-vietnam-10-jours/)." }
+      ]
+    },
+    {
+      "h2": "Les quatre cas où une semaine est le bon choix",
+      "blocs": [
+        { "p": "**Elle l'est plus souvent qu'on ne le croit, et pas pour les raisons qu'on imagine.**" },
+        {
+          "ul": [
+            "**Une escale prolongée.** Beaucoup de vols vers l'Australie, le Japon ou la Nouvelle-Zélande transitent par l'Asie du Sud-Est : la semaine vietnamienne ne coûte alors qu'un billet régional.",
+            "**Un retour.** Pour qui connaît déjà le pays, une semaine sur une seule région est un format juste, et souvent plus satisfaisant qu'une deuxième traversée.",
+            "**Un déplacement professionnel.** Trois jours de travail à Hanoï ou à Saïgon, quatre jours ajoutés derrière : le vol est déjà payé et le calcul change complètement.",
+            "**Une première fois assumée comme telle.** Voir le Nord correctement et revenir, plutôt que de tout voir à moitié une seule fois. C'est un choix défendable, et plusieurs de nos voyageurs l'ont fait exprès."
+          ]
+        },
+        { "p": "Dans ces quatre cas, la contrainte n'est plus subie : elle oriente le voyage au lieu de l'abîmer. C'est toute la différence." }
+      ]
+    },
+    {
+      "h2": "Composer sa semaine, et vérifier qu'elle tient",
+      "blocs": [
+        { "p": "**La seule façon d'en avoir le cœur net est de poser les étapes et de compter les nuits.**" },
+        { "p": "Notre [outil d'itinéraire](/organiser-son-voyage-au-vietnam/) fait ce calcul : vous entrez vos dates et vos étapes, il additionne les nuits minimales et les heures de route, et il nomme l'étape à retirer quand le total dépasse. Sur sept jours, il refuse à peu près tout ce qui comporte plus de trois lieux — ce n'est pas une limite du logiciel, c'est le pays qui est long." },
+        { "p": "Un point de méthode utile : comptez toujours le trajet comme une étape. Une route de quatre heures occupe la journée, parce qu'on ne visite rien le matin du départ ni l'après-midi de l'arrivée." },
+        { "p": "Et si le compte ne tombe pas juste, la réponse n'est pas de serrer davantage. C'est de retirer un lieu, ou d'ajouter trois jours. [Le tableau des nuits par étape](/blog/combien-de-nuits-par-etape/) donne les deux chiffres pour vingt-trois destinations." }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Une semaine suffit-elle pour visiter le Vietnam ?",
+      "a": "Pour une région, oui ; pour le pays, non. Sept jours de congés donnent cinq journées sur place, dont deux amputées par les vols et le décalage horaire. Cela suffit à voir le Nord — Hanoï, Ninh Binh et la baie — ou le Centre — Hué et Hoi An — correctement. La traversée Nord-Sud demande au minimum huit nuits en comptant les trajets."
+    },
+    {
+      "q": "Quel itinéraire pour 7 jours au Vietnam ?",
+      "a": "Trois formats tiennent sans aucun vol intérieur. Hanoï, Ninh Binh et une nuit en jonque dans la baie de Lan Ha : le classique du Nord. Hanoï et deux nuits à Pu Luong ou Mai Chau : la montagne et les rizières. Ou le Centre, avec deux nuits à Hué et trois à Hoi An — le plus reposant, et le seul avec une plage."
+    },
+    {
+      "q": "Combien de jours sont vraiment utiles sur une semaine au Vietnam ?",
+      "a": "Cinq, dont deux à moitié. Le vol Paris–Hanoï dure 11 h 20 et le décalage est de cinq à six heures : on arrive le matin après une nuit en l'air, et la première journée sert à récupérer. La dernière journée est consommée par le transfert vers l'aéroport. Il reste quatre journées pleines et deux demi-journées."
+    },
+    {
+      "q": "Peut-on voir le Nord et le Sud du Vietnam en une semaine ?",
+      "a": "Non, et nous ne le proposons pas. Relier Hanoï à Saïgon demande un vol intérieur de deux heures plus les transferts d'aéroport de part et d'autre, soit une demi-journée perdue dans chaque sens. Sur cinq journées disponibles, cela revient à en passer une entière en transit pour voir deux régions à moitié."
+    },
+    {
+      "q": "Vaut-il mieux attendre d'avoir plus de temps pour partir au Vietnam ?",
+      "a": "Si vous pouvez disposer de dix jours plutôt que de sept, attendez. Trois jours de plus ne changent pas le voyage à la marge : ils font passer d'une région à deux, et d'un aperçu à un parcours. En revanche, une semaine est le bon format pour une escale, un retour dans un pays déjà connu, ou des jours ajoutés à un déplacement professionnel."
+    },
+    {
+      "q": "Faut-il prendre un vol intérieur sur un voyage d'une semaine ?",
+      "a": "Mieux vaut l'éviter. Un vol intérieur consomme une demi-journée une fois comptés l'enregistrement et les deux transferts d'aéroport. Les trois itinéraires que nous proposons sur sept jours n'en comportent aucun : tout se fait par la route, dans un rayon de trois à quatre heures autour de la ville d'arrivée."
+    }
+  ]
+}

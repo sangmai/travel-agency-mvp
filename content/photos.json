@@ -466,5 +466,41 @@
       "licence": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Dji-0031-2479-7509-26233946999421542541397.jpg"
     }
+  },
+  "bia-hoi": {
+    "file": "bia-hoi.jpg",
+    "alt": "Deux hommes trinquent avec des chopes de bière glacée à une table de trottoir, dans une rue vietnamienne en fin d'après-midi",
+    "place": "Trottoir d'un quartier résidentiel",
+    "lat": null,
+    "credit": {
+      "title": "Two Friends Enjoying Beverages in Vietnam",
+      "author": "Mahmut Yilmaz",
+      "licence": "Pexels",
+      "page": "https://www.pexels.com/photo/two-friends-enjoying-beverages-in-vietnam-41593835/"
+    }
+  },
+  "saigon-poste": {
+    "file": "saigon-poste.jpg",
+    "alt": "Façade jaune de la poste centrale de Saïgon, construite à la fin du XIXe siècle, derrière les arbres du boulevard et la circulation",
+    "place": "Poste centrale, Hô Chi Minh-Ville",
+    "lat": 10,
+    "credit": {
+      "title": "Historical Post Office in Ho Chi Minh City",
+      "author": "Dale Olivier",
+      "licence": "Pexels",
+      "page": "https://www.pexels.com/photo/historical-post-office-in-ho-chi-minh-city-38208920/"
+    }
+  },
+  "hanoi-hang-ma": {
+    "file": "hanoi-hang-ma.jpg",
+    "alt": "Rue Hang Ma bondée dans le vieux quartier de Hanoï : piétons sur la chaussée, motos, voitures et échoppes serrées des deux côtés",
+    "place": "Rue Hang Ma, Hanoï",
+    "lat": 21,
+    "credit": {
+      "title": "Bustling Street Scene in Hanoi, Vietnam",
+      "author": "Đạt Nguyễn",
+      "licence": "Pexels",
+      "page": "https://www.pexels.com/photo/bustling-street-scene-in-hanoi-vietnam-39623585/"
+    }
   }
 }

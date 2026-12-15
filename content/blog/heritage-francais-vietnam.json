@@ -1,0 +1,130 @@
+{
+  "slug": "heritage-francais-vietnam",
+  "title": "L'héritage français au Vietnam : où il se voit encore",
+  "description": "Bâtiments, bánh mì, viaduc de Da Lat, alphabet latin : ce que soixante-dix ans de présence française ont laissé, et comment le pays se l'est approprié.",
+  "ogTitle": "Traces françaises au Vietnam : ce qui reste",
+  "ogDescription": "Poste de Saïgon, quartier colonial de Hanoï, Da Lat, bánh mì : où voir l'héritage français, et ce que les Vietnamiens en ont fait.",
+  "photo": "saigon-poste",
+  "photoAlt": "Façade jaune de la poste centrale de Saïgon, construite à la fin du XIXe siècle, derrière les arbres du boulevard et la circulation",
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15",
+  "author": "",
+  "chapo": "Ce qui reste n'est pas ce qu'on croit, et ce n'est presque jamais resté intact.",
+  "lede": "**Un voyageur français reconnaît au Vietnam des choses qu'il n'attendait pas : un balcon en fer forgé, un flan sur une carte de dessert, le mot « ga » peint sur une gare.** La présence française y a duré de 1858 à 1954, et ce qu'elle a laissé n'est ni un décor conservé ni un souvenir effacé — c'est un matériau que le pays a repris à son compte. Cette page dit où ces traces se voient, lesquelles méritent un détour, et ce qu'elles sont devenues entre-temps.",
+  "sections": [
+    {
+      "h2": "Ce qui reste, et ce qui n'en reste rien",
+      "blocs": [
+        { "p": "**La trace la plus profonde n'est pas un bâtiment : c'est l'alphabet.** Le vietnamien s'écrit en caractères latins, le quốc ngữ, mis au point au XVIIe siècle par des missionnaires portugais puis systématisé par le jésuite Alexandre de Rhodes, et imposé dans l'enseignement à l'époque coloniale au détriment des caractères chinois." },
+        { "p": "C'est la raison concrète pour laquelle un francophone déchiffre un nom de rue, lit un menu phonétiquement et retient un nom de ville — avantage considérable sur la Thaïlande ou le Cambodge, et que l'on remarque sans savoir d'où il vient." },
+        { "p": "En sens inverse, une chose a presque complètement disparu : la langue. Le français n'est plus parlé que par une frange très âgée et par quelques professionnels du tourisme. Un voyageur qui compterait dessus serait déçu. C'est d'ailleurs pourquoi un guide francophone se réserve des mois à l'avance en haute saison — [nous l'expliquons ici](/blog/guide-vietnam/)." },
+        { "p": "Entre les deux : l'architecture, la cuisine, le chemin de fer, et le découpage administratif de certaines villes. C'est ce que détaille la suite." }
+      ]
+    },
+    {
+      "h2": "Saïgon : le quartier qui tient en vingt minutes à pied",
+      "blocs": [
+        { "p": "**Quatre bâtiments dans un rayon de six cents mètres, et c'est l'ensemble colonial le plus dense du pays.**" },
+        {
+          "tableau": {
+            "legende": "Le centre de Hô Chi Minh-Ville, district 1",
+            "colonnes": ["Bâtiment", "Année", "Ce qu'il est devenu"],
+            "lignes": [
+              ["Poste centrale", "1891", "Une poste, toujours en service"],
+              ["Cathédrale Notre-Dame", "1880", "En restauration longue, extérieur visible"],
+              ["Hôtel de ville", "1908", "Siège du comité populaire, visible de l'extérieur"],
+              ["Opéra municipal", "1900", "Salle de spectacle en activité"]
+            ],
+            "note": "Les quatre se parcourent à pied depuis la rue Nguyễn Huệ, en une matinée."
+          }
+        },
+        { "p": "La poste centrale est la plus intéressante des quatre, et pas pour sa façade. À l'intérieur, la charpente métallique, les deux cartes murales d'origine — le réseau télégraphique de l'Indochine en 1892 et le plan de Saïgon de 1892 — et le guichet où un écrivain public a exercé jusqu'à un âge très avancé. C'est un bâtiment qui fonctionne, pas un musée : des gens y postent du courrier." },
+        { "p": "La cathédrale est en restauration depuis des années et le chantier se prolonge. Vérifiez son état avant d'en faire un point d'itinéraire : vue sous bâche, elle ne vaut pas le détour." },
+        { "p": "Un mot sur le nom de la ville, puisqu'il revient : Saïgon et Hô Chi Minh-Ville désignent la même ville, le premier reste employé partout dans la conversation courante, y compris par les habitants, et nous l'employons aussi." }
+      ]
+    },
+    {
+      "h2": "Hanoï : le quartier français, et le plus grand contresens du voyage",
+      "blocs": [
+        { "p": "**Le vieux quartier n'est pas français. Le quartier français est ailleurs, et presque personne n'y va.**" },
+        { "p": "Les trente-six rues de corporations — Hàng Mã, Hàng Bạc, Hàng Gai — sont vietnamiennes et antérieures de plusieurs siècles à la colonisation. Ce qu'on y voit de français se limite à quelques façades de maisons-tubes, construites étroites parce que l'impôt frappait la largeur sur rue." },
+        { "p": "Le quartier français commence au sud du lac Hoàn Kiếm : avenues larges, villas à volets, l'Opéra de 1911 copié sur le Palais Garnier, l'hôtel Metropole de 1901. C'est à vingt minutes à pied du vieux quartier, et c'est la raison pour laquelle nous conseillons une troisième nuit à Hanoï — la ville change de visage ce jour-là. [Notre page sur Hanoï en trois jours détaille ce parcours](/blog/hanoi-trois-jours/)." },
+        { "p": "Deux lieux comptent davantage que les façades. Le pont Long Biên, construit entre 1899 et 1902 par l'entreprise Daydé & Pillé, bombardé à plusieurs reprises pendant la guerre américaine et reconstruit en travées dépareillées : on le traverse à pied ou à vélo, et ses cicatrices se lisent à l'œil nu. Et la prison Hỏa Lò, construite par l'administration française en 1896 pour les prisonniers politiques vietnamiens, puis utilisée pour les pilotes américains — [nous lui avons consacré une page](/blog/prison-hoa-lo-hanoi/)." },
+        { "p": "Hỏa Lò est l'endroit où ce chapitre d'histoire se raconte du point de vue vietnamien, et c'est précisément pour cela qu'il vaut la visite. Un voyageur français y lit l'autre version de ce qu'il a appris à l'école." }
+      ]
+    },
+    {
+      "h2": "Da Lat, Hué, Hai Phong : les trois autres endroits",
+      "blocs": [
+        { "p": "**Hors des deux grandes villes, trois lieux portent la marque française pour des raisons différentes.**" },
+        {
+          "ul": [
+            "**Da Lat** a été fondée en 1907 comme station d'altitude pour les coloniaux fuyant la chaleur de Saïgon. Il en reste 1 500 mètres d'altitude, des villas, des pins, un climat frais toute l'année, et une gare Art déco de 1938 desservie par un viaduc à crémaillère partiellement remis en service sur sept kilomètres.",
+            "**Hué** n'est pas une ville française — c'est la capitale impériale des Nguyễn — mais la rive sud de la rivière des Parfums porte le quartier administratif colonial, et le lycée Quốc Học de 1896, où Hô Chi Minh et Võ Nguyên Giáp ont étudié.",
+            "**Hai Phong**, ville portuaire créée par l'administration française, a conservé un centre-ville cohérent et très peu visité : théâtre municipal de 1904, avenues plantées. C'est l'escale logique avant d'embarquer pour la baie."
+          ]
+        },
+        { "p": "Le chemin de fer est l'autre héritage structurant, et le plus vivant. La ligne Hanoï–Saïgon, construite par tronçons entre 1899 et 1936 et achevée sous le nom de Transindochinois, est toujours l'épine dorsale du pays : c'est celle que l'on emprunte pour le train de nuit, et le tronçon Hué–Da Nang par le col des Nuages reste l'un des plus beaux trajets ferroviaires d'Asie. [Train de nuit ou avion, nous comparons ici](/blog/train-nuit-ou-avion-vietnam/)." }
+      ]
+    },
+    {
+      "h2": "Ce que la cuisine a gardé, et transformé",
+      "blocs": [
+        { "p": "**C'est l'héritage le plus réussi, parce que c'est celui que le Vietnam s'est le plus franchement approprié.**" },
+        {
+          "tableau": {
+            "legende": "L'origine française, et ce qu'elle est devenue",
+            "colonnes": ["Ce qui vient de France", "Ce que le Vietnam en a fait"],
+            "lignes": [
+              ["La baguette", "Bánh mì, à la farine de riz mêlée de blé, plus légère et plus croustillante"],
+              ["Le café", "Filtre individuel, lait concentré, servi glacé"],
+              ["Le lait concentré", "Dans le café, les smoothies, sur le pain grillé"],
+              ["Le pâté et la charcuterie", "Pâté et chả lụa dans le bánh mì"],
+              ["Le flan", "Bánh flan, servi avec un café glacé versé dessus"],
+              ["La bière", "Bia hơi, bia Larue, et toute une culture de trottoir"],
+              ["Le bœuf en pot-au-feu", "Hypothèse contestée sur l'origine du phở, jamais tranchée"]
+            ]
+          }
+        },
+        { "p": "Le bánh mì est l'exemple parfait de ce que ce chapitre a produit : une baguette française allégée à la farine de riz, fourrée de pâté, de coriandre, de carotte au vinaigre et de piment. Rien de ce sandwich n'est français sauf le pain, et rien n'est vietnamien sauf tout le reste." },
+        { "p": "Sur l'origine du phở, nous restons prudents : l'hypothèse d'un croisement avec le pot-au-feu est séduisante et répandue, elle n'est pas démontrée, et des historiens vietnamiens la contestent. Nous la mentionnons comme hypothèse, pas comme fait. [Notre page cuisine](/vietnam-cuisine/) traite des plats eux-mêmes, et [les boissons sont ici](/blog/boissons-vietnam/)." }
+      ]
+    },
+    {
+      "h2": "Comment le glisser dans un itinéraire",
+      "blocs": [
+        { "p": "**Ce n'est pas un thème de voyage en soi, et nous ne construisons pas de circuit « sur les traces de l'Indochine ». C'est un fil qu'on suit dans un parcours normal.**" },
+        { "p": "La raison est simple : les lieux concernés sont déjà sur la route. Saïgon, Hanoï, Hué et le train du col des Nuages figurent dans presque tous les itinéraires Nord-Sud. Il s'agit d'y consacrer une demi-journée et de savoir quoi regarder, pas de redessiner le voyage." },
+        { "p": "Les deux ajouts qui demandent une vraie décision : Da Lat, qui réclame deux nuits et un détour par les hauts plateaux, et Hai Phong, qui s'intercale naturellement avant la baie si l'on accepte d'y dormir au lieu de la traverser." },
+        { "p": "Une recommandation de méthode, enfin. Ces lieux se lisent mal seul : une façade ne dit pas pourquoi elle est là. C'est le type de visite où un guide francophone change tout, parce qu'il raconte la version vietnamienne de ce que vous avez appris à l'école — et ce décalage est l'intérêt principal du sujet." },
+        { "p": "Pour poser les étapes et vérifier que le compte tombe juste, notre [outil d'itinéraire](/organiser-son-voyage-au-vietnam/) additionne les nuits et les heures de route. Et notre circuit [du Nord au Sud](/circuit-vietnam/vietnam-du-nord-au-sud/) passe par Hanoï, Hué, le col des Nuages en train et Saïgon : les quatre points de cette page, sans qu'il ait été conçu pour cela." }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Que reste-t-il de la présence française au Vietnam ?",
+      "a": "L'alphabet d'abord : le vietnamien s'écrit en caractères latins, ce qui permet à un francophone de déchiffrer un nom de rue ou un menu. Ensuite l'architecture — la poste et l'Opéra de Saïgon, le quartier au sud du lac à Hanoï, Da Lat —, le chemin de fer Hanoï–Saïgon, et la cuisine : bánh mì, café au lait concentré, bánh flan. En revanche, la langue française n'est pratiquement plus parlée."
+    },
+    {
+      "q": "Où voir l'architecture coloniale française au Vietnam ?",
+      "a": "À Saïgon, quatre bâtiments tiennent dans six cents mètres : la poste centrale de 1891, la cathédrale Notre-Dame, l'hôtel de ville de 1908 et l'Opéra de 1900. À Hanoï, au sud du lac Hoàn Kiếm — Opéra de 1911, hôtel Metropole, pont Long Biên. Ailleurs : Da Lat, la rive sud de Hué, et le centre très peu visité de Hai Phong."
+    },
+    {
+      "q": "Le vieux quartier de Hanoï est-il le quartier français ?",
+      "a": "Non, et c'est le contresens le plus fréquent. Les trente-six rues de corporations sont vietnamiennes et antérieures de plusieurs siècles à la colonisation. Le quartier français commence au sud du lac Hoàn Kiếm, à vingt minutes à pied : avenues larges, villas à volets, Opéra de 1911. C'est l'une des raisons de prévoir une troisième nuit à Hanoï."
+    },
+    {
+      "q": "Parle-t-on encore français au Vietnam ?",
+      "a": "Très peu. Le français n'est plus parlé que par une frange très âgée de la population et par certains professionnels du tourisme. Un voyageur qui compterait dessus pour se débrouiller serait déçu — c'est précisément pourquoi un guide francophone se réserve plusieurs mois à l'avance en haute saison."
+    },
+    {
+      "q": "Le bánh mì vient-il de la baguette française ?",
+      "a": "Oui pour le pain, non pour le reste. La baguette a été allégée avec de la farine de riz mêlée au blé, ce qui la rend plus légère et plus croustillante, puis fourrée de pâté, de chả lụa, de coriandre, de carotte au vinaigre et de piment. Rien de ce sandwich n'est français sauf le pain, et rien n'est vietnamien sauf tout le reste."
+    },
+    {
+      "q": "Le phở vient-il du pot-au-feu français ?",
+      "a": "C'est une hypothèse, pas un fait établi. L'idée d'un croisement entre un bouillon de bœuf français et des nouilles de riz vietnamiennes est répandue et séduisante, mais elle n'est pas démontrée et des historiens vietnamiens la contestent. Mieux vaut la présenter comme une hypothèse que comme une origine certaine."
+    }
+  ]
+}

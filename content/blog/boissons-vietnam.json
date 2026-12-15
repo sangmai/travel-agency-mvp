@@ -1,0 +1,132 @@
+{
+  "slug": "boissons-vietnam",
+  "title": "Les boissons du Vietnam, café mis à part",
+  "description": "Bia hơi brassée du jour, thé glacé offert, jus de canne pressé devant vous : ce qui se boit vraiment ici, où, à quel prix, et ce qui se rapporte.",
+  "ogTitle": "Que boire au Vietnam : bière, thé, jus, alcools",
+  "ogDescription": "La bia hơi à moins d'un euro, le trà đá qu'on ne paie pas, les jus de rue et les alcools de riz. Le guide des boissons vietnamiennes.",
+  "photo": "bia-hoi",
+  "photoAlt": "Deux hommes trinquent avec des chopes de bière glacée à une table de trottoir, dans une rue vietnamienne en fin d'après-midi",
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15",
+  "author": "",
+  "chapo": "La bière la moins chère du monde se boit ici, sur un tabouret en plastique.",
+  "lede": "**Le Vietnam produit la bière la moins chère du monde, sert du thé glacé gratuitement et presse la canne à sucre devant vous pour l'équivalent de cinquante centimes.** Ce sont les boissons qui structurent une journée ici, et elles disent autant du pays que sa cuisine. Le café mérite son propre chapitre et nous l'avons écrit ailleurs : cette page traite de tout le reste, de la bia hơi du coin de rue aux alcools de riz des montagnes.",
+  "sections": [
+    {
+      "h2": "La bia hơi, et pourquoi elle n'existe nulle part ailleurs",
+      "blocs": [
+        { "p": "**C'est une bière brassée le matin, livrée dans la journée, bue le soir — et jamais pasteurisée, ce qui lui interdit de voyager.**" },
+        { "p": "Le mot signifie « bière à l'air » : pression légère, autour de 3 degrés, tirée d'un fût en inox posé à même le trottoir. Elle se vend entre 5 000 et 15 000 dongs le verre selon la ville, soit entre vingt et soixante centimes d'euro. C'est, année après année, la bière la moins chère au monde." },
+        { "p": "La raison de son prix tient à sa nature : sans pasteurisation, elle doit être écoulée en vingt-quatre heures. Pas de bouteille, pas de transport, pas de stock — et donc presque pas de coût hors le brassage. C'est aussi pourquoi elle n'est pas exportable : une bia hơi bue en France ne serait plus une bia hơi." },
+        { "p": "Elle se boit au carrefour, à cinq heures de l'après-midi, sur un tabouret en plastique de trente centimètres, avec des cacahuètes et des beignets. Le carrefour de Tạ Hiện et Lương Ngọc Quyến, dans le vieux quartier de Hanoï, est le plus connu — et pour cette raison le plus touristique. Tous les quartiers en ont un, et c'est le leur qu'il faut chercher." },
+        { "p": "Le Nord en a fait une institution, le Sud beaucoup moins : à Saïgon, on boit plutôt de la bière en canette avec de la glace dans le verre, ce qui déconcerte toujours un Français la première fois. La raison est climatique et parfaitement rationnelle." }
+      ]
+    },
+    {
+      "h2": "Les bières en bouteille, région par région",
+      "blocs": [
+        { "p": "**Chaque grande ville a la sienne, et commander la locale est le réflexe qui fait sourire un serveur.**" },
+        {
+          "tableau": {
+            "legende": "Les bières régionales et leur territoire",
+            "colonnes": ["Bière", "Où elle est chez elle", "Ce qu'elle vaut"],
+            "lignes": [
+              ["Bia Hà Nội", "Hanoï et le Nord", "Légère, un peu maltée, la plus franche"],
+              ["Bia Huda", "Hué et le Centre", "Brassée à Hué, très légère"],
+              ["Bia Larue", "Da Nang, Hoi An", "Héritée d'un brasseur de l'époque coloniale"],
+              ["Bia Saigon", "Le Sud, et partout", "La plus répandue ; la verte est plus légère que la rouge"],
+              ["333 (« ba ba ba »)", "Le Sud", "La classique de Saïgon"]
+            ]
+          }
+        },
+        { "p": "Une bouteille coûte entre 15 000 et 30 000 dongs dans un restaurant de quartier, et trois à cinq fois plus dans un bar d'hôtel. L'écart est le même que partout ; il surprend simplement davantage quand le point de départ est si bas." },
+        { "p": "Un mot sur la glace dans la bière, puisque la question revient : la glace commerciale vietnamienne est produite industriellement à partir d'eau traitée, et c'est la raison pour laquelle elle est parfaitement cylindrique avec un trou au centre. C'est la glace pilée artisanale qui demande davantage d'attention — [notre page santé traite de l'eau et de la glace](/blog/sante-vietnam/)." },
+        { "p": "Les brasseries artisanales se sont installées depuis une dizaine d'années à Hanoï, Saïgon et Hoi An. Elles sont bonnes, elles coûtent le prix d'une bière en France, et elles ne sont pas ce qu'on vient chercher ici." }
+      ]
+    },
+    {
+      "h2": "Le trà đá, la boisson qu'on ne paie pas",
+      "blocs": [
+        { "p": "**Un thé vert très dilué, servi glacé, posé sur la table sans qu'on l'ait demandé et le plus souvent gratuit. C'est la boisson la plus bue du pays et celle dont on parle le moins.**" },
+        { "p": "Dans une cantine de quartier, le pichet arrive avec le repas. On se ressert, personne ne compte. Dans la rue, le verre coûte 2 000 à 3 000 dongs — moins de dix centimes — chez les vendeuses installées sur un trottoir avec quatre tabourets et une glacière." },
+        { "p": "Ces échoppes de trà đá sont un lieu social à part entière : on s'y arrête dix minutes, on y attend quelqu'un, on y regarde la rue. S'asseoir là est la façon la plus simple et la moins coûteuse de passer un moment là où les gens vivent réellement." },
+        { "p": "À ne pas confondre avec le thé vert sérieux, qui existe aussi : le trà sen de Hanoï, parfumé au lotus, demande un kilo et demi d'étamines pour parfumer un kilo de thé. C'est l'un des meilleurs achats à rapporter, léger et peu encombrant — [ce qui vaut la peine d'être rapporté est détaillé ici](/blog/que-rapporter-de-hoi-an/)." }
+      ]
+    },
+    {
+      "h2": "Les jus, laits et desserts à boire",
+      "blocs": [
+        { "p": "**Pressés devant vous, vendus entre cinquante centimes et un euro, et bien plus intéressants qu'un soda.**" },
+        {
+          "ul": [
+            "**Nước mía**, le jus de canne à sucre. La tige passe dans une presse à rouleaux sous vos yeux, souvent avec un quartier de kumquat. Moins sucré qu'on ne le craint, et la boisson la plus désaltérante du pays à midi.",
+            "**Sinh tố**, le smoothie aux fruits frais — avocat, corossol, fruit du dragon, mangue — mélangé à du lait concentré. Le sinh tố bơ, à l'avocat, déroute puis convainc.",
+            "**Nước dừa**, l'eau de coco, servie dans la noix. Le delta du Mékong en vit, et Ben Tre en est la capitale.",
+            "**Chè**, à mi-chemin du dessert et de la boisson : haricots mungo, gelées, perles de tapioca et lait de coco dans un verre, mangé à la cuillère. Chaque région a les siens, et ceux de Hué sont les plus réputés."
+          ]
+        },
+        { "p": "Le lait concentré sucré revient partout — dans le café, dans les smoothies, sur le pain. Il est un héritage direct de la période française : le lait frais ne se conservait pas sous ce climat, le lait en boîte oui. Il n'en est jamais reparti." },
+        { "photo": "cuisine" }
+      ]
+    },
+    {
+      "h2": "Les alcools de riz, et ce qu'il faut en savoir",
+      "blocs": [
+        { "p": "**Le rượu se partage, il ne se commande pas. On en boit parce qu'on vous en sert, et c'est tout le sujet.**" },
+        { "p": "Le rượu nếp est un alcool de riz gluant distillé artisanalement, entre 29 et 40 degrés selon le producteur. Le rượu cần, dans les montagnes du Nord et sur les hauts plateaux, se boit à plusieurs : une jarre fermentée, des pailles de bambou, et on y ajoute de l'eau au fur et à mesure. C'est un rituel d'accueil autant qu'une boisson." },
+        { "p": "Si vous passez une nuit chez l'habitant, il y a de fortes chances qu'on vous en propose. Le refus poli est accepté sans difficulté — un geste vers le verre, un sourire, et personne n'insiste. Accepter un verre et s'arrêter là est également courant et ne choque personne. [Ce qu'est réellement une nuit chez l'habitant est décrit ici](/blog/nuit-chez-l-habitant-vietnam/)." },
+        { "p": "Deux mises en garde que nous faisons par écrit. Les bouteilles à serpent ou à scorpion vendues aux voyageurs sont un article de souvenir, pas une tradition vivante, et plusieurs espèces concernées sont protégées : nous déconseillons l'achat, et le passage en douane peut poser problème. Et l'alcool de riz artisanal non étiqueté, vendu au bidon, a causé des intoxications au méthanol — on le boit chez des hôtes, pas acheté dans la rue." },
+        { "p": "Pour ce qui se rapporte légalement et tient dans une valise : le thé de lotus, le café, et éventuellement une bouteille de rượu étiquetée achetée en magasin." }
+      ]
+    },
+    {
+      "h2": "Où, quand, et à quel prix",
+      "blocs": [
+        { "p": "**Une journée vietnamienne a ses boissons, et elles ne sont pas interchangeables.**" },
+        {
+          "tableau": {
+            "legende": "Repères de prix et de moment",
+            "colonnes": ["Moment", "Ce qui se boit", "Prix courant"],
+            "lignes": [
+              ["Matin", "Café glacé, thé vert", "15 000 – 30 000 ₫"],
+              ["Midi", "Trà đá, nước mía", "0 – 15 000 ₫"],
+              ["Après-midi", "Sinh tố, chè, eau de coco", "20 000 – 40 000 ₫"],
+              ["17 h – 20 h", "Bia hơi au carrefour", "5 000 – 15 000 ₫ le verre"],
+              ["Dîner", "Bière en bouteille, avec glace au Sud", "15 000 – 30 000 ₫"],
+              ["Chez l'habitant", "Rượu, servi par l'hôte", "offert"]
+            ],
+            "note": "Prix de rue et de cantine de quartier, relevés hors établissements touristiques. 25 000 ₫ ≈ 0,90 €."
+          }
+        },
+        { "p": "Le café mérite son chapitre : filtre à percolateur individuel, lait concentré, œuf battu à Hanoï et sel à Hué. [Nous lui avons consacré une page entière](/blog/cafe-vietnamien-ca-phe-muoi/)." },
+        { "p": "Et si cette page vous donne envie d'organiser le voyage autour de la table plutôt que l'inverse, c'est faisable : [les marchés et les ateliers de cuisine](/blog/marches-ateliers-cuisine-vietnam/) se glissent dans n'importe quel parcours, et notre [outil d'itinéraire](/organiser-son-voyage-au-vietnam/) vous dira combien de nuits chaque étape demande réellement." }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce que la bia hơi vietnamienne ?",
+      "a": "Une bière pression légère, autour de 3 degrés, brassée le matin et bue le soir même. Non pasteurisée, elle doit être écoulée en vingt-quatre heures, ce qui explique à la fois son prix — 5 000 à 15 000 dongs le verre, soit vingt à soixante centimes — et le fait qu'elle ne s'exporte pas. Elle se boit au carrefour, sur un tabouret en plastique, vers cinq heures de l'après-midi."
+    },
+    {
+      "q": "Quelle bière boire au Vietnam ?",
+      "a": "La locale, qui change de ville en ville : Bia Hà Nội au Nord, Huda à Hué, Larue à Da Nang et Hoi An, Bia Saigon et 333 au Sud. Une bouteille coûte 15 000 à 30 000 dongs dans un restaurant de quartier. Au Sud, on la sert avec de la glace dans le verre — c'est l'usage, et il est parfaitement rationnel sous ce climat."
+    },
+    {
+      "q": "Qu'est-ce que le trà đá et faut-il le payer ?",
+      "a": "Un thé vert très dilué servi glacé, posé sur la table sans qu'on l'ait demandé. Dans une cantine de quartier, il accompagne le repas et il est gratuit ; chez une vendeuse de trottoir, le verre coûte 2 000 à 3 000 dongs, moins de dix centimes. C'est la boisson la plus bue du pays."
+    },
+    {
+      "q": "Peut-on boire les jus de rue au Vietnam ?",
+      "a": "Oui, quand ils sont pressés devant vous — c'est le cas du nước mía, le jus de canne, dont la tige passe dans la presse sous vos yeux. Le point d'attention n'est pas le jus mais la glace pilée artisanale. La glace commerciale, parfaitement cylindrique avec un trou au centre, est produite industriellement à partir d'eau traitée."
+    },
+    {
+      "q": "Qu'est-ce que le rượu, l'alcool de riz vietnamien ?",
+      "a": "Un alcool de riz distillé artisanalement, entre 29 et 40 degrés. Le rượu cần, dans les montagnes du Nord, se boit à plusieurs dans une jarre avec des pailles de bambou : c'est un rituel d'accueil. On vous en servira probablement lors d'une nuit chez l'habitant, et refuser poliment ne choque personne."
+    },
+    {
+      "q": "Quelles boissons rapporter du Vietnam ?",
+      "a": "Le thé au lotus de Hanoï, léger et peu encombrant, et le café. Évitez les bouteilles d'alcool à serpent ou à scorpion vendues aux touristes : ce sont des articles de souvenir, plusieurs espèces concernées sont protégées, et le passage en douane peut poser problème. N'achetez pas d'alcool de riz artisanal non étiqueté vendu au bidon."
+    }
+  ]
+}

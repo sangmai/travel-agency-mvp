@@ -505,5 +505,44 @@
       1920
     ],
     "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoQAAsAA4BaJYgCdADcWm0ykAAAANtiOJRxoSCLfOWsa5AZCF4RuK5mIFlTuaXD19RF2NKPRXDYqBHATf0Xxv2JAAA="
+  },
+  "bia-hoi": {
+    "w": 1920,
+    "h": 1280,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoQAAsAA4BaJQBOgBozuPruGOdgAP7R9oL9dselvhTYV94KipYw1gqanrHMPIoVLkvJsFJpHxStoGAXosvX8tTeCC+1S4p2CFRIBSugUSNIPNWIyAA="
+  },
+  "saigon-poste": {
+    "w": 1920,
+    "h": 1280,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABQAgCdASoQAAsAA4BaJYwC7AYvrq+rweuoJkAA/OYZXtIm6kpCZTS9aKTS5qSMviH63v9rgbhLfSwv1r+g/u1ofa7sJzt9K/3TYVpFhb8bgDDEpo6mSU0ypHAAAA=="
+  },
+  "hanoi-hang-ma": {
+    "w": 1920,
+    "h": 1280,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAsAA4BaJZwAD4/MYgX6tq8AAP47i9XlHux2vSxPcDiC/+AstbEmQtvZ0jtlmmYLiBNVBOlisHaJkPnKYXvHiJp7XjGp9KXtl131LA2vEr/D4S4AAA=="
   }
 }

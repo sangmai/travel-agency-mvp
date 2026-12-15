@@ -1,0 +1,145 @@
+{
+  "slug": "securite-vietnam",
+  "title": "Le Vietnam est-il sûr ? Ce qui arrive vraiment",
+  "description": "La violence envers les voyageurs y est rare. Les vrais risques sont la circulation, le vol à l'arraché et quatre arnaques précises. Ce qu'il faut savoir.",
+  "ogTitle": "Sécurité au Vietnam : les risques réels",
+  "ogDescription": "Circulation, vol à l'arraché, taxis, change : les quatre choses qui arrivent réellement, et les peurs qui n'ont pas lieu d'être.",
+  "photo": "hanoi-hang-ma",
+  "photoAlt": "Rue Hang Ma bondée dans le vieux quartier de Hanoï : piétons sur la chaussée, motos et voitures mêlées, échoppes serrées des deux côtés",
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15",
+  "author": "",
+  "chapo": "La question se pose toujours. La réponse est oui, mais pas pour les raisons qu'on croit.",
+  "lede": "**Le Vietnam est l'un des pays d'Asie du Sud-Est où un voyageur a le moins de risques d'être agressé, et c'est précisément ce qui fait baisser la garde sur ce qui arrive réellement.** Ce qui blesse ici, ce n'est pas la criminalité : c'est la circulation. Ce qui coûte de l'argent, ce n'est pas le vol avec violence : c'est le sac arraché depuis une moto, le compteur d'un faux taxi et la liasse mal comptée. Voici ce que nous voyons réellement, et ce que nous ne voyons jamais.",
+  "sections": [
+    {
+      "h2": "Ce qui arrive réellement, par ordre de fréquence",
+      "blocs": [
+        { "p": "**Les quatre premières lignes de ce tableau représentent la quasi-totalité de ce qui est signalé par des voyageurs francophones. Les deux dernières existent, et restent rares.**" },
+        {
+          "tableau": {
+            "legende": "Les incidents, du plus fréquent au plus rare",
+            "colonnes": ["Ce qui arrive", "Où", "Ce qui l'évite"],
+            "lignes": [
+              ["Chute ou frayeur à moto, en traversant", "Hanoï, Saïgon", "Avancer d'un pas régulier, ne jamais s'arrêter"],
+              ["Sac ou téléphone arraché depuis une moto", "Saïgon surtout, le soir", "Sac côté mur, téléphone jamais en main sur le trottoir"],
+              ["Taxi au compteur truqué, ou faux taxi", "Aéroports, gares", "Grab, ou les deux compagnies connues"],
+              ["Monnaie rendue fausse ou mal comptée", "Marchés, petits commerces", "Compter devant, connaître les billets"],
+              ["Vol dans un dortoir ou un bus de nuit", "Partout", "Cadenas, objets de valeur sur soi"],
+              ["Agression physique sur un voyageur", "—", "Très rare. Ce n'est pas le risque ici"]
+            ]
+          }
+        },
+        { "p": "Le classement compte autant que la liste. La plupart des pages qui traitent du sujet s'alarment de l'agression, qui n'arrive quasiment jamais, et ne disent rien de la traversée de rue, qui concerne tout le monde, tous les jours." }
+      ]
+    },
+    {
+      "h2": "La circulation, et c'est le vrai sujet",
+      "blocs": [
+        { "p": "**C'est de loin le premier risque physique du voyage, et le seul qui demande d'apprendre un geste.**" },
+        { "p": "On ne traverse pas une rue vietnamienne en attendant un trou dans le flot : il n'y en a pas. On avance d'un pas régulier, sans accélérer ni reculer, et les motos se partagent autour de vous. L'erreur dangereuse est de s'arrêter au milieu, parce que les conducteurs ont anticipé votre trajectoire et se sont déjà déportés." },
+        { "p": "Deux choses à savoir en plus. Les trottoirs appartiennent aux motos garées et aux cuisines : on marche sur la chaussée une bonne partie du temps, et ce n'est pas une anomalie. Et les feux rouges ne sont pas toujours respectés par les deux-roues, y compris quand le petit bonhomme est vert." },
+        { "p": "Sur la location de moto, nous sommes nets : nous ne la recommandons à personne qui n'en conduit pas régulièrement en France. Le permis international est exigé pour être couvert, l'assurance voyage le vérifie en cas d'accident, et le trafic vietnamien n'est pas un endroit où apprendre. [Notre page sur Ha Giang sans moto](/blog/ha-giang-sans-moto/) détaille l'alternative, qui existe partout." },
+        { "p": "Nos guides emmènent les voyageurs traverser dès le premier soir, délibérément. Le faire accompagné une fois suffit à lever l'hésitation pour tout le séjour." }
+      ]
+    },
+    {
+      "h2": "Le vol à l'arraché, et les trois gestes qui l'évitent",
+      "blocs": [
+        { "p": "**C'est le seul délit visant les voyageurs qui soit assez fréquent pour mériter une habitude.** Il se pratique depuis une moto, en passant, et il vise ce qui dépasse : un téléphone tenu en main, un sac porté côté rue, un appareil photo en bandoulière." },
+        {
+          "ol": [
+            "**Le téléphone ne sort pas sur le trottoir.** On s'arrête dans un café ou contre un mur pour lire une carte. C'est le geste qui change le plus de choses, et le plus difficile à prendre.",
+            "**Le sac se porte côté mur**, en bandoulière croisée, jamais sur l'épaule extérieure ni dans le panier d'un vélo.",
+            "**Ce qui ne sort pas de l'hôtel ne se perd pas.** Passeport au coffre, une seule carte bancaire sur soi, une photo du passeport dans le téléphone."
+          ]
+        },
+        { "p": "Hô Chi Minh-Ville concentre l'essentiel des cas, notamment les districts 1 et 3 en soirée. Hanoï est plus calme sur ce point, et les campagnes et les villes moyennes — Hué, Hoi An, Ninh Binh — ne posent pratiquement pas le problème." },
+        { "p": "Si cela arrive : on ne retient pas le sac. Un bras tiré par une moto en mouvement, c'est une fracture. On lâche, et on déclare au poste de police le plus proche — la déclaration est indispensable pour l'assurance, et [nous expliquons ici ce qu'elle couvre réellement](/blog/assurance-vietnam/)." }
+      ]
+    },
+    {
+      "h2": "Les quatre arnaques qui existent vraiment",
+      "blocs": [
+        { "p": "**Aucune n'est violente, toutes se règlent en amont, et elles reviennent dans cet ordre.**" },
+        {
+          "ul": [
+            "**Le taxi.** Compteur accéléré, trajet rallongé, ou voiture aux couleurs imitant une compagnie connue. La parade est simple : Grab, où le prix est fixé avant le départ et la course tracée. À l'aéroport, les comptoirs officiels, jamais le rabatteur dans le hall.",
+            "**La monnaie.** Les billets de 20 000 et de 500 000 dongs se ressemblent — même teinte bleutée, un zéro d'écart. L'erreur est parfois honnête, parfois non. On compte devant la personne, sans se presser.",
+            "**Le cyclo et le vendeur de rue à Hanoï.** Un prix annoncé « par personne » devient un prix « par quart d'heure », ou la palanche qu'on vous pose sur l'épaule pour une photo se facture ensuite. Se mettre d'accord sur le montant total avant, pas pendant.",
+            "**Le faux bureau de change.** Le taux affiché n'est pas celui pratiqué, ou la commission apparaît au moment de signer. On change en banque, ou on retire au distributeur. [Notre page sur l'argent](/blog/argent-vietnam/) donne les montants et les usages."
+          ]
+        },
+        { "p": "Un mot sur le ton à adopter : rien de tout cela ne se règle en haussant la voix. Un refus souriant et ferme fonctionne, l'énervement non — et il place celui qui s'énerve en position de faiblesse, pas l'inverse." }
+      ]
+    },
+    {
+      "h2": "Ce qui inquiète à tort",
+      "blocs": [
+        { "p": "**Cinq craintes reviennent dans les questions qu'on nous pose, et aucune ne correspond à ce que nous observons.**" },
+        {
+          "tableau": {
+            "legende": "La crainte, et ce qu'il en est",
+            "colonnes": ["Ce qu'on nous demande", "La réalité"],
+            "lignes": [
+              ["Une femme seule peut-elle voyager ici ?", "Oui. C'est l'une des destinations d'Asie les plus simples pour cela"],
+              ["Y a-t-il un risque politique ?", "Non pour un voyageur. Éviter de photographier les sites militaires"],
+              ["La cuisine de rue est-elle dangereuse ?", "Non si le stand est fréquenté et que ça cuit devant vous"],
+              ["Les régions frontalières sont-elles sûres ?", "Oui. Ha Giang et Cao Bang ne posent pas de problème"],
+              ["Faut-il craindre la police ?", "Non. Les contrôles visant les voyageurs sont rares"]
+            ]
+          }
+        },
+        { "p": "Sur le voyage en solo, et particulièrement au féminin, notre position s'appuie sur ce que nous rapportent les voyageuses : le pays est sûr, le harcèlement de rue y est nettement moins présent qu'en Europe, et l'inconfort vient plutôt de la sollicitation commerciale. [Nous détaillons le sujet ici](/blog/voyager-seul-vietnam/)." },
+        { "p": "Sur la cuisine de rue, la règle tient en une ligne : un stand avec du monde fait tourner ses marchandises. [Les marchés et les ateliers](/blog/marches-ateliers-cuisine-vietnam/) se visitent sans précaution particulière, et [la page santé](/blog/sante-vietnam/) traite de l'eau et de la glace, qui sont le vrai sujet digestif." },
+        { "photo": "marche" }
+      ]
+    },
+    {
+      "h2": "Les numéros, et quoi faire si quelque chose arrive",
+      "blocs": [
+        { "p": "**Trois numéros, et une habitude à prendre en arrivant.**" },
+        {
+          "tableau": {
+            "legende": "À enregistrer dans le téléphone avant le départ",
+            "colonnes": ["Qui", "Numéro"],
+            "lignes": [
+              ["Police", "113"],
+              ["Pompiers", "114"],
+              ["Ambulance", "115"]
+            ],
+            "note": "Ajoutez les coordonnées de l'ambassade de France à Hanoï et du consulat général à Hô Chi Minh-Ville, relevées sur vn.diplomatie.gouv.fr au moment du départ : elles ont changé de site et de numéros par le passé, et nous préférons ne pas recopier ici un numéro que nous ne pourrions pas tenir à jour."
+          }
+        },
+        { "p": "L'habitude : une carte SIM locale dès l'arrivée. Sans donnée mobile, pas de Grab, pas de carte, pas d'appel — et c'est le vrai facteur de sécurité du voyage, bien avant tout le reste. Quelques euros le mois, et la couverture est meilleure que dans bien des campagnes françaises. [Le détail est ici](/blog/internet-vietnam/)." },
+        { "p": "Ce que nous apportons, et qui n'est pas un argument de vente : un numéro vietnamien joignable pendant tout le séjour. Un taxi qui refuse un prix convenu, un hôtel qui se trompe de chambre, un malaise un dimanche — ces situations se règlent en trente secondes au téléphone par quelqu'un qui parle la langue, et en une heure pénible sans. Notre [outil d'itinéraire](/organiser-son-voyage-au-vietnam/) construit le parcours, et ce qui suit se traite à deux." }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Le Vietnam est-il un pays sûr pour les touristes ?",
+      "a": "Oui. La violence envers les voyageurs y est rare, et le pays est l'un des plus sûrs d'Asie du Sud-Est sur ce point. Les risques réels sont ailleurs : la circulation d'abord, qui est le premier danger physique du voyage, puis le vol à l'arraché depuis une moto, surtout à Hô Chi Minh-Ville en soirée, et quelques arnaques de taxi et de change."
+    },
+    {
+      "q": "Quels sont les vrais dangers au Vietnam ?",
+      "a": "Dans l'ordre de fréquence : la traversée des rues et la circulation à moto, le sac ou le téléphone arraché par un deux-roues en passant, les taxis au compteur truqué, et la monnaie mal rendue — les billets de 20 000 et de 500 000 dongs se ressemblent. L'agression physique sur un voyageur est très rare et ne constitue pas le risque de cette destination."
+    },
+    {
+      "q": "Comment éviter le vol à l'arraché au Vietnam ?",
+      "a": "Trois gestes suffisent. Ne pas sortir son téléphone sur le trottoir : on s'arrête dans un café pour consulter une carte. Porter le sac côté mur, en bandoulière croisée. Et laisser à l'hôtel ce qui n'a pas besoin de sortir — passeport au coffre, une seule carte bancaire sur soi. Si cela arrive, on lâche le sac : un bras tiré par une moto en mouvement, c'est une fracture."
+    },
+    {
+      "q": "Une femme peut-elle voyager seule au Vietnam ?",
+      "a": "Oui, et c'est l'une des destinations d'Asie les plus simples pour cela. Les voyageuses nous rapportent un harcèlement de rue nettement moins présent qu'en Europe. L'inconfort, quand il existe, vient de la sollicitation commerciale sur les sites très fréquentés, pas d'un sentiment d'insécurité."
+    },
+    {
+      "q": "Faut-il louer une moto au Vietnam ?",
+      "a": "Nous ne le recommandons à personne qui n'en conduit pas régulièrement en France. Le permis international est exigé pour être couvert, l'assurance le vérifie en cas d'accident, et le trafic vietnamien n'est pas un endroit où apprendre. Une alternative existe partout, y compris sur la boucle de Ha Giang, où l'on se fait conduire."
+    },
+    {
+      "q": "Quels numéros d'urgence au Vietnam ?",
+      "a": "Police 113, pompiers 114, ambulance 115. Relevez aussi les coordonnées de l'ambassade de France à Hanoï et du consulat général à Hô Chi Minh-Ville sur vn.diplomatie.gouv.fr avant de partir. Prenez surtout une carte SIM locale en arrivant : sans donnée mobile, pas de Grab, pas de carte et pas d'appel, et c'est le vrai facteur de sécurité du voyage."
+    }
+  ]
+}
