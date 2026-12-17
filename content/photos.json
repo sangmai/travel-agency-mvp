@@ -502,5 +502,41 @@
       "licence": "Pexels",
       "page": "https://www.pexels.com/photo/bustling-street-scene-in-hanoi-vietnam-39623585/"
     }
+  },
+  "homestay-hagiang": {
+    "file": "homestay-hagiang.jpg",
+    "alt": "Maison traditionnelle en terre crue restaurée en maison d'hôtes à Lung Cu, volets de bois, guirlande d'ampoules et épis de maïs suspendus sous l'auvent",
+    "place": "Lung Cu, Ha Giang",
+    "lat": 23,
+    "credit": {
+      "title": "Charming Traditional House in Lung Cu, Vietnam",
+      "author": "50k. jpe",
+      "licence": "Pexels",
+      "page": "https://www.pexels.com/photo/charming-traditional-house-in-lung-cu-vietnam-38780815/"
+    }
+  },
+  "lang-co": {
+    "file": "lang-co.jpg",
+    "alt": "Le lagon et la plage de Lang Co sous un ciel bas de saison des pluies, barques de pêche échouées et montagnes du col des Nuages à l'arrière-plan",
+    "place": "Lang Co, entre Hué et Da Nang",
+    "lat": 16,
+    "credit": {
+      "title": "Lang Co Beach, Vietnam",
+      "author": "Vincent Nguyen",
+      "licence": "Pexels",
+      "page": "https://www.pexels.com/photo/lang-co-beach-vietnam-15394107/"
+    }
+  },
+  "velo-rizieres": {
+    "file": "velo-rizieres.jpg",
+    "alt": "Trois cyclistes en chapeau conique sur un chemin plat longeant une rizière mûre, dans la campagne de Kon Tum",
+    "place": "Kon Tum",
+    "lat": 14,
+    "credit": {
+      "title": "Cyclists Riding Through Kon Tum's Golden Rice Fields",
+      "author": "Thái Trường Giang",
+      "licence": "Pexels",
+      "page": "https://www.pexels.com/photo/cyclists-riding-through-kon-tum-s-golden-rice-fields-34544463/"
+    }
   }
 }

@@ -1,0 +1,128 @@
+{
+  "slug": "vietnam-tout-compris",
+  "title": "Voyage au Vietnam « tout compris » : ce que ça veut dire",
+  "description": "Le mot ne veut pas dire la même chose chez deux agences. Ce qui est toujours inclus, ce qui ne l'est jamais, et les six lignes à vérifier sur un devis.",
+  "ogTitle": "Vietnam tout compris : ce qui est vraiment inclus",
+  "ogDescription": "Vols, repas, pourboires, assurance, suppléments : la liste de ce que « tout compris » recouvre, et de ce qu'il cache.",
+  "photo": "hanoi-matin",
+  "photoAlt": "Marchande ambulante poussant son vélo chargé de fleurs dans une rue de Hanoï au petit matin",
+  "datePublished": "2026-12-17",
+  "dateModified": "2026-12-17",
+  "author": "",
+  "chapo": "Deux devis « tout compris » au même prix ne contiennent presque jamais la même chose.",
+  "lede": "**« Tout compris » n'est pas une norme : c'est un argument commercial, et chaque agence y met ce qu'elle veut.** Deux devis affichés au même prix pour le même itinéraire peuvent différer de huit cents euros une fois les vols, les déjeuners, les entrées et le supplément chambre individuelle remis dans le calcul. Cette page dit ce que le terme recouvre habituellement, ce qu'il ne recouvre jamais, et les six lignes à vérifier avant de comparer deux propositions.",
+  "sections": [
+    {
+      "h2": "Ce que le mot recouvre, et ce qu'il ne recouvre pas",
+      "blocs": [
+        { "p": "**Dans la pratique du voyage sur mesure au Vietnam, le périmètre habituel est celui-ci — mais rien ne l'impose, et c'est tout le problème.**" },
+        {
+          "tableau": {
+            "legende": "Le périmètre courant d'un circuit « tout compris »",
+            "colonnes": ["Poste", "Habituellement inclus ?"],
+            "lignes": [
+              ["Hébergement, petits-déjeuners", "oui"],
+              ["Transferts, voiture et chauffeur privés", "oui"],
+              ["Guide francophone sur les étapes prévues", "oui, à vérifier"],
+              ["Entrées des sites du programme", "oui, à vérifier"],
+              ["Croisière en baie, pension complète à bord", "oui"],
+              ["Déjeuners et dîners hors croisière", "variable — le poste n°1 d'écart"],
+              ["Vols intérieurs", "variable"],
+              ["Vol international", "le plus souvent non"],
+              ["Assurance", "non"],
+              ["Visa", "non"],
+              ["Pourboires", "non"],
+              ["Boissons", "non"]
+            ]
+          }
+        },
+        { "p": "La ligne des repas est celle qui creuse le plus l'écart entre deux devis. Un circuit de quinze jours compte une trentaine de déjeuners et dîners ; à dix à quinze euros l'un dans un bon restaurant local, l'écart dépasse facilement trois cents euros par personne." },
+        { "p": "Notre position, et c'est un choix assumé : nous n'incluons pas les repas hors croisière. Non pour afficher un prix plus bas, mais parce qu'un circuit où les trente repas sont réservés d'avance enferme le voyageur dans des restaurants choisis pour leur capacité d'accueil, pas pour leur cuisine — et qu'au Vietnam, c'est précisément ce qu'il ne faut pas faire. [Notre page cuisine explique où l'on mange réellement bien](/vietnam-cuisine/)." }
+      ]
+    },
+    {
+      "h2": "Les six lignes à vérifier sur un devis",
+      "blocs": [
+        { "p": "**Elles suffisent à rendre deux propositions comparables, et elles se vérifient en cinq minutes.**" },
+        {
+          "ol": [
+            "**Le vol international est-il dedans ?** C'est 600 à 950 € par personne sur Paris–Hanoï selon la saison. Un devis qui l'inclut et un autre qui ne l'inclut pas ne se comparent pas.",
+            "**Combien de repas, et lesquels ?** Demandez le chiffre, pas la formule. « Pension complète » et « demi-pension » ne veulent rien dire tant qu'on ne sait pas combien de jours sont concernés.",
+            "**Le guide est-il sur toutes les étapes ou seulement sur certaines ?** Un guide francophone permanent et un guide local ponctuel ne coûtent pas la même chose, et ne donnent pas le même voyage.",
+            "**Les vols intérieurs sont-ils inclus, et en quelle classe de bagage ?** Les compagnies vietnamiennes appliquent des franchises bagages plus basses que le vol international.",
+            "**Quel est le supplément chambre individuelle ?** Il est rarement affiché en première page et pèse lourd sur un voyage en solo.",
+            "**Que se passe-t-il en cas d'annulation ?** Le barème, les dates de bascule, et qui encaisse l'acompte."
+          ]
+        },
+        { "p": "Une septième, qui n'est pas une ligne de devis mais qui en dit plus que les six autres : demandez le nom des hôtels, pas leur catégorie. « 4 étoiles à Hué » ne renseigne sur rien ; un nom se vérifie en trente secondes." }
+      ]
+    },
+    {
+      "h2": "Les étoiles, et pourquoi elles ne veulent pas dire la même chose ici",
+      "blocs": [
+        { "p": "**Un 4 étoiles vietnamien n'est pas un 4 étoiles français, et l'écart va dans les deux sens.**" },
+        { "p": "Le classement hôtelier vietnamien est national et ses critères portent surtout sur les équipements : nombre de chambres, présence d'un restaurant, d'une piscine, d'un ascenseur. Il ne mesure ni le service, ni l'emplacement, ni l'état réel du bâtiment. Un 4 étoiles récent dans une ville secondaire peut être excellent ; un 4 étoiles ancien dans une grande ville peut être fatigué." },
+        { "p": "L'écart le plus utile à connaître va dans l'autre sens : les plus belles adresses du pays ne sont souvent pas classées du tout. Une maison d'hôtes de six chambres à Hoi An, un lodge à Pu Luong, une maison sur pilotis à Ha Giang ne rentrent dans aucune catégorie — et ce sont souvent les nuits dont les voyageurs parlent au retour." },
+        { "p": "C'est pour cela que nous décrivons les hébergements par leur nom et leur nature plutôt que par des étoiles, et que certaines étapes de nos circuits n'ont pas d'équivalent cinq étoiles — [nous expliquons où, et pourquoi](/voyage-luxe-vietnam/)." },
+        { "photo": "homestay-hagiang" }
+      ]
+    },
+    {
+      "h2": "Ce qui n'est jamais compris, et ce que ça coûte",
+      "blocs": [
+        { "p": "**Quatre postes restent à votre charge quelle que soit l'agence. Mieux vaut les budgéter que les découvrir.**" },
+        {
+          "tableau": {
+            "legende": "À ajouter au prix affiché",
+            "colonnes": ["Poste", "Ordre de grandeur", "Remarque"],
+            "lignes": [
+              ["Assurance voyage", "3 à 5 % du montant", "Jamais incluse ; vérifiez ce que couvre déjà votre carte"],
+              ["Visa", "selon la formule", "E-visa en ligne dans la plupart des cas"],
+              ["Pourboires guide et chauffeur", "à votre appréciation", "En main propre, jamais via l'agence"],
+              ["Repas et boissons hors programme", "10 à 15 € le repas", "Moins dans une cantine de quartier"],
+              ["Souvenirs, blanchisserie, SIM", "variable", "Quelques euros chacun"]
+            ]
+          }
+        },
+        { "p": "Sur les pourboires, nous tenons à l'écrire : ils ne figurent dans aucun de nos devis et ne sont jamais prélevés par l'agence. Ils vont directement à la personne. Une agence qui les facture en amont devrait vous expliquer pourquoi — et ce qu'elle en reverse." },
+        { "p": "[Notre page budget](/budget-voyage-vietnam/) donne les montants poste par poste, et [celle sur l'assurance](/blog/assurance-vietnam/) dit ce qu'elle couvre réellement et ce qu'elle ne couvre pas." }
+      ]
+    },
+    {
+      "h2": "« Tout compris » et sur mesure : est-ce compatible ?",
+      "blocs": [
+        { "p": "**Oui, et c'est même le format le plus courant du voyage sur mesure au Vietnam. Le malentendu vient d'ailleurs : « tout compris » évoque le club de vacances, alors qu'il s'agit ici d'un circuit entièrement organisé.**" },
+        { "p": "Concrètement : l'itinéraire est construit avec vous, les hôtels sont nommés, la voiture et le chauffeur sont à vous seuls, le guide est francophone, et tout est réservé et payé avant le départ sauf les repas libres. Vous n'avez rien à organiser sur place, et vous n'êtes avec personne d'autre." },
+        { "p": "Ce que ce format n'est pas : un forfait en village-club, une pension complète en buffet, ou un groupe de vingt personnes avec un drapeau. [La différence entre sur mesure et circuit organisé est détaillée ici](/blog/voyage-sur-mesure-ou-circuit-organise/)." },
+        { "p": "Et ce que nous ne faisons pas, parce que la question revient : nous ne vendons pas de séjour en resort seul, ni de formule « all inclusive » au sens balnéaire. Le Vietnam est un pays de circuit ; la plage s'y ajoute à la fin — [nous expliquons où et quand](/blog/plages-vietnam-extension-balneaire/)." },
+        { "p": "Pour obtenir un chiffre sur votre propre itinéraire plutôt qu'une fourchette : notre [outil d'itinéraire](/organiser-son-voyage-au-vietnam/) construit le parcours, et le devis qui en découle détaille ligne par ligne ce qui est dedans. Gratuit, et sous quarante-huit heures." }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Que comprend un voyage au Vietnam « tout compris » ?",
+      "a": "Habituellement : l'hébergement avec petits-déjeuners, les transferts en voiture privée avec chauffeur, le guide francophone, les entrées des sites du programme et la pension complète à bord de la croisière en baie. Mais le terme n'est pas normé : les repas hors croisière, les vols intérieurs et le vol international varient d'une agence à l'autre, et c'est là que se creuse l'écart entre deux devis."
+    },
+    {
+      "q": "Le vol est-il inclus dans un circuit au Vietnam ?",
+      "a": "Le plus souvent non pour le vol international, qui représente 600 à 950 € par personne sur Paris–Hanoï selon la saison. Les vols intérieurs, eux, sont parfois inclus et parfois non. C'est la première chose à vérifier avant de comparer deux propositions : un devis qui inclut le vol et un autre qui ne l'inclut pas ne se comparent pas."
+    },
+    {
+      "q": "Les repas sont-ils compris dans un circuit au Vietnam ?",
+      "a": "Cela dépend de l'agence, et c'est le poste qui creuse le plus l'écart entre deux devis : un circuit de quinze jours compte une trentaine de déjeuners et dîners, soit plus de trois cents euros par personne. Nous ne les incluons pas hors croisière, délibérément — un circuit où les trente repas sont réservés d'avance enferme dans des restaurants choisis pour leur capacité d'accueil, pas pour leur cuisine."
+    },
+    {
+      "q": "Qu'est-ce qui n'est jamais inclus dans un voyage au Vietnam ?",
+      "a": "Quatre postes restent à votre charge quelle que soit l'agence : l'assurance voyage, le visa, les pourboires du guide et du chauffeur, et les boissons. Les pourboires ne devraient jamais être prélevés par l'agence : ils se donnent en main propre, à la personne, à la fin du parcours."
+    },
+    {
+      "q": "Un 4 étoiles au Vietnam vaut-il un 4 étoiles en France ?",
+      "a": "Pas nécessairement, et l'écart va dans les deux sens. Le classement vietnamien porte surtout sur les équipements — nombre de chambres, piscine, ascenseur — et non sur le service ou l'état du bâtiment. Surtout, les plus belles adresses du pays ne sont souvent pas classées du tout : maisons d'hôtes, lodges, maisons sur pilotis. Demandez le nom de l'hôtel, pas sa catégorie."
+    },
+    {
+      "q": "Un voyage sur mesure peut-il être tout compris ?",
+      "a": "Oui, et c'est le format le plus courant. L'itinéraire est construit avec vous, les hôtels sont nommés, la voiture et le chauffeur sont à vous seuls, le guide est francophone, et tout est réservé avant le départ sauf les repas libres. Ce n'est pas un forfait en village-club : vous n'avez rien à organiser sur place, et vous n'êtes avec personne d'autre."
+    }
+  ]
+}

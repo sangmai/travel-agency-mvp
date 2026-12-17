@@ -1,0 +1,136 @@
+{
+  "slug": "plages-vietnam-extension-balneaire",
+  "title": "Plages du Vietnam : où finir son circuit, et quand",
+  "description": "Phu Quoc, Nha Trang, Mui Ne, Con Dao, Hoi An : chaque côte a sa saison, et elle ne coïncide pas toujours avec celle de votre circuit. Le calendrier réel.",
+  "ogTitle": "Où ajouter la plage après un circuit au Vietnam",
+  "ogDescription": "Trois mers, trois calendriers. Le piège : la meilleure saison pour la plage n'est pas celle de votre itinéraire.",
+  "photo": "phuquoc",
+  "photoAlt": "Eau turquoise et sable clair bordés de cocotiers sur une plage de l'île de Phu Quoc, dans le golfe de Thaïlande",
+  "datePublished": "2026-12-17",
+  "dateModified": "2026-12-17",
+  "author": "",
+  "chapo": "Le piège n'est pas de choisir la mauvaise plage. C'est de la choisir au mauvais mois.",
+  "lede": "**Le Vietnam borde trois mers aux calendriers différents, et c'est la seule chose qu'il faut vraiment comprendre avant d'ajouter des jours de plage à un circuit.** En octobre, Hoi An peut être sous l'eau pendant que Phu Quoc sort de sa saison humide ; en juillet, la côte centrale est au mieux quand le golfe de Thaïlande reçoit la mousson. Ajouter une étape balnéaire n'est donc pas une question de goût mais de date — et la bonne réponse change selon le mois où vous partez.",
+  "sections": [
+    {
+      "h2": "Trois mers, trois calendriers",
+      "blocs": [
+        { "p": "**C'est le tableau qui décide de tout, et presque aucune page ne le présente ainsi.** Les plages vietnamiennes ne partagent pas une saison commune : elles s'opposent." },
+        {
+          "tableau": {
+            "legende": "La saison balnéaire selon la côte",
+            "colonnes": ["Côte", "Lieux", "Bonne période", "À éviter"],
+            "lignes": [
+              ["Centre (mer de Chine)", "Da Nang, Hoi An, Lang Co, Quy Nhon", "Avr – août", "Oct – déc"],
+              ["Sud-Est", "Nha Trang, Mui Ne, Vung Tau", "Jan – août", "Oct – nov"],
+              ["Golfe de Thaïlande", "Phu Quoc", "Nov – avr", "Juin – sept"],
+              ["Large du Sud", "Con Dao", "Nov – avr", "Juin – sept"],
+              ["Nord (baie)", "Cat Ba, Ha Long", "Mai – sept", "Déc – fév"]
+            ],
+            "note": "Déduit de notre calendrier des saisons : le Centre est déconseillé en octobre, le Nord est frais de décembre à février."
+          }
+        },
+        { "p": "La ligne qui compte vraiment est la troisième. **Phu Quoc fonctionne exactement quand le Centre ne fonctionne pas**, et c'est ce qui en fait la solution de repli des circuits d'hiver — précisément la saison où la plupart des Français partent au Vietnam." },
+        { "p": "L'erreur classique : prévoir trois jours à Hoi An en novembre « puisqu'on y est ». La vieille ville vaut le détour toute l'année, la plage d'An Bang non — mer agitée, ciel bas, et les inondations ne sont pas rares. [Notre calendrier détaillé est ici](/quand-partir-au-vietnam/)." },
+        { "photo": "lang-co" }
+      ]
+    },
+    {
+      "h2": "Phu Quoc : le choix par défaut de l'hiver",
+      "blocs": [
+        { "p": "**C'est l'île qui marche quand le reste du pays est en saison fraîche, et c'est la raison principale de son succès auprès des voyageurs français.**" },
+        { "p": "Comptez deux nuits au minimum, trois idéalement. En dessous, le vol depuis Saïgon — une heure, plus les transferts — consomme l'essentiel du séjour. L'île est grande : le nord est encore forestier et le parc national couvre plus de la moitié de la surface, le sud concentre les complexes hôteliers et l'ouest les couchers de soleil." },
+        { "p": "Ce que nous disons aux voyageurs qui hésitent : Phu Quoc n'est pas une île déserte et ne l'est plus depuis longtemps. Le développement hôtelier y est massif, le téléphérique de Hon Thom est le plus long du monde au-dessus de la mer, et les plages les plus accessibles sont très fréquentées. En échange, on y trouve de vraies infrastructures, une exemption de visa et un vol direct depuis Saïgon ou Hanoï." },
+        { "p": "Le point administratif qui vaut la peine d'être vérifié : Phu Quoc bénéficie d'une exemption de visa propre, sous conditions de durée et de vol. Elle ne dispense pas du visa si l'on entre d'abord sur le continent. [Notre page visa détaille les cas](/visa-vietnam/), et [celle sur l'APEC 2027](/blog/phu-quoc-apec-2027/) explique ce qui change sur l'île cette année-là." }
+      ]
+    },
+    {
+      "h2": "Nha Trang et Mui Ne : ce qu'il faut savoir avant",
+      "blocs": [
+        { "p": "**Ce sont les deux stations balnéaires les plus connues du pays, et ce sont aussi les deux que nous proposons le moins. Voici pourquoi, sans détour.**" },
+        {
+          "ul": [
+            "**Nha Trang** est une ville de front de mer avec une plage de six kilomètres et une clientèle très majoritairement russe puis coréenne. Les infrastructures sont excellentes, les prix bas, et l'ambiance est celle d'une station balnéaire internationale — ce qui est exactement ce que certains cherchent, et exactement ce que d'autres fuient. Les îles au large, en revanche, valent la sortie en bateau.",
+            "**Mui Ne** vit du vent. C'est le meilleur spot de kitesurf du pays, saison de novembre à avril, avec les dunes rouges et blanches de Phan Thiet à proximité. Hors kitesurf, la plage se réduit par endroits à cause de l'érosion et la baignade n'y est pas toujours confortable.",
+            "**Quy Nhon** est l'alternative que nous conseillons réellement sur la côte centrale : encore peu fréquentée par les Européens, des plages franches, et un intérêt archéologique cham qui manque aux deux autres."
+          ]
+        },
+        { "p": "Un mot d'honnêteté commerciale : si votre objectif est une semaine de plage pure avec un hôtel les pieds dans l'eau, la Thaïlande et les Philippines font cela mieux et moins cher. Le Vietnam est un pays de circuit où la plage est une respiration, pas une destination balnéaire au sens où on l'entend aux Maldives. [Nous comparons le Vietnam et la Thaïlande ici](/vietnam-ou-thailande/)." },
+        { "p": "[Notre page sur Quy Nhon](/blog/quy-nhon/) décrit ce qu'on y trouve et ce qu'on n'y trouve pas." }
+      ]
+    },
+    {
+      "h2": "Con Dao, l'autre option, et celle que peu de gens prennent",
+      "blocs": [
+        { "p": "**Un archipel à cinquante minutes de vol de Saïgon, un parc national, des tortues qui pondent de mai à octobre, et une histoire pénitentiaire qui en fait autre chose qu'une plage.**" },
+        { "p": "Con Dao est l'endroit que nous proposons aux voyageurs qui veulent vraiment décrocher. Peu de monde, pas de vie nocturne, des plages désertes, et un bagne colonial puis sud-vietnamien que l'on visite et qui est l'un des lieux de mémoire les plus forts du pays." },
+        { "p": "Les contraintes sont réelles : deux nuits minimum, trois idéalement, l'avion est le seul accès confortable, les vols sont limités et chers rapportés à la distance, et l'hébergement est restreint — il faut donc réserver tôt. La saison utile est la même que Phu Quoc, de novembre à avril." },
+        { "p": "Ce que Con Dao a et que Phu Quoc n'a plus : le silence." }
+      ]
+    },
+    {
+      "h2": "Combien de nuits, et où les prendre dans l'itinéraire",
+      "blocs": [
+        { "p": "**La plage se met à la fin, jamais au milieu, et elle coûte au minimum trois nuits en comptant le transfert.**" },
+        {
+          "tableau": {
+            "legende": "Ce que coûte réellement une extension balnéaire",
+            "colonnes": ["Destination", "Nuits min.", "Accès depuis", "Vol"],
+            "lignes": [
+              ["Phu Quoc", "2 (3 idéal)", "Saïgon ou Hanoï", "1 h / 2 h 10"],
+              ["Con Dao", "2 (3 idéal)", "Saïgon", "50 min"],
+              ["Nha Trang", "2", "Saïgon, ou train depuis Da Nang", "1 h"],
+              ["Mui Ne", "2", "Saïgon par la route", "4 h de route"],
+              ["Quy Nhon", "2", "Da Nang par la route ou le train", "4 h"],
+              ["Hoi An / An Bang", "0", "déjà sur l'itinéraire", "—"]
+            ]
+          }
+        },
+        { "p": "La dernière ligne est la plus utile : si votre circuit passe par Hoi An entre avril et août, vous avez déjà la plage et il n'y a rien à ajouter. An Bang est à quinze minutes de vélo de la vieille ville, et c'est de loin l'extension balnéaire la moins chère qui existe." },
+        { "p": "La mettre à la fin n'est pas une convention : un circuit vietnamien est dense — routes, marchés, lever tôt — et trois jours de plage avant le vol retour font une vraie différence sur la fatigue du retour. L'inverse, commencer par la plage, revient à utiliser ses meilleures journées à ne rien faire alors qu'on est encore décalé." },
+        { "p": "Pour poser ces nuits et vérifier que le compte tombe juste, notre [outil d'itinéraire](/organiser-son-voyage-au-vietnam/) additionne les étapes et les trajets. [Le tableau des nuits par étape](/blog/combien-de-nuits-par-etape/) donne le minimum et l'idéal pour vingt-trois destinations." }
+      ]
+    },
+    {
+      "h2": "Les quatre erreurs que nous voyons le plus",
+      "blocs": [
+        { "p": "**Aucune ne tient au choix de la plage. Toutes tiennent au calendrier ou au compte des jours.**" },
+        {
+          "ol": [
+            "**Réserver la plage du Centre en octobre ou novembre.** C'est la saison des pluies à Hué et Hoi An, et le mois où la région est classée déconseillée dans notre calendrier. Le circuit reste bon ; la plage non.",
+            "**Prévoir une seule nuit.** Avec un vol intérieur de part et d'autre, une nuit à Phu Quoc revient à passer deux demi-journées en transit pour un seul après-midi sur le sable.",
+            "**Mettre la plage au milieu.** Elle coupe l'élan du circuit, et l'on repart ensuite enchaîner les routes avec la fatigue en plus.",
+            "**Attendre pour réserver.** Phu Quoc et Con Dao en haute saison européenne — décembre à mars — se remplissent des mois à l'avance, et Con Dao a très peu de lits. [Les délais de réservation sont détaillés ici](/blog/reserver-a-l-avance-vietnam/)."
+          ]
+        },
+        { "p": "Une dernière remarque, qui vaut pour tout le reste de cette page : nous ne vendons pas de séjour balnéaire seul. L'extension se construit au bout d'un circuit, parce que c'est là qu'elle a du sens — et parce que trois jours de plage ne justifient pas douze heures d'avion." }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quelle est la plus belle plage du Vietnam ?",
+      "a": "Cela dépend du mois, pas du goût. De novembre à avril, Phu Quoc et Con Dao sont les seules vraiment fiables : elles bordent le golfe de Thaïlande et fonctionnent quand le reste du pays est en saison fraîche. D'avril à août, la côte centrale prend le relais — An Bang près de Hoi An, Quy Nhon, Lang Co. Con Dao est la plus préservée, Phu Quoc la plus équipée."
+    },
+    {
+      "q": "Quand ajouter une extension balnéaire à un circuit au Vietnam ?",
+      "a": "À la fin, jamais au milieu. Un circuit vietnamien est dense — routes, marchés, levers tôt — et trois jours de plage avant le vol retour changent vraiment la fatigue du retour. Commencer par la plage revient à passer ses meilleures journées à ne rien faire alors qu'on est encore décalé."
+    },
+    {
+      "q": "Peut-on se baigner au Vietnam en octobre ou novembre ?",
+      "a": "Pas sur la côte centrale : octobre est la saison des pluies à Hué et Hoi An, avec un risque réel d'inondation, et la mer y est agitée. En revanche Phu Quoc et Con Dao sortent de leur saison humide en novembre et deviennent alors les meilleures options du pays. C'est l'exact opposé de l'été."
+    },
+    {
+      "q": "Combien de nuits prévoir pour la plage au Vietnam ?",
+      "a": "Deux au minimum, trois idéalement, pour Phu Quoc, Con Dao, Nha Trang, Mui Ne ou Quy Nhon. Une seule nuit n'a pas de sens : avec un vol intérieur de part et d'autre, elle revient à deux demi-journées de transit pour un après-midi sur le sable. Exception : si votre circuit passe par Hoi An entre avril et août, An Bang est à quinze minutes de vélo et ne coûte aucune nuit supplémentaire."
+    },
+    {
+      "q": "Faut-il un visa pour Phu Quoc ?",
+      "a": "Phu Quoc bénéficie d'une exemption de visa qui lui est propre, sous conditions de durée de séjour et de type de vol. Elle ne dispense pas du visa si vous entrez d'abord sur le continent vietnamien, ce qui est le cas de la grande majorité des circuits. Vérifiez votre cas précis : l'exemption s'applique à un trajet, pas à une personne."
+    },
+    {
+      "q": "Nha Trang ou Phu Quoc : que choisir ?",
+      "a": "Phu Quoc de novembre à avril, Nha Trang de janvier à août — leurs saisons ne se recouvrent qu'en partie. Sur le caractère : Nha Trang est une ville de front de mer très fréquentée, avec une clientèle majoritairement russe et coréenne et des prix bas ; Phu Quoc est une île équipée, avec un parc national au nord et une exemption de visa. Pour du calme, ni l'une ni l'autre : Con Dao."
+    }
+  ]
+}

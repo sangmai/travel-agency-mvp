@@ -544,5 +544,44 @@
       1920
     ],
     "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAsAA4BaJZwAD4/MYgX6tq8AAP47i9XlHux2vSxPcDiC/+AstbEmQtvZ0jtlmmYLiBNVBOlisHaJkPnKYXvHiJp7XjGp9KXtl131LA2vEr/D4S4AAA=="
+  },
+  "homestay-hagiang": {
+    "w": 1920,
+    "h": 1280,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQAAsAA4BaJYgCdADw1Cdr6f3OAAD+5DIhgYEBOr6HF9+4DIEn08igo9Cw/IF5lznY7OwPWrmBvsWta86JKffLZaCWcjTUBmW6SvXAAAA="
+  },
+  "lang-co": {
+    "w": 1920,
+    "h": 1280,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAQCdASoQAAsAA4BaJQBOgB5qllkAAP7rah+LqPgbPC/kXQ/t3tTYAt7ZIi3gfRFDVwZj8XdsKwCHiMrORJryZKeAAA=="
+  },
+  "velo-rizieres": {
+    "w": 1920,
+    "h": 1280,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoQAAsAA4BaJbACdGuAAsrPhYsRUAD+4YZf7fPSYlFSZj/U/dNlmlq1FDpjYaClOkioiLmmRQOeU413++BMj+Tpy8TXFfmnygAAAA=="
   }
 }

@@ -1,0 +1,125 @@
+{
+  "slug": "vietnam-a-velo",
+  "title": "Le Vietnam à vélo : où ça marche, et où ça ne marche pas",
+  "description": "Les demi-journées à vélo qui valent le détour — Tam Coc, Mai Chau, Tra Que, Phong Nha — et pourquoi nous ne proposons pas de circuit vélo d'un bout à l'autre.",
+  "ogTitle": "Le Vietnam à vélo : les étapes qui s'y prêtent",
+  "ogDescription": "Cinq boucles plates et sans circulation, et la vérité sur le circuit vélo longue distance au Vietnam.",
+  "photo": "velo-rizieres",
+  "photoAlt": "Trois cyclistes en chapeau conique sur un chemin plat longeant une rizière mûre, dans la campagne vietnamienne",
+  "datePublished": "2026-12-17",
+  "dateModified": "2026-12-17",
+  "author": "",
+  "chapo": "Deux heures de vélo dans une vallée valent mieux qu'une semaine sur la nationale 1.",
+  "lede": "**Le vélo est l'une des meilleures façons de voir la campagne vietnamienne, et l'une des pires de traverser le pays.** La différence tient à une chose : les petites routes de vallée et les digues de rizière sont plates, désertes et magnifiques ; la nationale 1, qui relie Hanoï à Saïgon, est un axe à camions sans accotement et sous 35 °C. Cette page dit où le vélo fonctionne réellement, à quelle saison, et pourquoi nous ne vendons pas de circuit vélo longue distance.",
+  "sections": [
+    {
+      "h2": "Les cinq étapes qui s'y prêtent vraiment",
+      "blocs": [
+        { "p": "**Toutes sont plates, toutes tiennent en une demi-journée, et toutes figurent déjà dans nos itinéraires.** Ce ne sont pas des options exotiques : c'est ainsi que l'on visite ces endroits." },
+        {
+          "tableau": {
+            "legende": "Où pédaler, et ce qu'on y voit",
+            "colonnes": ["Étape", "Durée", "Terrain", "Ce qu'on traverse"],
+            "lignes": [
+              ["Tam Coc / Ninh Binh", "2 – 3 h", "Plat", "Digues entre les rizières et les pitons calcaires"],
+              ["Mai Chau", "2 – 4 h", "Plat", "Plaine, villages thaï blancs, maisons sur pilotis"],
+              ["Tra Que / An Bang, Hoi An", "2 h", "Plat", "Jardins maraîchers, pistes de sable, plage"],
+              ["Phong Nha, vallée de Bong Lai", "3 h", "Plat", "Fermes, rivière, bars de campagne"],
+              ["Hué, rive de la rivière des Parfums", "2 h", "Plat", "Tombeaux impériaux, villages d'artisans"]
+            ]
+          }
+        },
+        { "p": "La meilleure des cinq, et de loin, est Tam Coc : on roule sur des digues d'un mètre de large entre des rizières, avec les pitons calcaires tout autour, et l'on ne croise pas une voiture. Deux heures suffisent, et c'est le genre de moment dont les voyageurs parlent au retour." },
+        { "p": "Hoi An est la plus pratique : la plupart des hôtels prêtent des vélos de ville, les jardins de Tra Que sont à dix minutes et la plage d'An Bang à quatre kilomètres de piste plate. Rien à réserver, rien à organiser." },
+        { "p": "[Le tableau des nuits par étape](/blog/combien-de-nuits-par-etape/) dit combien de temps prévoir dans chacun de ces lieux — et c'est souvent la nuit supplémentaire qui libère la demi-journée de vélo." }
+      ]
+    },
+    {
+      "h2": "Pourquoi nous ne vendons pas de circuit vélo d'un bout à l'autre",
+      "blocs": [
+        { "p": "**Parce que ce que l'on y gagne ne compense pas ce que l'on y perd, et nous préférons le dire avant plutôt qu'au retour.**" },
+        {
+          "ol": [
+            "**La route.** Entre les régions, il n'existe souvent qu'un seul axe, et c'est celui des camions. La nationale 1 n'a pas d'accotement cyclable sur l'essentiel de son tracé.",
+            "**La chaleur et l'humidité.** Pédaler quatre heures par 33 °C avec 80 % d'humidité n'est pas la même chose que la même sortie en Bourgogne. Les journées utiles se réduisent au matin.",
+            "**La saison.** La fenêtre vraiment confortable — sec, pas trop chaud — ne dure que deux à trois mois par région, et elle ne coïncide pas d'une région à l'autre.",
+            "**Le rapport distance-intérêt.** 1 650 kilomètres séparent Hanoï de Saïgon. La majorité se fait dans des paysages ordinaires, et c'est précisément la partie qu'un circuit classique franchit en train de nuit pendant qu'on dort."
+          ]
+        },
+        { "p": "Des voyagistes spécialisés organisent de vrais circuits vélo au Vietnam, avec véhicule d'assistance, étapes calibrées et mécanicien. C'est un métier, ce n'est pas le nôtre, et une agence qui improvise cela expose ses clients. Si c'est votre projet, adressez-vous à un spécialiste du cyclotourisme plutôt qu'à nous." },
+        { "p": "Ce que nous faisons, en revanche : intégrer deux à quatre boucles d'une demi-journée dans un circuit normal, avec vélos fournis, un guide qui connaît les chemins, et le véhicule qui récupère ceux qui préfèrent s'arrêter. C'est la formule qui satisfait presque tout le monde." }
+      ]
+    },
+    {
+      "h2": "La saison, et c'est elle qui décide",
+      "blocs": [
+        { "p": "**Une sortie à vélo réussie dépend plus du mois que du lieu.**" },
+        {
+          "tableau": {
+            "legende": "Quand pédaler, région par région",
+            "colonnes": ["Région", "Bonne période", "Pourquoi pas le reste"],
+            "lignes": [
+              ["Nord (Ninh Binh, Mai Chau)", "Oct – avr", "Chaud et humide de mai à septembre"],
+              ["Centre (Hué, Hoi An, Phong Nha)", "Fév – mai", "Très chaud en été, pluies d'oct à déc"],
+              ["Sud (Mékong)", "Nov – avr", "Saison humide de mai à octobre"]
+            ],
+            "note": "Déduit de notre calendrier des saisons, appliqué à l'effort physique plutôt qu'à la visite."
+          }
+        },
+        { "p": "Le détail qui change tout : à Tam Coc, les rizières sont vertes en mai-juin et dorées fin mai puis début octobre selon l'année. Rouler entre des rizières jaunes et rouler entre des champs de boue n'est pas la même sortie, et l'écart tient à trois semaines." },
+        { "p": "Autre règle simple, valable partout : on part tôt. Entre sept et dix heures du matin, il fait 24 à 27 °C, la lumière est basse, et les villages sont en activité. À deux heures de l'après-midi, c'est une corvée. [Notre calendrier détaillé est ici](/quand-partir-au-vietnam/)." }
+      ]
+    },
+    {
+      "h2": "Le matériel, et ce qu'il ne faut pas attendre",
+      "blocs": [
+        { "p": "**Les vélos fournis sont des vélos de ville corrects, pas du matériel de cyclotouriste.**" },
+        {
+          "ul": [
+            "**Ce que vous trouverez** : un vélo de ville à cadre bas, souvent avec un panier, parfois à assistance électrique dans les hôtels récents. Suffisant pour deux à trois heures sur du plat.",
+            "**Ce que vous ne trouverez pas** : des pédales automatiques, un réglage de selle au millimètre, ou un VTT en bon état. Si vous avez des exigences, apportez vos pédales, votre selle et votre casque.",
+            "**Le casque** : pas systématiquement fourni, et rarement à la bonne taille. C'est le seul objet que nous conseillons d'emporter de France pour qui compte pédaler plusieurs fois.",
+            "**L'eau** : deux bouteilles par personne et par sortie, pas une. C'est l'erreur la plus fréquente, et la seule qui gâche vraiment une matinée."
+          ]
+        },
+        { "p": "Sur la location de vélo en autonomie : elle est simple et bon marché partout — quelques euros la journée — mais elle n'est assurée nulle part. Vérifiez ce que couvre votre contrat avant de partir seul sur une route partagée. [Nous détaillons ce que couvre réellement une assurance voyage](/blog/assurance-vietnam/)." },
+        { "p": "Et pour qui envisage le deux-roues motorisé plutôt que le vélo, notre position est différente et plus ferme : [nous l'expliquons ici](/blog/ha-giang-sans-moto/)." }
+      ]
+    },
+    {
+      "h2": "Glisser le vélo dans un itinéraire",
+      "blocs": [
+        { "p": "**Cela ne demande aucun aménagement particulier : il suffit d'une nuit de plus aux bons endroits.**" },
+        { "p": "Un circuit classique de quinze jours passe par Ninh Binh, Hué et Hoi An. Chacune de ces trois étapes contient une boucle à vélo d'une demi-journée, et il n'en faut pas davantage — trois sorties réparties sur deux semaines, c'est le bon dosage. Au-delà, le vélo cesse d'être un plaisir et devient un programme." },
+        { "p": "La seule étape qui demande une décision est Mai Chau, qui n'est pas sur la route Nord-Sud et ajoute une nuit. Elle en vaut la peine pour qui veut rouler dans une vallée de montagne plutôt qu'en plaine — c'est le paysage le plus différent des cinq." },
+        { "p": "Pour voir où ces demi-journées tiennent dans vos dates, notre [outil d'itinéraire](/organiser-son-voyage-au-vietnam/) construit le parcours et compte les nuits. Et notre circuit [en famille](/voyage-vietnam-famille/) est celui qui en contient le plus : les enfants pédalent, et les étapes sont calibrées pour cela." }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Peut-on visiter le Vietnam à vélo ?",
+      "a": "Par étapes, oui, et c'est même la meilleure façon de voir la campagne : Tam Coc, Mai Chau, les jardins de Tra Que près de Hoi An, la vallée de Bong Lai à Phong Nha et les rives de la rivière des Parfums à Hué sont plates, sans circulation et superbes. Traverser le pays à vélo est une autre affaire : entre les régions, il n'existe souvent qu'un axe, celui des camions."
+    },
+    {
+      "q": "Où faire du vélo au Vietnam ?",
+      "a": "Cinq endroits se prêtent vraiment à une demi-journée. Tam Coc à Ninh Binh, sur des digues d'un mètre de large entre les rizières et les pitons calcaires, est le meilleur. Viennent ensuite la plaine de Mai Chau, les jardins de Tra Que et la plage d'An Bang depuis Hoi An, la vallée de Bong Lai à Phong Nha, et les tombeaux impériaux de Hué par la rive."
+    },
+    {
+      "q": "Quelle est la meilleure saison pour le vélo au Vietnam ?",
+      "a": "Octobre à avril au Nord, février à mai au Centre, novembre à avril au Sud. Hors de ces fenêtres, la chaleur et l'humidité transforment une sortie agréable en corvée. Règle valable partout : partez entre sept et dix heures du matin, quand il fait 24 à 27 °C et que les villages sont en activité."
+    },
+    {
+      "q": "Organisez-vous des circuits vélo au Vietnam ?",
+      "a": "Non, pas de circuit vélo longue distance — c'est un métier de spécialiste, avec véhicule d'assistance et mécanicien, et ce n'est pas le nôtre. Nous intégrons en revanche deux à quatre boucles d'une demi-journée dans un circuit normal, avec vélos fournis, un guide qui connaît les chemins, et le véhicule qui récupère ceux qui préfèrent s'arrêter."
+    },
+    {
+      "q": "Les vélos sont-ils fournis par les hôtels au Vietnam ?",
+      "a": "Souvent, oui, surtout à Hoi An et à Ninh Binh : des vélos de ville à cadre bas, parfois à assistance électrique dans les établissements récents. N'attendez pas de matériel de cyclotouriste. Le casque n'est pas systématiquement fourni et rarement à la bonne taille : c'est le seul objet qu'il vaut la peine d'emporter de France si vous comptez pédaler plusieurs fois."
+    },
+    {
+      "q": "Combien de sorties à vélo prévoir sur un circuit au Vietnam ?",
+      "a": "Trois, réparties sur deux semaines. Un circuit classique de quinze jours passe par Ninh Binh, Hué et Hoi An, et chacune contient une boucle d'une demi-journée. Au-delà, le vélo cesse d'être un plaisir et devient un programme."
+    }
+  ]
+}
