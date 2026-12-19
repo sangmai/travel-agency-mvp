@@ -1,0 +1,131 @@
+{
+  "slug": "grab-taxi-vietnam",
+  "title": "Grab, taxi, xe ôm : se déplacer en ville au Vietnam",
+  "description": "Grab fixe le prix avant le départ et c'est ce qui règle le problème des taxis. Les deux compagnies fiables, les pièges d'aéroport et le vrai coût d'une course.",
+  "ogTitle": "Grab et taxis au Vietnam : le mode d'emploi",
+  "ogDescription": "Prix fixé à l'avance, deux compagnies de taxi fiables, et les trois arnaques qui n'existent que si l'on ne connaît pas la règle.",
+  "photo": "hanoi",
+  "photoAlt": "Marchandes ambulantes et leurs paniers dans une rue du vieux quartier de Hanoï",
+  "datePublished": "2026-12-19",
+  "dateModified": "2026-12-19",
+  "author": "",
+  "chapo": "Le prix s'affiche avant de monter. Tout le reste en découle.",
+  "lede": "**Le problème des taxis vietnamiens s'est réglé tout seul le jour où le prix a cessé de se négocier à l'arrivée.** Grab affiche le montant avant que vous ne montiez, trace le trajet et encaisse par l'application : plus de compteur accéléré, plus de détour, plus de discussion. Ce qui suit dit comment s'en servir, quelles compagnies de taxi restent fiables quand l'application ne répond pas, ce que coûte réellement une course, et les deux endroits où il faut encore faire attention.",
+  "sections": [
+    {
+      "h2": "Grab, et pourquoi c'est la réponse par défaut",
+      "blocs": [
+        { "p": "**C'est l'application de VTC dominante en Asie du Sud-Est, et au Vietnam elle a remplacé l'usage du taxi de rue pour la plupart des citadins.**" },
+        {
+          "ul": [
+            "**Le prix est fixé avant la course**, affiché à la commande, et il ne bouge pas même si le chauffeur se trompe de route.",
+            "**Le trajet est tracé**, le véhicule et le conducteur identifiés, ce qui compte pour une femme seule le soir.",
+            "**Le paiement se fait par carte dans l'application ou en espèces** au choix, sans avoir à discuter la monnaie.",
+            "**La barrière de la langue disparaît** : l'adresse est saisie dans l'application, le chauffeur la lit, il n'y a rien à prononcer."
+          ]
+        },
+        { "p": "Le dernier point est le plus sous-estimé. Expliquer une adresse vietnamienne à l'oral quand on ne parle pas la langue est la vraie difficulté d'un taxi de rue, bien avant le prix — [quelques mots aident, mais pas pour cela](/blog/mots-vietnamiens-voyage/)." },
+        { "p": "Deux modes coexistent : **GrabCar**, une voiture, et **GrabBike**, une moto-taxi avec casque fourni. La moto coûte deux à trois fois moins cher, se faufile aux heures de pointe, et c'est ainsi que les Vietnamiens se déplacent. Nous ne la déconseillons pas, mais c'est une expérience, pas un transfert confortable avec des bagages." },
+        { "p": "La condition de tout cela est une connexion mobile. Sans carte SIM locale, pas de Grab — c'est la première chose à faire en arrivant, et [le détail est ici](/blog/internet-vietnam/)." }
+      ]
+    },
+    {
+      "h2": "Les taxis, et les deux noms à retenir",
+      "blocs": [
+        { "p": "**Quand l'application ne trouve personne — pluie, heure de pointe, zone excentrée — deux compagnies font référence et se hèlent dans la rue sans mauvaise surprise.**" },
+        {
+          "tableau": {
+            "legende": "Les compagnies de confiance",
+            "colonnes": ["Compagnie", "Couleur", "Zone"],
+            "lignes": [
+              ["Mai Linh", "Vert", "Tout le pays"],
+              ["Vinasun", "Blanc, bandes rouge et vert", "Surtout le Sud"],
+              ["Xanh SM", "Vert vif, véhicules électriques", "Grandes villes, en expansion"]
+            ],
+            "note": "Les deux premières sont les références historiques ; la troisième est récente et dispose aussi d'une application."
+          }
+        },
+        { "p": "Le piège classique est l'imitation : des véhicules reprennent la couleur et un nom très proche — une lettre de différence sur le flanc. Vérifiez le logo et la présence d'un compteur visible, et exigez qu'il soit enclenché au départ." },
+        { "p": "Un détail qui évite l'essentiel des litiges : **les billets vietnamiens ont beaucoup de zéros.** Une course à 80 000 dongs, c'est moins de trois euros. L'erreur consiste à tendre un billet de 500 000 en croyant donner 50 000 — les deux sont bleutés. Comptez devant le chauffeur, sans vous presser. [Notre page sur l'argent détaille les coupures](/blog/argent-vietnam/)." }
+      ]
+    },
+    {
+      "h2": "Ce que coûte réellement une course",
+      "blocs": [
+        { "p": "**Des ordres de grandeur, pour savoir quand un prix annoncé n'est pas sérieux.**" },
+        {
+          "tableau": {
+            "legende": "Repères de prix en ville",
+            "colonnes": ["Trajet type", "GrabBike", "GrabCar / taxi"],
+            "lignes": [
+              ["Course courte en centre-ville, 2–3 km", "15 000 – 25 000 ₫", "35 000 – 60 000 ₫"],
+              ["Traversée de ville, 7–10 km", "30 000 – 50 000 ₫", "80 000 – 150 000 ₫"],
+              ["Aéroport de Hanoï → vieux quartier (35 km)", "—", "300 000 – 400 000 ₫"],
+              ["Aéroport de Saïgon → district 1 (8 km)", "—", "150 000 – 220 000 ₫"]
+            ],
+            "note": "Ordres de grandeur hors heures de pointe et hors majoration de nuit. 25 000 ₫ ≈ 0,90 €."
+          }
+        },
+        { "p": "Si un chauffeur de rue annonce un prix forfaitaire au double de ces montants, ce n'est pas une négociation qui commence : c'est le mauvais véhicule. Ouvrez l'application et comparez — le chiffre affiché est votre référence, même si vous finissez par prendre le taxi." },
+        { "p": "Le pourboire n'est pas attendu pour une course urbaine. Il l'est en revanche pour un chauffeur privé qui vous accompagne plusieurs jours, et il se donne en main propre à la fin — [nous détaillons l'usage ici](/blog/codes-culturels-vietnam/)." }
+      ]
+    },
+    {
+      "h2": "Les aéroports, et c'est le seul endroit qui demande de l'attention",
+      "blocs": [
+        { "p": "**C'est là que se concentrent les rabatteurs, et la parade tient en une phrase : on ne suit jamais quelqu'un qui vous aborde dans le hall.**" },
+        {
+          "ol": [
+            "**Ignorez le hall d'arrivée.** Les chauffeurs qui proposent une course à la sortie des bagages ne sont ni Grab ni une compagnie officielle, et le prix sera multiplié.",
+            "**Sortez vers la file de taxis officielle** ou, pour Grab, suivez le point de rendez-vous indiqué dans l'application — chaque aéroport en a un, parfois à un autre niveau.",
+            "**Vérifiez la compagnie sur le véhicule** avant de charger vos bagages dans le coffre : une fois chargés, la discussion est déséquilibrée.",
+            "**Un transfert réservé à l'avance règle la question.** C'est ce que nous faisons systématiquement à l'arrivée du vol international, parce que c'est le moment où l'on est le plus fatigué et le moins vigilant."
+          ]
+        },
+        { "p": "Un cas particulier à anticiper : **l'aéroport de Saïgon déménage en 2027**. Long Thanh est à une quarantaine de kilomètres du centre, contre huit pour Tan Son Nhat aujourd'hui, et le coût comme la durée du transfert changent du tout au tout — [ce qu'il faut savoir est ici](/blog/long-thanh-aeroport-saigon-2027/)." }
+      ]
+    },
+    {
+      "h2": "Les autres façons de se déplacer, et celle que nous déconseillons",
+      "blocs": [
+        { "p": "**Trois alternatives existent en ville, et une seule pose un problème sérieux.**" },
+        {
+          "ul": [
+            "**Le xe ôm traditionnel** — la moto-taxi d'avant les applications, négociée dans la rue. Elle existe toujours, elle est sympathique, et le prix se fixe avant de monter, jamais après.",
+            "**Le métro.** Hanoï et Saïgon en ont un, propre, climatisé et très bon marché, mais les lignes ne desservent pas encore grand-chose d'utile pour un voyageur — [nous avons regardé ce qu'il vaut réellement](/blog/metro-hanoi-saigon-voyageur/).",
+            "**Le cyclo-pousse.** Une promenade, pas un transport. Mettez-vous d'accord sur le prix total avant, pas sur un prix « par personne » ou « par quart d'heure » qui se transforme à l'arrivée.",
+            "**La marche.** Dans le vieux quartier de Hanoï ou à Hoi An, c'est le meilleur mode. Sachez simplement que les trottoirs appartiennent aux motos garées et aux cuisines, et qu'on marche sur la chaussée."
+          ]
+        },
+        { "p": "Ce que nous déconseillons franchement : **louer un scooter pour circuler en ville**. Le permis international est exigé pour être couvert, l'assurance le vérifie en cas d'accident, et le trafic de Hanoï ou de Saïgon n'est pas un endroit où apprendre. [Nous développons le sujet, risques réels à l'appui, ici](/blog/securite-vietnam/)." },
+        { "p": "Pour les trajets entre villes, le calcul est différent et dépend des distances : [nos temps de trajet réels sont ici](/blog/temps-trajet-vietnam/), et [la comparaison vol contre train de nuit là](/blog/train-nuit-ou-avion-vietnam/). Notre [outil d'itinéraire](/organiser-son-voyage-au-vietnam/) additionne tout cela pour vos dates." }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Grab fonctionne-t-il au Vietnam ?",
+      "a": "Oui, et c'est l'application dominante : elle a remplacé l'usage du taxi de rue pour la plupart des citadins. Le prix est fixé avant la course et ne bouge pas, le trajet est tracé, le véhicule et le conducteur sont identifiés, et l'adresse est saisie dans l'application — ce qui supprime la difficulté de l'expliquer à l'oral. Il faut une connexion mobile, donc une carte SIM locale."
+    },
+    {
+      "q": "Quels taxis sont fiables au Vietnam ?",
+      "a": "Mai Linh, en vert, présent dans tout le pays, et Vinasun, blanc à bandes rouge et vert, surtout au Sud. Xanh SM, en vert vif et électrique, s'est ajouté récemment dans les grandes villes. Méfiez-vous des imitations qui reprennent la couleur avec un nom à une lettre près : vérifiez le logo et exigez que le compteur soit enclenché au départ."
+    },
+    {
+      "q": "Combien coûte un taxi au Vietnam ?",
+      "a": "Une course courte en centre-ville coûte 35 000 à 60 000 dongs en voiture, soit un à deux euros, et 15 000 à 25 000 en GrabBike. Une traversée de ville va de 80 000 à 150 000 dongs. De l'aéroport de Hanoï au vieux quartier, 35 km, comptez 300 000 à 400 000 dongs. Si un chauffeur de rue annonce le double, ouvrez l'application et comparez."
+    },
+    {
+      "q": "Comment prendre un taxi à l'aéroport au Vietnam sans se faire avoir ?",
+      "a": "Ne suivez jamais quelqu'un qui vous aborde dans le hall d'arrivée : ce ne sont ni Grab ni une compagnie officielle. Sortez vers la file de taxis officielle, ou rejoignez le point de rendez-vous Grab indiqué dans l'application, parfois à un autre niveau. Vérifiez la compagnie avant de charger vos bagages : une fois dans le coffre, la discussion est déséquilibrée."
+    },
+    {
+      "q": "GrabBike, la moto-taxi, est-elle sûre ?",
+      "a": "Le casque est fourni, le chauffeur est identifié et le trajet tracé, ce qui en fait l'option la plus encadrée du deux-roues au Vietnam. Elle coûte deux à trois fois moins cher qu'une voiture et se faufile aux heures de pointe. C'est une expérience plus qu'un transfert : à éviter avec des bagages, sous la pluie, ou si la circulation vous met mal à l'aise."
+    },
+    {
+      "q": "Peut-on louer un scooter pour se déplacer en ville au Vietnam ?",
+      "a": "Nous le déconseillons à qui n'en conduit pas régulièrement en France. Le permis international est exigé pour être couvert, l'assurance le vérifie en cas d'accident, et le trafic de Hanoï ou de Saïgon n'est pas un endroit où apprendre. GrabBike offre la même mobilité avec un conducteur qui connaît la ville."
+    }
+  ]
+}

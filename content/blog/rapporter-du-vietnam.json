@@ -1,0 +1,228 @@
+{
+  "slug": "rapporter-du-vietnam",
+  "title": "Que rapporter du Vietnam, et ce qui ne passe pas",
+  "description": "Le café, la soie, la laque, le thé au lotus : ce qui vaut la valise. Et ce qui se fait saisir en douane, y compris des souvenirs vendus aux touristes.",
+  "ogTitle": "Souvenirs du Vietnam : ce qui vaut la valise",
+  "ogDescription": "Ce qui mérite d'être rapporté, les faux bons achats, et les souvenirs vendus aux touristes qui sont interdits à l'import.",
+  "photo": "hoian",
+  "photoAlt": "Marchande de fleurs portant deux paniers à la palanche dans une rue déserte de la vieille ville de Hoi An, au petit matin",
+  "datePublished": "2026-12-19",
+  "dateModified": "2026-12-19",
+  "author": "",
+  "chapo": "Certains souvenirs vendus ouvertement aux touristes sont saisis à l'arrivée.",
+  "lede": "**La bouteille d'alcool au serpent posée sur le comptoir d'une boutique de Hanoï est vendue légalement sur place et saisissable à l'arrivée en France.** C'est le genre de détail qu'on découvre au mauvais moment. Cette page dit ce qui vaut réellement la place dans une valise, où l'acheter au juste prix, ce qui est une fausse bonne idée — et ce qui ne franchit pas une frontière, pour des raisons qui n'ont rien d'anecdotique.",
+  "sections": [
+    {
+      "h2": "Ce qui vaut vraiment la valise",
+      "blocs": [
+        {
+          "p": "**Léger, peu encombrant, introuvable ou nettement plus cher en France : ce sont les trois critères, et ils éliminent les neuf dixièmes des étals à souvenirs.**"
+        },
+        {
+          "tableau": {
+            "legende": "Les achats qui tiennent la route",
+            "colonnes": [
+              "Quoi",
+              "Où",
+              "Pourquoi"
+            ],
+            "lignes": [
+              [
+                "Café robusta",
+                "N'importe quel torréfacteur de ville",
+                "Trois à cinq fois moins cher qu'en France"
+              ],
+              [
+                "Thé au lotus (trà sen)",
+                "Hanoï, autour du lac de l'Ouest",
+                "Introuvable en Europe à cette qualité"
+              ],
+              [
+                "Poivre de Phu Quoc",
+                "Phu Quoc, ou épiceries de Saïgon",
+                "Récolte locale, prix sans rapport"
+              ],
+              [
+                "Soie et vêtement sur mesure",
+                "Hoi An",
+                "Deux essayages, donc trois nuits sur place"
+              ],
+              [
+                "Laque (sơn mài)",
+                "Hanoï, Saïgon, ateliers de Binh Duong",
+                "Technique locale, pièces plates faciles à emporter"
+              ],
+              [
+                "Céramique de Bat Trang",
+                "Village de Bat Trang, près de Hanoï",
+                "Prix d'atelier, mais fragile"
+              ],
+              [
+                "Chapeau conique, nattes, vannerie",
+                "Marchés de campagne",
+                "Quelques euros, et authentiquement utilisé"
+              ],
+              [
+                "Broderies des minorités",
+                "Sapa, Ha Giang, Bac Ha",
+                "Acheté à la personne qui l'a fait"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Le café mérite d'être précisé, parce que c'est l'achat numéro un et celui où l'on se trompe le plus : prenez du grain entier chez un torréfacteur, pas les sachets de café soluble sucré des boutiques d'aéroport. [Notre page sur le café vietnamien](/blog/cafe-vietnamien-ca-phe-muoi/) dit quoi demander."
+        },
+        {
+          "p": "Pour la soie et le sur-mesure de Hoi An, le point n'est pas le prix mais le calendrier : un vêtement demande deux essayages, donc trois nuits sur place. [Le détail est ici](/blog/que-rapporter-de-hoi-an/)."
+        }
+      ]
+    },
+    {
+      "h2": "Ce qui ne passe pas la douane, et c'est la partie à lire",
+      "blocs": [
+        {
+          "p": "**Plusieurs de ces articles sont vendus ouvertement aux voyageurs. Leur vente au Vietnam ne dit rien de leur légalité à l'arrivée en Europe.**"
+        },
+        {
+          "ul": [
+            "**Tout produit d'espèce protégée.** Bouteilles d'alcool au serpent, au scorpion ou au gecko, écaille de tortue, ivoire, corail, écailles de pangolin, peaux. La convention CITES s'applique au bagage d'un particulier comme à un conteneur : saisie, et amende possible.",
+            "**Les contrefaçons.** Maroquinerie, montres, vêtements de marque des marchés de Saïgon et de Hanoï. La détention en quantité, même pour usage personnel, expose à la saisie et à une sanction à l'entrée dans l'Union européenne.",
+            "**Les antiquités véritables.** Le Vietnam restreint l'exportation des objets anciens, et la sortie demande une autorisation. Dans les faits, ce que l'on vous vendra comme « ancien » dans une boutique touristique ne l'est presque jamais — mais si ça l'est, c'est un problème.",
+            "**La viande, la charcuterie, les produits laitiers.** L'Union européenne interdit l'introduction de produits d'origine animale rapportés d'un pays tiers par un voyageur, quelle que soit la quantité. Cela vise aussi les plats cuisinés sous vide et les cadeaux alimentaires.",
+            "**Les fruits frais, plantes, graines et boutures.** Soumis à contrôle phytosanitaire, et refusés le plus souvent."
+          ]
+        },
+        {
+          "p": "Sur l'alcool au serpent en particulier, nous sommes nets parce que la question nous est posée chaque année : **ce n'est pas une tradition vivante, c'est un article fabriqué pour les touristes**, et plusieurs des espèces employées sont protégées. Nous déconseillons l'achat avant même la question douanière."
+        },
+        {
+          "p": "Restent les seuils chiffrés — franchises de tabac et d'alcool, valeur totale des marchandises, montant d'espèces à déclarer. Ils changent, ils dépendent de votre point d'entrée, et nous préférons ne pas recopier ici des nombres que nous ne pourrions pas tenir à jour : vérifiez-les sur **douane.gouv.fr** avant le départ. Le principe à retenir est qu'au-delà d'une certaine valeur totale, il faut déclarer — et que déclarer coûte beaucoup moins cher que ne pas le faire."
+        },
+        {
+          "photo": "marche"
+        }
+      ]
+    },
+    {
+      "h2": "Les fausses bonnes idées",
+      "blocs": [
+        {
+          "p": "**Elles ne sont pas interdites, elles sont simplement décevantes — et elles occupent la place de ce qui vaut le coup.**"
+        },
+        {
+          "ol": [
+            "**Les sachets de café instantané trois-en-un.** Sucrés, industriels, et vendus en supermarché français pour à peine plus cher. Ce n'est pas ce que vous avez bu au Vietnam.",
+            "**Le « sur-mesure » fait en vingt-quatre heures.** Un vêtement correct demande deux essayages. Ce qui sort en une journée est un prêt-à-porter ajusté, et il se déforme au premier lavage.",
+            "**Les perles de la baie d'Halong.** Les boutiques d'arrêt de car vendent des perles d'eau douce à des prix de perles de culture marine. Si vous n'y connaissez rien, passez.",
+            "**Les laques « faites main » des boutiques d'aéroport.** La vraie laque demande des semaines et de nombreuses couches. Ce qui est vendu quinze euros en zone duty-free est de la peinture vernie.",
+            "**Les sacs de riz, les nouilles sèches, les sauces en bouteille.** Autorisés pour la plupart, mais lourds, fragiles, et disponibles dans n'importe quelle épicerie asiatique en France."
+          ]
+        },
+        {
+          "p": "La règle générale qui évite les cinq : **acheter là où les Vietnamiens achètent**, pas là où le car s'arrête. Le prix est deux à cinq fois plus bas et la marchandise est celle qu'ils emploient."
+        }
+      ]
+    },
+    {
+      "h2": "Où acheter, et à quel prix",
+      "blocs": [
+        {
+          "p": "**Trois types de lieux, trois niveaux de prix, et un écart qui va de un à cinq pour le même objet.**"
+        },
+        {
+          "tableau": {
+            "legende": "Le même achat, selon l'endroit",
+            "colonnes": [
+              "Lieu",
+              "Prix relatif",
+              "À savoir"
+            ],
+            "lignes": [
+              [
+                "Marché de quartier, épicerie",
+                "×1",
+                "Prix rarement affichés, marchandage d'usage"
+              ],
+              [
+                "Boutique de ville à prix affichés",
+                "×1,5",
+                "Prix fermes, ne pas négocier"
+              ],
+              [
+                "Village d'artisans",
+                "×1 à ×2",
+                "On voit l'atelier, et la pièce est juste"
+              ],
+              [
+                "Boutique de rue touristique",
+                "×2 à ×3",
+                "Marchandage attendu"
+              ],
+              [
+                "Arrêt de car organisé",
+                "×3 à ×5",
+                "Commission incluse dans le prix"
+              ],
+              [
+                "Duty-free aéroport",
+                "×3 à ×5",
+                "Pratique pour le dernier cadeau, pas pour acheter"
+              ]
+            ],
+            "note": "Rapports constatés sur des articles identiques, pas des prix absolus."
+          }
+        },
+        {
+          "p": "Sur le marchandage, la règle de forme compte plus que le montant : on n'engage pas une négociation sans intention d'acheter, et on ne s'acharne pas pour l'équivalent de vingt centimes. [Nous détaillons l'usage ici](/blog/codes-culturels-vietnam/)."
+        },
+        {
+          "p": "Un mot sur les arrêts de car : ils ne sont pas une fatalité. Un circuit privé n'en comporte aucun, pour la raison simple qu'aucune commission n'est à collecter — c'est l'une des différences concrètes entre un voyage sur mesure et un circuit en groupe, et [nous l'expliquons ici](/blog/voyage-sur-mesure-ou-circuit-organise/)."
+        }
+      ]
+    },
+    {
+      "h2": "La place dans la valise, et la contrainte qu'on oublie",
+      "blocs": [
+        {
+          "p": "**Ce n'est pas le vol international qui limite, ce sont les vols intérieurs** — leurs franchises bagages sont plus basses, et un sac qui passait depuis Paris peut se payer en supplément entre Hanoï et Saïgon."
+        },
+        {
+          "p": "Conséquence pratique : si vous comptez rapporter du volume — céramique, laque, vêtements de Hoi An —, achetez en fin de parcours plutôt qu'au début. C'est aussi plus simple pour le fragile."
+        },
+        {
+          "p": "Pour la céramique de Bat Trang, qui est l'achat le plus cassable de la liste, les ateliers emballent correctement si on le demande, et la soute passe généralement bien. Pour une pièce de valeur, le bagage cabine reste la seule garantie."
+        },
+        {
+          "p": "[Notre page sur la valise](/blog/valise-vietnam-quoi-emporter/) rappelle ce qu'il est inutile d'emporter à l'aller — ce qui libère justement la place du retour. Et notre [outil d'itinéraire](/organiser-son-voyage-au-vietnam/) dit où tombent Hoi An et Bat Trang dans votre parcours, donc quand acheter."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Que rapporter du Vietnam comme souvenir ?",
+      "a": "Léger, peu encombrant, et introuvable ou bien plus cher en France : le café en grain acheté chez un torréfacteur, le thé au lotus de Hanoï, le poivre de Phu Quoc, la soie et le sur-mesure de Hoi An, la laque, la céramique de Bat Trang et les broderies des minorités du Nord. Évitez les sachets de café soluble, les perles des arrêts de car et les laques de duty-free."
+    },
+    {
+      "q": "Peut-on rapporter de l'alcool au serpent du Vietnam ?",
+      "a": "Non, et c'est le piège le plus courant. Ces bouteilles sont vendues ouvertement aux voyageurs au Vietnam, mais plusieurs des espèces employées sont protégées par la convention CITES : la saisie à l'arrivée est la règle, avec amende possible. Ce n'est par ailleurs pas une tradition vivante mais un article fabriqué pour les touristes."
+    },
+    {
+      "q": "Qu'est-ce qui est interdit à l'import depuis le Vietnam ?",
+      "a": "Tout produit d'espèce protégée — alcool au serpent ou au scorpion, écaille de tortue, ivoire, corail, pangolin. Les contrefaçons, même en petite quantité pour usage personnel. Les antiquités véritables, dont le Vietnam restreint l'exportation. Et, côté européen, la viande, la charcuterie et les produits laitiers, interdits quelle que soit la quantité, ainsi que les fruits frais et les plantes."
+    },
+    {
+      "q": "Peut-on rapporter de la nourriture du Vietnam ?",
+      "a": "Les produits secs et transformés d'origine végétale passent : café, thé, épices, fruits secs, nouilles. En revanche l'Union européenne interdit l'introduction de produits d'origine animale rapportés d'un pays tiers par un voyageur — viande, charcuterie, produits laitiers — quelle que soit la quantité, y compris les plats cuisinés sous vide. Les fruits frais et les plantes sont soumis à contrôle et le plus souvent refusés."
+    },
+    {
+      "q": "Quelle franchise de douane au retour du Vietnam ?",
+      "a": "Les seuils de franchise — tabac, alcool, valeur totale des marchandises, espèces à déclarer — changent et dépendent de votre point d'entrée. Vérifiez-les sur douane.gouv.fr avant le départ plutôt que sur un blog. Le principe : au-delà d'une certaine valeur totale, il faut déclarer, et déclarer coûte beaucoup moins cher que ne pas le faire."
+    },
+    {
+      "q": "Où acheter ses souvenirs au Vietnam sans se faire avoir ?",
+      "a": "Là où les Vietnamiens achètent : marchés de quartier, épiceries, villages d'artisans. L'écart avec un arrêt de car organisé ou une boutique de duty-free va de un à cinq pour un article identique, la commission étant incluse dans le prix. Un circuit privé ne comporte aucun arrêt commercial, parce qu'il n'y a pas de commission à collecter."
+    }
+  ]
+}

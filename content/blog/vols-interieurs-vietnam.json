@@ -1,0 +1,130 @@
+{
+  "slug": "vols-interieurs-vietnam",
+  "title": "Vols intérieurs au Vietnam : compagnies et bagages",
+  "description": "Vietnam Airlines, Vietjet, Bamboo : ce qui les sépare, la franchise bagages qui surprend au comptoir, et les liaisons qui valent le vol plutôt que la route.",
+  "ogTitle": "Prendre un vol intérieur au Vietnam",
+  "ogDescription": "Les trois compagnies, la franchise bagages plus basse qu'à l'international, et le vrai coût en temps d'un vol domestique.",
+  "photo": "avion-noibai",
+  "photoAlt": "Avion de ligne au roulage sur la piste, les immeubles de la ville à l'arrière-plan",
+  "datePublished": "2026-12-19",
+  "dateModified": "2026-12-19",
+  "author": "",
+  "chapo": "Le vol dure une heure et consomme une demi-journée. C'est tout le sujet.",
+  "lede": "**Un vol intérieur vietnamien coûte peu, dure rarement plus de deux heures, et mange malgré tout une demi-journée entière une fois comptés les deux transferts d'aéroport et l'enregistrement.** C'est le calcul qui détermine s'il faut le prendre ou non. Et c'est au comptoir que se joue la mauvaise surprise la plus fréquente : la franchise bagages d'un vol domestique n'a rien à voir avec celle du vol depuis Paris. Voici les trois compagnies, les liaisons qui valent le coup, et ce qu'il faut vérifier avant de réserver.",
+  "sections": [
+    {
+      "h2": "Les trois compagnies, et ce qui les sépare",
+      "blocs": [
+        { "p": "**Le réseau intérieur est tenu par trois transporteurs, et le choix se fait sur la franchise bagages bien plus que sur le prix du billet.**" },
+        {
+          "tableau": {
+            "legende": "Les transporteurs du réseau domestique",
+            "colonnes": ["Compagnie", "Profil", "Ce qu'il faut savoir"],
+            "lignes": [
+              ["Vietnam Airlines", "Compagnie nationale, service complet", "Bagage en soute compris dans le tarif courant"],
+              ["Vietjet Air", "Low-cost, le plus dense réseau", "Bagage en soute à acheter, repas et siège en option"],
+              ["Bamboo Airways", "Intermédiaire", "Réseau plus restreint, offre variable"]
+            ],
+            "note": "Positionnement général ; les conditions exactes dépendent du tarif acheté et changent régulièrement."
+          }
+        },
+        { "p": "L'écart de prix affiché entre Vietjet et Vietnam Airlines se réduit fortement dès qu'on ajoute un bagage en soute. Sur un trajet Hanoï–Da Nang avec une valise, les deux finissent souvent au même montant — et l'un comprend un repas et un siège choisi." },
+        { "p": "Notre pratique : nous réservons sur Vietnam Airlines pour les voyageurs avec bagage en soute, c'est-à-dire presque tout le monde, et sur Vietjet quand l'horaire est le seul qui convienne. Ce n'est pas une préférence de marque, c'est le résultat du calcul ci-dessus." }
+      ]
+    },
+    {
+      "h2": "La franchise bagages, et la surprise du comptoir",
+      "blocs": [
+        { "p": "**C'est la seule dépense imprévue qui revient régulièrement dans les retours de voyageurs.**" },
+        { "p": "Le mécanisme est simple et piège tout le monde : votre vol Paris–Hanoï autorise généralement une valise de 23 kg, parfois deux. Le vol intérieur qui suit relève d'un contrat séparé, avec une franchise plus basse — souvent une vingtaine de kilos, parfois rien du tout sur un billet low-cost d'entrée de gamme." },
+        { "p": "Le supplément se paie au comptoir, en liquide ou par carte, et il coûte nettement plus cher que le même bagage acheté en ligne au moment de la réservation. L'écart est du simple au triple selon les compagnies." },
+        {
+          "ol": [
+            "**Vérifiez la franchise au moment de réserver, pas à l'aéroport.** Elle figure sur le billet, pas sur la page de recherche.",
+            "**Achetez le bagage en ligne si le tarif ne l'inclut pas.** C'est systématiquement moins cher qu'au comptoir.",
+            "**Pesez avant de partir de l'hôtel.** La plupart des réceptions ont une balance.",
+            "**Le bagage cabine est aussi contrôlé**, poids compris, plus strictement que sur un vol européen."
+          ]
+        },
+        { "p": "C'est la même contrainte que celle évoquée dans [notre page valise](/blog/valise-vietnam-quoi-emporter/), et c'est une raison de plus d'acheter ses souvenirs en fin de parcours — [nous en parlons ici](/blog/rapporter-du-vietnam/)." }
+      ]
+    },
+    {
+      "h2": "Quelles liaisons valent le vol",
+      "blocs": [
+        { "p": "**Le vol se justifie quand la route dépasse huit heures, et quasiment jamais en dessous de cinq.**" },
+        {
+          "tableau": {
+            "legende": "Vol ou route, selon la liaison",
+            "colonnes": ["Trajet", "Vol", "Alternative", "Notre choix"],
+            "lignes": [
+              ["Hanoï → Saïgon", "2 h 15", "Train 32 h", "Vol"],
+              ["Hanoï → Da Nang / Hué", "1 h 20", "Train de nuit 13 h", "Les deux, selon le programme"],
+              ["Saïgon → Da Nang", "1 h 20", "Train 17 h", "Vol"],
+              ["Saïgon → Phu Quoc", "1 h", "Bus + ferry, 8 h", "Vol"],
+              ["Saïgon → Con Dao", "50 min", "Ferry depuis Vung Tau", "Vol"],
+              ["Hué → Da Nang", "—", "Route 2 h 30 par le col", "Route, toujours"],
+              ["Hanoï → Ninh Binh", "—", "Route 2 h", "Route"]
+            ]
+          }
+        },
+        { "p": "Les deux dernières lignes sont les plus utiles. **Hué–Da Nang ne se fait pas en avion** : la route du col des Nuages est l'un des plus beaux trajets du pays, et le train qui la longe l'est tout autant. Prendre l'avion pour trente minutes de vol serait absurde." },
+        { "p": "Sur Hanoï–Hué, l'arbitrage est réel et dépend de ce que vous voulez : le train de nuit économise une nuit d'hôtel et fait partie du voyage, le vol fait gagner une demi-journée de visite. [Nous comparons les deux en détail ici](/blog/train-nuit-ou-avion-vietnam/)." },
+        { "p": "Un rappel qui vaut pour tous ces trajets : un vol intérieur consomme une demi-journée, pas une heure et demie. Transfert vers l'aéroport, enregistrement, vol, transfert à l'arrivée — [notre page sur les temps de trajet](/blog/temps-trajet-vietnam/) chiffre l'ensemble." }
+      ]
+    },
+    {
+      "h2": "Réserver, enregistrer, et les horaires",
+      "blocs": [
+        { "p": "**Les vols intérieurs sont rarement complets, sauf à trois moments de l'année.**" },
+        {
+          "ul": [
+            "**Le Tết.** Le réseau intérieur est saturé pendant une à deux semaines : des millions de personnes rentrent dans leur famille. Les places partent des mois avant et les prix doublent. [Les dates sont ici](/tet-vietnam/).",
+            "**Le 30 avril et le 1er mai.** Fête nationale et fête du travail enchaînées : c'est le grand week-end de voyage intérieur de l'année.",
+            "**Début septembre.** La fête nationale du 2 septembre produit le même effet, en plus court.",
+            "**Le reste de l'année**, deux à quatre semaines d'avance suffisent largement."
+          ]
+        },
+        { "p": "Sur l'enregistrement : les compagnies vietnamiennes ferment le comptoir plus tôt que les européennes, souvent quarante à cinquante minutes avant le départ, et elles l'appliquent strictement. Comptez deux heures d'avance pour un vol intérieur, pas une." },
+        { "p": "Les aéroports eux-mêmes sont modernes et simples, Hanoï et Saïgon mis à part aux heures de pointe. Attention à un cas particulier : **Saïgon change d'aéroport en 2027** avec l'ouverture de Long Thanh, à quarante kilomètres du centre — [ce que cela change est détaillé ici](/blog/long-thanh-aeroport-saigon-2027/)." },
+        { "p": "Dernier point, et il compte pour un voyage organisé : quand un vol intérieur est décalé ou annulé, c'est tout l'itinéraire du lendemain qui bouge — hôtel, guide, chauffeur. C'est l'une des situations où un correspondant local joint par téléphone règle en trente minutes ce qui prendrait une journée depuis une application." }
+      ]
+    },
+    {
+      "h2": "Ce que cela change à la construction d'un itinéraire",
+      "blocs": [
+        { "p": "**Chaque vol intérieur coûte une demi-journée, et c'est le nombre de vols qui limite un itinéraire court, pas le nombre d'étapes.**" },
+        { "p": "Sur sept jours, nous n'en proposons aucun : les trois formats qui tiennent se font tous par la route. [Le détail est ici](/blog/une-semaine-au-vietnam/)." },
+        { "p": "Sur dix jours, un seul vol est raisonnable — typiquement Hanoï vers Da Nang, ou Da Nang vers Saïgon. Sur quinze jours, deux. Au-delà, le voyage devient une succession d'aéroports." },
+        { "p": "C'est aussi la raison pour laquelle une extension balnéaire se met à la fin : Phu Quoc et Con Dao ne se rejoignent qu'en avion depuis Saïgon, et c'est une demi-journée de plus à chaque bout. [Nous expliquons où et quand ici](/blog/plages-vietnam-extension-balneaire/)." },
+        { "p": "Notre [outil d'itinéraire](/organiser-son-voyage-au-vietnam/) compte ces demi-journées : si vous posez cinq étapes éloignées sur dix jours, il nommera celle à retirer." }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quelle compagnie choisir pour un vol intérieur au Vietnam ?",
+      "a": "Vietnam Airlines si vous avez un bagage en soute, ce qui est le cas de presque tout le monde : il est compris dans le tarif courant, et l'écart de prix avec Vietjet disparaît dès qu'on ajoute une valise au billet low-cost. Vietjet a le réseau le plus dense et dépanne sur les horaires. Bamboo Airways est intermédiaire, avec un réseau plus restreint."
+    },
+    {
+      "q": "Quelle est la franchise bagages sur un vol intérieur au Vietnam ?",
+      "a": "Plus basse que sur votre vol international, et c'est la dépense imprévue la plus fréquente. Le vol Paris–Hanoï autorise généralement 23 kg ; le vol domestique qui suit relève d'un contrat séparé, avec souvent une vingtaine de kilos, parfois rien sur un billet low-cost d'entrée de gamme. Vérifiez sur le billet au moment de réserver, et achetez le bagage en ligne : au comptoir, il coûte du simple au triple."
+    },
+    {
+      "q": "Faut-il prendre l'avion entre Hué et Da Nang ?",
+      "a": "Non, jamais. Les deux villes sont à deux heures et demie de route par le col des Nuages, qui est l'un des plus beaux trajets du pays, et le train qui le longe l'est tout autant. Un vol y serait absurde une fois comptés les transferts."
+    },
+    {
+      "q": "Combien de temps à l'avance réserver un vol intérieur au Vietnam ?",
+      "a": "Deux à quatre semaines suffisent la plus grande partie de l'année. Trois exceptions où le réseau sature et où les prix doublent : le Tết, pendant une à deux semaines, le pont du 30 avril et 1er mai, et les jours autour de la fête nationale du 2 septembre. Pour ces périodes, comptez plusieurs mois."
+    },
+    {
+      "q": "Combien de temps prend réellement un vol intérieur au Vietnam ?",
+      "a": "Une demi-journée, quelle que soit la durée du vol. Un Hanoï–Da Nang dure 1 h 20, mais il faut y ajouter le transfert vers l'aéroport, deux heures d'avance — les comptoirs vietnamiens ferment quarante à cinquante minutes avant le départ et l'appliquent strictement — puis le transfert à l'arrivée."
+    },
+    {
+      "q": "Combien de vols intérieurs prévoir sur un circuit au Vietnam ?",
+      "a": "Aucun sur sept jours : les formats qui tiennent se font par la route. Un seul sur dix jours, typiquement Hanoï–Da Nang ou Da Nang–Saïgon. Deux sur quinze jours. Au-delà, le voyage devient une succession d'aéroports, et c'est le nombre de vols qui limite un itinéraire court, pas le nombre d'étapes."
+    }
+  ]
+}
