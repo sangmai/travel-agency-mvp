@@ -205,7 +205,15 @@ export default function RootLayout({
               `if(!c||!navigator.sendBeacon)return;` +
               `try{navigator.sendBeacon("/api/clic",JSON.stringify(` +
               `{c:c,p:location.pathname}))}catch(_){}` +
-              `},true);`,
+              `},true);` +
+              /* A page without a form sends people to /#devis: the request
+                 then carries the page they were reading, not the home page. */
+              `addEventListener("submit",function(e){` +
+              `var r=document.referrer,o=location.origin+"/";` +
+              `if(!r||r.indexOf(o)!==0)return;` +
+              `var i=document.createElement("input");i.type="hidden";` +
+              `i.name="origine";i.value=new URL(r).pathname;` +
+              `e.target.appendChild(i)},true);`,
           }}
         />
       </body>

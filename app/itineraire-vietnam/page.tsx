@@ -20,6 +20,7 @@ import { getSite, getTrips, tripUrl, TRIP_BASE, getGuide, lien} from "@/lib/cont
 const DUREES: { duree: string; href?: string; verdict: string; faisable: string; renoncer: string }[] = [
   {
     duree: "7 à 9 jours",
+    href: "/circuit-nord-vietnam/",
     verdict: "Une seule région",
     faisable: "Hanoï, la baie de Lan Ha, Ninh Binh. Ou le Sud seul : Hô Chi Minh-Ville et deux nuits dans le delta.",
     renoncer: "La traversée du pays. À ce format, un Nord-Sud revient à passer un tiers du séjour dans les transports.",

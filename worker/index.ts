@@ -9,6 +9,7 @@ import { demarrer, retour, type AuthEnv } from "./auth";
 import { clic, record, digest, type ClicEnv } from "./clicks";
 import { envoyerAccuse } from "./accuse";
 import { markdown, page } from "./markdown";
+import { estRobot, pageOrigine } from "../lib/devis";
 import { decouverte } from "./decouverte";
 import { enregistrerLead, anonymiserAnciens, type LeadEnv } from "./leads";
 
@@ -200,6 +201,17 @@ async function devis(
     consentement: form.get("consentement") === "on",
   };
 
+  /* Same silent exit as the honeypot: a script learns nothing from it. */
+  if (estRobot(d.voyageurs)) {
+    console.warn("[quote] non-numeric traveller count — discarded as automated");
+    return Response.redirect(merci, 303);
+  }
+
+  const depuis = pageOrigine(
+    request.headers.get("referer"),
+    clean(form.get("origine"), 120),
+  );
+
   const erreurs: string[] = [];
   if (!d.prenom) erreurs.push("prenom");
   if (!d.nom) erreurs.push("nom");
@@ -279,7 +291,7 @@ async function devis(
       subject: d.circuit
         ? `Devis ${d.circuit} — ${d.prenom} ${d.nom}, ${voyageurs}${duree(d.duree)}`
         : `Devis — ${d.prenom} ${d.nom}, ${voyageurs}${duree(d.duree)}`,
-      text: courriel(d, request.headers.get("referer") ?? "page inconnue", recu),
+      text: courriel(d, depuis, recu),
     }),
   });
 
@@ -317,12 +329,6 @@ async function devis(
      received. */
   /* The page is the one the form was submitted from — not /api/devis, which
      would be the same value on every row and say nothing. */
-  let depuis = "/";
-  try {
-    depuis = new URL(request.headers.get("referer") ?? "/", request.url).pathname;
-  } catch {
-    /* Missing or unreadable Referer: "/" is an honest fallback. */
-  }
   record(env, ctx, "quote", depuis, request);
 
   /* The lead ledger, which the click ledger cannot be: this row carries a name

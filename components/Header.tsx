@@ -42,7 +42,9 @@ const tel = (phone: string) => `tel:${phone.replace(/\s/g, "")}`;
 const wa = (numero: string, texte: string) =>
   `https://wa.me/${numero.replace(/\D/g, "")}?text=${encodeURIComponent(texte)}`;
 
-export async function Header() {
+/** `devis`: "#devis" on a page that carries the form, so the button scrolls
+ *  to it instead of leaving for the home page. */
+export async function Header({ devis = "/#devis" }: { devis?: string }) {
   const site = await getSite();
 
   return (
@@ -78,7 +80,7 @@ export async function Header() {
           >
             WhatsApp
           </a>
-          <a className="btn btn--amber btn--sm" href="/#devis">Devis gratuit</a>
+          <a className="btn btn--amber btn--sm" href={devis}>Devis gratuit</a>
         </div>
       </div>
     </header>
@@ -86,14 +88,14 @@ export async function Header() {
 }
 
 /** Fixed action bar on mobile — French traffic is roughly 70% mobile. */
-export async function MobileBar() {
+export async function MobileBar({ devis = "/#devis" }: { devis?: string }) {
   const site = await getSite();
   return (
     <div className="bar">
       <a href={wa(site.whatsapp, "Bonjour, je prépare un voyage au Vietnam.")} rel="noopener">
         WhatsApp
       </a>
-      <a href="/#devis">Demander un devis gratuit</a>
+      <a href={devis}>Demander un devis gratuit</a>
     </div>
   );
 }

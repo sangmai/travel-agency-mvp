@@ -107,7 +107,7 @@ export default async function CircuitsIndex() {
   return (
     <>
       <JsonLd data={jsonLd} />
-      <Header />
+      <Header devis="#devis" />
 
       <main id="contenu">
         <section className="sec sec--sand">
@@ -323,7 +323,7 @@ export default async function CircuitsIndex() {
       </main>
 
       <Footer />
-      <MobileBar />
+      <MobileBar devis="#devis" />
     </>
   );
 }

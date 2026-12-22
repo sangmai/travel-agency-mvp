@@ -69,7 +69,7 @@ export default async function OrganiserSonVoyage() {
   return (
     <>
       <JsonLd data={jsonLd} />
-      <Header />
+      <Header devis="#devis" />
 
       <main id="contenu">
         {/* Le bandeau des fiches voyage, repris tel quel : mêmes classes, même
@@ -198,7 +198,7 @@ export default async function OrganiserSonVoyage() {
       </main>
 
       <Footer />
-      <MobileBar />
+      <MobileBar devis="#devis" />
     </>
   );
 }

@@ -116,7 +116,7 @@ export default async function ArticlePage({
   return (
     <>
       <JsonLd data={jsonLd} />
-      <Header />
+      <Header devis="#devis" />
 
       <main id="contenu">
         {/* Le bandeau d'article, repris des fiches voyage : mêmes classes, même
@@ -312,7 +312,7 @@ export default async function ArticlePage({
       </main>
 
       <Footer />
-      <MobileBar />
+      <MobileBar devis="#devis" />
     </>
   );
 }

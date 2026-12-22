@@ -132,7 +132,7 @@ export default async function TripPage({
   return (
     <>
       <JsonLd data={jsonLd} />
-      <Header />
+      <Header devis="#devis" />
 
       <main id="contenu">
         <section className="trip-hero">
@@ -336,7 +336,7 @@ export default async function TripPage({
       </main>
 
       <Footer />
-      <MobileBar />
+      <MobileBar devis="#devis" />
     </>
   );
 }

@@ -109,7 +109,7 @@ export default async function CircuitQuinzeJours() {
   return (
     <>
       <JsonLd data={jsonLd} />
-      <Header />
+      <Header devis="#devis" />
 
       <main id="contenu">
         <section className="sec sec--sand">
@@ -328,7 +328,7 @@ export default async function CircuitQuinzeJours() {
       </main>
 
       <Footer />
-      <MobileBar />
+      <MobileBar devis="#devis" />
     </>
   );
 }
