@@ -107,6 +107,7 @@ export async function QuoteForm({ trip }: { trip?: Trip }) {
               <div className="f">
                 <label htmlFor="duree">Durée du séjour</label>
                 <select id="duree" name="duree" defaultValue={duree}>
+                  <option value="7">Environ une semaine</option>
                   <option value="10">Environ 10 jours</option>
                   <option value="12">Environ 12 jours</option>
                   <option value="15">Environ 15 jours</option>

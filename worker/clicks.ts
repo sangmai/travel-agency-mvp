@@ -66,6 +66,12 @@ export interface ClicEnv {
 const CHANNELS = ["phone", "whatsapp", "email", "facebook", "quote"] as const;
 export type Channel = (typeof CHANNELS)[number];
 
+/* Steps inside the planner, not contacts. They share the table because they
+   share its shape, and stay out of every contact total: that total is the
+   figure put forward when a commission is disputed. */
+const ETAPES = ["planner-start", "planner-quote"] as const;
+type Etape = (typeof ETAPES)[number];
+
 const LABEL: Record<Channel, string> = {
   phone: "Calls",
   whatsapp: "WhatsApp",
@@ -102,7 +108,7 @@ function startOfMonth(now: number): string {
  */
 async function write(
   env: ClicEnv,
-  channel: Channel,
+  channel: Channel | Etape,
   page: string,
   request: Request,
 ): Promise<void> {
@@ -138,7 +144,7 @@ async function write(
 export function record(
   env: ClicEnv,
   ctx: { waitUntil(p: Promise<unknown>): void },
-  channel: Channel,
+  channel: Channel | Etape,
   page: string,
   request: Request,
 ): void {
@@ -172,7 +178,9 @@ export async function clic(
   /* `quote` is excluded here: it is written server-side, when the email
      actually goes out. Accepting it from the browser would let anyone inflate
      the quote count without sending a single one. */
-  if (!CHANNELS.includes(channel as Channel) || channel === "quote") {
+  const connu =
+    CHANNELS.includes(channel as Channel) || ETAPES.includes(channel as Etape);
+  if (!connu || channel === "quote") {
     return new Response(null, { status: 204 });
   }
   if (!page.startsWith("/")) page = "/";
@@ -186,7 +194,7 @@ export async function clic(
     if (!success) return new Response(null, { status: 204 });
   }
 
-  record(env, ctx, channel as Channel, page, request);
+  record(env, ctx, channel as Channel | Etape, page, request);
   return new Response(null, { status: 204 });
 }
 
@@ -241,7 +249,7 @@ export async function digest(env: ClicEnv): Promise<void> {
         .all<Row>()
         .then((r) => r.results),
       env.CLICS.prepare(
-        "SELECT page, COUNT(*) AS n FROM contact_click WHERE recorded_at >= ? GROUP BY page ORDER BY n DESC LIMIT 5",
+        "SELECT page, COUNT(*) AS n FROM contact_click WHERE recorded_at >= ? AND channel NOT LIKE 'planner-%' GROUP BY page ORDER BY n DESC LIMIT 5",
       )
         .bind(month)
         .all<PageRow>()
@@ -252,9 +260,9 @@ export async function digest(env: ClicEnv): Promise<void> {
     return;
   }
 
-  const count = (rows: Row[], c: Channel) => rows.find((r) => r.channel === c)?.n ?? 0;
-  const dayTotal = today.reduce((s, r) => s + r.n, 0);
-  const monthTotal = thisMonth.reduce((s, r) => s + r.n, 0);
+  const count = (rows: Row[], c: Channel | Etape) => rows.find((r) => r.channel === c)?.n ?? 0;
+  const dayTotal = CHANNELS.reduce((s, c) => s + count(today, c), 0);
+  const monthTotal = CHANNELS.reduce((s, c) => s + count(thisMonth, c), 0);
 
   const monthName = new Intl.DateTimeFormat("en-GB", {
     month: "short",
@@ -286,6 +294,8 @@ export async function digest(env: ClicEnv): Promise<void> {
     "</pre>",
     pages.length > 0 ? "\nPages driving contact this month:" : "",
     ...pages.map((p) => `· ${escape(p.page)} — ${p.n}`),
+    `\nPlanner this month: ${count(thisMonth, "planner-start")} started, ` +
+      `${count(thisMonth, "planner-quote")} went to the form.`,
     /* The only line here that reports an outcome rather than an intention:
        everything above counts people who knocked, this one counts the ones
        still waiting for the door to open. */

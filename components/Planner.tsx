@@ -25,10 +25,11 @@
 import { useEffect, useRef, useState } from "react";
 import {
   bilan, rythme, retraits, encoder, decoder, region, verdictSaison, saisie,
-  trouverLeg, modeDefaut,
+  trouverLeg, modeDefaut, moisProchain, dureeFormulaire, fourchette, fusionner,
 } from "@/lib/planner";
 import type { Etape, Leg, Lieu, Plan, SaisonRow } from "@/lib/planner";
 import { AFFILIE, PARTENAIRE_GYG, aReserver, experiences, tourIdGyg } from "@/lib/booking";
+import { euro } from "@/lib/format";
 import { TripMap } from "./TripMap";
 import type { Experience } from "@/lib/booking";
 
@@ -242,7 +243,7 @@ function SousEtape({
 }
 
 export function Planner({
-  lieux, legs, saisons, bases, choisies,
+  lieux, legs, saisons, bases, choisies, budget, adresse, whatsapp,
 }: {
   lieux: Lieu[];
   legs: Leg[];
@@ -250,6 +251,12 @@ export function Planner({
   bases: PlanBase[];
   /** Hand-picked activities by place id. Absent places fall back to a search. */
   choisies: Record<string, Experience[]>;
+  /** Published daily ranges, the only source of the estimate. */
+  budget: { gamme: string; perDay: string }[];
+  /** This page's absolute address, so the agency can reopen the plan. */
+  adresse: string;
+  /** Digits only, as wa.me expects. */
+  whatsapp: string;
 }) {
   const [plan, setPlan] = useState<Plan>({
     jours: bases[0].jours,
@@ -257,6 +264,29 @@ export function Planner({
     voyageurs: 2,
     etapes: bases[0].etapes,
   });
+
+  /* What the planner last wrote into the form, by field id. */
+  const ecrit = useRef<Record<string, string>>({});
+  /* Set while a shared link is being applied: that is not the visitor acting. */
+  const importe = useRef(false);
+
+  /* One anonymous count per page load: channel and path, nothing else. The
+     names must match the allow-list in worker/clicks.ts. */
+  const compte = useRef(new Set<string>());
+  const compter = (canal: "planner-start" | "planner-quote") => {
+    if (compte.current.has(canal) || !navigator.sendBeacon) return;
+    compte.current.add(canal);
+    navigator.sendBeacon("/api/clic", JSON.stringify({ c: canal, p: location.pathname }));
+  };
+
+  /* Every button to the form counts, the header's and the mobile bar's too. */
+  useEffect(() => {
+    const vu = (e: MouseEvent) => {
+      if ((e.target as Element).closest?.('a[href="#devis"]')) compter("planner-quote");
+    };
+    document.addEventListener("click", vu);
+    return () => document.removeEventListener("click", vu);
+  }, []);
 
   /* Read the hash once on mount. Doing it in an effect rather than in the
      initial state keeps the server and the first client render identical,
@@ -266,7 +296,10 @@ export function Planner({
       decodeURIComponent(location.hash.slice(1)),
       new Set(lieux.map((l) => l.id)),
     );
-    if (venu) setPlan(venu);
+    if (venu) {
+      importe.current = true;
+      setPlan(venu);
+    }
   }, []);
 
   /* Write it back on every change, with replaceState so the back button still
@@ -286,12 +319,74 @@ export function Planner({
       return;
     }
     history.replaceState(null, "", "#" + encoder(plan));
+    if (importe.current) importe.current = false;
+    else compter("planner-start");
+    /* Kept in step on every edit, so the header and mobile buttons deliver the
+       plan as well as ours. An untouched default is never sent: it is our
+       example, not their trip. */
+    porter();
   }, [plan]);
 
   const b = bilan(plan, legs);
   const r = rythme(plan, legs);
   const aRetirer = b.reste < 0 ? retraits(plan, lieux, -b.reste) : [];
   const nom = (id: string) => lieux.find((l) => l.id === id)?.fr ?? id;
+
+  const resume =
+    `Mon plan : ${plan.jours} jours, départ en ${plan.mois.toLowerCase()}, ` +
+    `${plan.voyageurs} ${plan.voyageurs > 1 ? "voyageurs" : "voyageur"}.\n\n` +
+    plan.etapes
+      .map((e) => `— ${nom(e.place)}, ${e.nuits} ${e.nuits > 1 ? "nuits" : "nuit"}`)
+      .join("\n") +
+    (b.reste < 0 ? `\n\nIl me manque ${-b.reste} ${-b.reste > 1 ? "jours" : "jour"} pour tout faire.` : "") +
+    `\n\nLe plan en ligne : ${adresse}#${encodeURI(encoder(plan))}`;
+  const lienWa =
+    `https://wa.me/${whatsapp}?text=` +
+    encodeURIComponent(`Bonjour, je prépare un voyage au Vietnam.\n\n${resume}`);
+
+  /* The form is a JavaScript-free server component further down the page, so
+     the document is the only seam. Without script the anchors still scroll to
+     a working form. A field the traveller has since changed is left alone. */
+  const porter = () => {
+    const poser = (id: string, valeur: string) => {
+      const el = document.getElementById(id) as HTMLInputElement | HTMLSelectElement | null;
+      if (!el || !valeur) return;
+      if (id in ecrit.current && el.value !== ecrit.current[id]) return;
+      el.value = valeur;
+      ecrit.current[id] = valeur;
+    };
+    poser("voyageurs", String(plan.voyageurs));
+    poser("duree", dureeFormulaire(plan.jours));
+    poser("depart", moisProchain(plan.mois, new Date()));
+
+    const projet = document.getElementById("projet");
+    if (projet instanceof HTMLTextAreaElement) {
+      const bloc =
+        resume +
+        (b.inconnus.length
+          ? "\n\nTrajets que je n'ai pas encore réglés :\n" +
+            b.inconnus
+              .map((x) => {
+                const [d, a] = x.split(" → ");
+                return `— ${nom(d)} → ${nom(a)}`;
+              })
+              .join("\n")
+          : "") +
+        "\n\nCe que je n'arrive pas à organiser moi-même :\n";
+      projet.value = fusionner(projet.value, ecrit.current.projet ?? "", bloc);
+      ecrit.current.projet = bloc;
+    }
+
+    document
+      .querySelectorAll<HTMLAnchorElement>('.hdr__wa, .bar a[href^="https://wa.me/"]')
+      .forEach((a) => { a.href = lienWa; });
+  };
+
+  const depasse = b.reste < 0;
+  const prix = budget.flatMap((g) => {
+    const f = g.gamme === "Signature" ? null : fourchette(g.perDay, plan.jours);
+    return f ? [{ gamme: g.gamme, bas: f[0], haut: f[1] }] : [];
+  });
 
   /* Which hops the map should grey out, by position rather than by name.
      `bilan` reports them as "from → to", and the same pair can occur twice in
@@ -468,6 +563,37 @@ export function Planner({
         )}
       </div>
 
+      {/* The offer sits with the verdict, and does not depend on it: a plan
+          that overflows is the one that needs the agency most, and it used to
+          be the one case with no button at all. */}
+      <div className="plan__offre">
+        <div>
+          <span className="plan__label">Ordre de grandeur · {plan.jours} jours</span>
+          <ul>
+            {prix.map((p) => (
+              <li key={p.gamme}>
+                {p.gamme} <b>{euro(p.bas)} à {euro(p.haut)}</b>
+              </li>
+            ))}
+          </ul>
+          <p className="plan__note">
+            Par personne, base deux voyageurs en chambre double, hors vols
+            internationaux. Une estimation, pas un devis.
+          </p>
+        </div>
+        <div>
+          <a className="plan__devis" href="#devis" onClick={porter}>
+            {depasse ? "Faire ajuster ce plan" : "Faire chiffrer ce plan"}
+          </a>
+          <p className="plan__note">
+            {depasse
+              ? "L'agence vous dit quoi garder et quoi retirer. "
+              : "Un devis gratuit, sous 48 heures ouvrées. "}
+            <a className="lnk" href={lienWa} rel="noopener">Ou l&apos;envoyer sur WhatsApp</a>
+          </p>
+        </div>
+      </div>
+
       {/* Directly under the gauges, not at the foot of the list. Adding a stop
           is the move this tool exists for, and the two numbers it changes sit
           three centimetres above — press a chip and watch the day budget turn.
@@ -616,33 +742,22 @@ export function Planner({
         </figure>
       )}
 
-      {b.reste >= 0 && plan.etapes.length > 1 && (
+      {plan.etapes.length > 1 && (
         <div className="plan__suite">
           {/* The scarce items and the chosen activities now sit under their
               own étape, where the traveller is looking when they wonder what
               to do there. What is left here is the one line that must be said
               once rather than per stop. */}
-          {AFFILIE && (
+          {AFFILIE && !depasse && (
             <p className="plan__note">
               Liens partenaires — nous percevons une commission, sans surcoût
               pour vous.
             </p>
           )}
 
-        {/* The quote button sits here, at the friction point, and not in
-            the page footer: this is the paragraph where a traveller
-            reads that the night train cannot be booked from France and
-            thinks "let the agency handle it". It carries the plan into
-            the form, so the agency receives an itinerary rather than a
-            blank request.
-
-            The write is plain DOM because the form is deliberately
-            JavaScript-free — it is a server component several hundred
-            pixels below, and reaching it through the document is the
-            only seam that does not make it depend on React. If the
-            script never runs, the anchor still scrolls to a working
-            form and the traveller describes the trip themselves, which
-            is exactly what happens today. */}
+        {/* A second button at the friction point: this is where a traveller
+            reads that the night train cannot be booked from France and thinks
+            "let the agency handle it". */}
         <section className="plan__dur">
           <h3>Ce qui ne se réserve pas depuis la France</h3>
           <ul className="art__liste">
@@ -653,31 +768,9 @@ export function Planner({
           <a
             className="plan__devis"
             href="#devis"
-            onClick={() => {
-              const projet = document.getElementById("projet");
-              const vg = document.getElementById("voyageurs");
-              if (projet instanceof HTMLTextAreaElement) {
-                projet.value =
-                  `Mon plan : ${plan.jours} jours, départ en ${plan.mois.toLowerCase()}, ` +
-                  `${plan.voyageurs} ${plan.voyageurs > 1 ? "voyageurs" : "voyageur"}.\n\n` +
-                  plan.etapes
-                    .map((e) => `— ${nom(e.place)}, ${e.nuits} ${e.nuits > 1 ? "nuits" : "nuit"}`)
-                    .join("\n") +
-                  (b.inconnus.length
-                    ? "\n\nTrajets que je n'ai pas encore réglés :\n" +
-                      b.inconnus
-                        .map((x) => {
-                          const [d, a] = x.split(" → ");
-                          return `— ${nom(d)} → ${nom(a)}`;
-                        })
-                        .join("\n")
-                    : "") +
-                  "\n\nCe que je n'arrive pas à organiser moi-même :\n";
-              }
-              if (vg instanceof HTMLInputElement) vg.value = String(plan.voyageurs);
-            }}
+            onClick={porter}
           >
-            Faire chiffrer ce plan par notre agence, à Da Nang
+            {depasse ? "Faire ajuster" : "Faire chiffrer"} ce plan par notre agence, à Da Nang
           </a>
           <p className="plan__note">
             Gratuit, réponse sous 48 heures ouvrées. Votre plan part avec

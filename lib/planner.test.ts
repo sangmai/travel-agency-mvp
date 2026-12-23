@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
   region, verdictSaison, bilan, trouverLeg, modeDefaut, rythme, retraits,
-  encoder, decoder,
+  encoder, decoder, moisProchain, dureeFormulaire, fourchette, fusionner,
 } from "./planner.ts";
 import type { Leg, Plan, Lieu } from "./planner.ts";
 
@@ -330,4 +330,29 @@ test("decoder rejette un lieu inconnu quand la liste est fournie", () => {
   assert.ok(decoder("10/Mars/2/hanoi-2,hue-3", connus));
   /* Sans la liste, le comportement d'avant : la syntaxe seule décide. */
   assert.ok(decoder("10/Mars/2/hanoi-2,dalat-3"));
+});
+
+test("a departure month becomes its next occurrence", () => {
+  const noel = new Date(2026, 11, 23);
+  assert.equal(moisProchain("Mars", noel), "2027-03");
+  assert.equal(moisProchain("Décembre", noel), "2027-12");
+  assert.equal(moisProchain("Décembre", new Date(2026, 5, 1)), "2026-12");
+  assert.equal(moisProchain("Brumaire", noel), "");
+});
+
+test("the plan's length lands on the nearest option of the form", () => {
+  assert.equal(dureeFormulaire(5), "7");
+  assert.equal(dureeFormulaire(14), "15");
+  assert.equal(dureeFormulaire(30), "18");
+});
+
+test("the estimate is the published daily range times the days", () => {
+  assert.deepEqual(fourchette("85 – 120 €", 14), [1190, 1680]);
+  assert.equal(fourchette("sur devis", 14), null);
+});
+
+test("carrying the plan into the form never erases what was typed", () => {
+  assert.equal(fusionner("", "", "PLAN A\n"), "PLAN A\n");
+  assert.equal(fusionner("PLAN A\nUn train de nuit", "PLAN A\n", "PLAN B\n"), "PLAN B\nUn train de nuit");
+  assert.equal(fusionner("Deux enfants", "", "PLAN A\n"), "PLAN A\n\nDeux enfants");
 });

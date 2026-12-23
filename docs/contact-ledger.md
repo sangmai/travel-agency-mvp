@@ -92,7 +92,7 @@ stopped running.
 ```bash
 # This month's total, by channel
 npx wrangler d1 execute travel-clics --remote \
-  --command "SELECT channel, COUNT(*) n FROM contact_click WHERE recorded_at >= '2026-11-01T00:00:00Z' GROUP BY channel ORDER BY n DESC"
+  --command "SELECT channel, COUNT(*) n FROM contact_click WHERE recorded_at >= '2026-11-01T00:00:00Z' AND channel NOT LIKE 'planner-%' GROUP BY channel ORDER BY n DESC"
 
 # One day in detail
 npx wrangler d1 execute travel-clics --remote \
@@ -102,6 +102,10 @@ npx wrangler d1 execute travel-clics --remote \
 npx wrangler d1 execute travel-clics --remote --json \
   --command "SELECT * FROM contact_click ORDER BY id" > contacts.json
 ```
+
+Since December 2026 the table also holds `planner-start` and `planner-quote`:
+steps inside the planner, one per page load, not contacts. The digest keeps them
+out of its totals; a hand-written count needs `AND channel NOT LIKE 'planner-%'`.
 
 ## Limits worth knowing
 

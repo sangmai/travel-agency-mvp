@@ -380,3 +380,42 @@ export function saisie(brut: string, bas: number, haut: number): number | null {
   const n = Number(brut);
   return n >= bas && n <= haut ? n : null;
 }
+
+const MOIS_FR = [
+  "Janvier", "Février", "Mars", "Avril", "Mai", "Juin",
+  "Juillet", "Août", "Septembre", "Octobre", "Novembre", "Décembre",
+];
+
+/**
+ * The next time this month comes round, as `<input type="month">` wants it.
+ * The current month means next year: nobody books a private tour for a month
+ * already under way. Empty when the name is unknown, which leaves the field be.
+ */
+export function moisProchain(mois: string, maintenant: Date): string {
+  const i = MOIS_FR.indexOf(mois);
+  if (i < 0) return "";
+  const an = maintenant.getFullYear() + (i > maintenant.getMonth() ? 0 : 1);
+  return `${an}-${String(i + 1).padStart(2, "0")}`;
+}
+
+/** The form's duration options are orders of magnitude; this picks the nearest. */
+export function dureeFormulaire(jours: number): string {
+  return String([7, 10, 12, 15, 18].reduce((a, b) =>
+    Math.abs(b - jours) < Math.abs(a - jours) ? b : a));
+}
+
+/** "85 – 120 €" a day over 10 days → [850, 1200]. Null if the text has no range. */
+export function fourchette(parJour: string, jours: number): [number, number] | null {
+  const m = /(\d+)\s*–\s*(\d+)/.exec(parJour);
+  return m ? [Number(m[1]) * jours, Number(m[2]) * jours] : null;
+}
+
+/**
+ * Puts the plan in the project field without losing what the traveller typed.
+ * `ancien` is the block written last time: found intact, it is swapped in
+ * place; otherwise the new block goes above whatever is there.
+ */
+export function fusionner(actuel: string, ancien: string, nouveau: string): string {
+  if (ancien && actuel.includes(ancien)) return actuel.split(ancien).join(nouveau);
+  return actuel.trim() ? `${nouveau}\n${actuel}` : nouveau;
+}

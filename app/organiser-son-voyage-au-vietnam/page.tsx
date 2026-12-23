@@ -8,7 +8,7 @@ import { breadcrumb } from "@/components/JsonLd";
 import { Planner } from "@/components/Planner";
 import { QuoteForm } from "@/components/QuoteForm";
 import type { PlanBase } from "@/components/Planner";
-import { getSite, getPlaces, getSeasons, getLegs, getTrips, getExperiences } from "@/lib/content";
+import { getSite, getPlaces, getSeasons, getLegs, getTrips, getExperiences, getBudget } from "@/lib/content";
 
 /**
  * The planner, and the page that makes it findable.
@@ -32,8 +32,8 @@ export const metadata: Metadata = {
 };
 
 export default async function OrganiserSonVoyage() {
-  const [site, places, seasons, legsFile, trips, choisies] = await Promise.all([
-    getSite(), getPlaces(), getSeasons(), getLegs(), getTrips(), getExperiences(),
+  const [site, places, seasons, legsFile, trips, choisies, budget] = await Promise.all([
+    getSite(), getPlaces(), getSeasons(), getLegs(), getTrips(), getExperiences(), getBudget(),
   ]);
 
   /* The itineraries' own per-stop nights, not the generic ideal for each place.
@@ -100,7 +100,7 @@ export default async function OrganiserSonVoyage() {
             <h1 className="d1">Organiser son voyage au Vietnam</h1>
             <p className="trip-hero__tag">
               <b>Le pays fait 1&nbsp;650 kilomètres et votre congé en fait quinze.</b>{" "}
-              Tout le reste en découle. Cet outil ne vous vend rien&nbsp;: il vous
+              Tout le reste en découle. Gratuit et sans inscription, cet outil vous
               dit ce qui tient dans le temps dont vous disposez, et ce qu&apos;il
               faut abandonner quand ça ne tient pas.
             </p>
@@ -146,7 +146,9 @@ export default async function OrganiserSonVoyage() {
               lede="Ajoutez, retirez, changez le mois. La jauge vous dira la vérité avant l'agence."
             />
             <Planner lieux={lieux} legs={legsFile.legs} saisons={seasons} bases={bases}
-              choisies={choisies} />
+              choisies={choisies} budget={budget}
+              adresse={`${site.url}/organiser-son-voyage-au-vietnam/`}
+              whatsapp={site.whatsapp.replace(/\D/g, "")} />
           </div>
         </section>
 
