@@ -31,9 +31,9 @@ const ARCHITECTURES = [
   },
   {
     formule: "Vietnam et Cambodge (18 à 21 jours)",
-    ajoute: "La remontée du Mékong depuis Chau Doc, Phnom Penh et trois jours pleins à Angkor",
+    ajoute: "La remontée du Mékong depuis Chau Doc, Phnom Penh et trois nuits à Siem Reap pour Angkor",
     structure: "Hanoï et Lan Ha (4 nuits), train de nuit, Hué et Hoi An (3–4), Saïgon et Mékong (4–5), Cambodge (5)",
-    atout: "Deux civilisations reliées par le fleuve, vol retour direct depuis Siem Reap",
+    atout: "Deux civilisations reliées par le fleuve, retour depuis Siem Reap sans repasser par le Vietnam",
   },
 ];
 
@@ -76,7 +76,7 @@ const TRANCHES = [
   {
     jours: "15–18",
     etape: "Siem Reap et les temples d'Angkor",
-    quoi: "Arrêt à Sambor Prei Kuk, puis trois jours sur Angkor : Angkor Vat à l'aube, Bayon, Ta Prohm et Banteay Srei avant le départ.",
+    quoi: "Arrêt à Sambor Prei Kuk, puis deux journées sur Angkor : Angkor Vat à l'aube, Bayon, Ta Prohm et Banteay Srei avant le départ.",
   },
 ];
 
@@ -211,10 +211,10 @@ export default async function CircuitTroisSemaines() {
                 <p>
                   <b>Option 1&nbsp;: ajouter Angkor par le Mékong.</b> C&apos;est
                   la prolongation la plus fluide géographiquement&nbsp;: à Chau
-                  Doc, la frontière fluviale remplace un vol, et trois jours sur
-                  le site d&apos;Angkor donnent une vraie fin de voyage.{" "}
-                  <a className="lnk" href="/blog/vietnam-cambodge-combiner/">
-                    Comment combiner Vietnam et Cambodge
+                  Doc, la frontière fluviale remplace un vol, et trois nuits à
+                  Siem Reap donnent une vraie fin de voyage.{" "}
+                  <a className="lnk" href="/circuit-vietnam-cambodge/">
+                    Le circuit Vietnam et Cambodge, de 12 à 21 jours
                   </a>
                 </p>
                 <p>

@@ -249,6 +249,10 @@ export default async function CircuitsIndex() {
                   semaines ouvrent le Cambodge. Tout le reste en découle.{" "}
                   <a className="lnk" href="/itineraire-vietnam/">
                     Ce qui tient selon la durée
+                  </a>{" "}
+                  ·{" "}
+                  <a className="lnk" href="/circuit-vietnam-cambodge/">
+                    Vietnam et Cambodge
                   </a>
                 </p>
               </article>

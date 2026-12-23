@@ -69,6 +69,7 @@ import gTetVietnam from "@/content/guides/tet-vietnam.json";
 import gCircuitVietnam from "@/content/guides/circuit-vietnam.json";
 import gVoyageNocesVietnam from "@/content/guides/voyage-noces-vietnam.json";
 import gCircuitNord from "@/content/guides/circuit-nord-vietnam.json";
+import gCircuitCambodge from "@/content/guides/circuit-vietnam-cambodge.json";
 import gCircuitPrive from "@/content/guides/circuit-prive-vietnam.json";
 import gCircuitVietnam10Jours from "@/content/guides/circuit-vietnam-10-jours.json";
 import gCircuitVietnam15Jours from "@/content/guides/circuit-vietnam-15-jours.json";
@@ -147,7 +148,7 @@ import signature from "@/content/itineraries/vietnam-collection-signature.json";
 const TRIPS = [nordSud, montagnes, famille, cambodge, horsSentiers, signature] as Trip[];
 
 /* Guide pages: one entry per page, the same shape for all of them. */
-const GUIDES: Guide[] = [gQuandPartirAuVietnam, gBudgetVoyageVietnam, gVisaVietnam, gNordOuSudVietnam, gItineraireVietnam, gQueFaireAuVietnam, gAgenceDeVoyageVietnam, gHalongOuLanHa, gAgenceLocaleOuTourOperateur, gVietnamOuThailande, gVietnamCuisine, gCarteVietnam, gTrekVietnam, gVoyageVietnamFamille, gVietnamHorsSentiers, gVoyageLuxeVietnam, gTetVietnam, gCircuitVietnam, gVoyageNocesVietnam, gCircuitVietnam10Jours, gCircuitVietnam15Jours, gCircuitVietnam3Semaines, gCircuitNord, gCircuitPrive, gRizieresVietnam];
+const GUIDES: Guide[] = [gQuandPartirAuVietnam, gBudgetVoyageVietnam, gVisaVietnam, gNordOuSudVietnam, gItineraireVietnam, gQueFaireAuVietnam, gAgenceDeVoyageVietnam, gHalongOuLanHa, gAgenceLocaleOuTourOperateur, gVietnamOuThailande, gVietnamCuisine, gCarteVietnam, gTrekVietnam, gVoyageVietnamFamille, gVietnamHorsSentiers, gVoyageLuxeVietnam, gTetVietnam, gCircuitVietnam, gVoyageNocesVietnam, gCircuitVietnam10Jours, gCircuitVietnam15Jours, gCircuitVietnam3Semaines, gCircuitNord, gCircuitPrive, gCircuitCambodge, gRizieresVietnam];
 
 /* Articles, newest first: the index shows them in that order and the sitemap
    reads their real modification date. */

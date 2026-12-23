@@ -21,7 +21,7 @@ export const ROUTES: Route[] = [
   { path: "/circuit-centre-vietnam", label: "Circuit Centre Vietnam", group: "circuits", published: false },
   { path: "/circuit-sud-vietnam", label: "Circuit Sud Vietnam", group: "circuits", published: false },
   { path: "/circuit-vietnam-nord-sud", label: "Du Nord au Sud", group: "circuits", published: false },
-  { path: "/circuit-vietnam-cambodge", label: "Vietnam et Cambodge", group: "circuits", published: false },
+  { path: "/circuit-vietnam-cambodge", label: "Vietnam et Cambodge", group: "circuits", published: true },
 
   { path: "/voyage-vietnam-famille", label: "Voyage en famille", group: "envies", published: true },
   { path: "/voyage-luxe-vietnam", label: "Voyage de luxe", group: "envies", published: true },

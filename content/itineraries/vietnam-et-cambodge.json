@@ -12,12 +12,12 @@
   "saison": "Novembre à mars",
   "groupe": "Privé, à partir de 2 voyageurs",
   "photo": "mekong",
-  "intro": "Dix-huit jours pour relier Hanoï à Angkor en suivant le fleuve. La particularité de ce circuit tient au passage de frontière : il se fait par voie fluviale à Chau Doc plutôt qu'en avion, et l'on voit le Cambodge arriver par l'eau. Trois jours pleins sur le site d'Angkor, ce qui est le minimum.",
-  "pitch": "La descente du Mékong jusqu'à Angkor, avec passage de frontière par voie fluviale à Chau Doc plutôt qu'en avion. Trois jours pleins sur le site d'Angkor.",
+  "intro": "Dix-huit jours pour relier Hanoï à Angkor en suivant le fleuve. La particularité de ce circuit tient au passage de frontière : il se fait par voie fluviale à Chau Doc plutôt qu'en avion, et l'on voit le Cambodge arriver par l'eau. Trois nuits à Siem Reap, dont deux journées entières sur le site d'Angkor.",
+  "pitch": "La descente du Mékong jusqu'à Angkor, avec passage de frontière par voie fluviale à Chau Doc plutôt qu'en avion. Trois nuits à Siem Reap, dont deux journées entières à Angkor.",
   "audience": "Voyageurs disposant de 3 semaines",
   "plus": [
     "Le passage de frontière Vietnam–Cambodge en bateau rapide sur le Mékong",
-    "Trois jours entiers à Angkor, dont un lever de soleil et un coucher",
+    "Deux journées entières à Angkor, avec un lever et un coucher de soleil",
     "Une nuit en jonque en baie de Lan Ha au début du voyage",
     "Le marché flottant de Cai Rang abordé avant les bateaux de touristes"
   ],
@@ -405,6 +405,6 @@
     "Le supplément chambre individuelle",
     "Les pourboires au guide et au chauffeur, laissés à votre appréciation",
     "Les dépenses personnelles et les excursions facultatives",
-    "Le visa cambodgien, délivré à l'arrivée à la frontière fluviale (30 USD)"
+    "Le visa cambodgien, délivré à l'arrivée à la frontière fluviale (autour de 40 USD, en espèces)"
   ]
 }

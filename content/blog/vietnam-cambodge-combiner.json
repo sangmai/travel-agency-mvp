@@ -1,13 +1,13 @@
 {
   "slug": "vietnam-cambodge-combiner",
   "title": "Vietnam et Cambodge : combiner les deux en un voyage",
-  "description": "Dix-huit jours au minimum, de novembre à mars, et une frontière qui se passe en bateau plutôt qu'en avion. Durées, saisons croisées, visas et budget réel.",
+  "description": "Dix-huit jours pour bien faire, de novembre à mars, et une frontière qui se passe en bateau plutôt qu'en avion. Durées, saisons croisées, visas et budget réel.",
   "ogTitle": "Vietnam et Cambodge : combiner les deux pays",
   "ogDescription": "Les deux pays n'ont pas la même saison sèche. Ce qu'il faut de jours, quand partir, comment passer la frontière, et ce que cela coûte vraiment.",
   "photo": "mekong",
   "photoAlt": "Le marché flottant de Cai Rang vu du ciel, barques chargées de fruits sur l'eau ocre du Mékong",
   "datePublished": "2026-11-10",
-  "dateModified": "2026-11-10",
+  "dateModified": "2026-12-22",
   "author": "",
   "chapo": "Deux pays, un fleuve, et une seule fenêtre de l'année où les deux sont au sec.",
   "lede": "**Il faut dix-huit jours et partir entre novembre et mars.** C'est la seule période où le Vietnam et le Cambodge sont secs en même temps, et c'est la contrainte qui commande tout le reste : l'ordre des étapes, la façon de passer la frontière, et jusqu'au nombre de jours qu'on peut accorder à Angkor. En dessous de quinze jours, la question ne se pose pas — mieux vaut un seul pays bien fait que deux survolés.",
@@ -46,7 +46,7 @@
               [
                 "18 jours",
                 "Nord, Centre et Sud",
-                "Phnom Penh et Angkor, 3 jours",
+                "Phnom Penh, puis Angkor, 2 jours pleins",
                 "Le format qui tient debout"
               ],
               [
@@ -161,8 +161,8 @@
         {
           "ul": [
             "**Vietnam** — dispense de visa pour les ressortissants français, séjours de 45 jours maximum, jours d'entrée et de sortie compris. Le détail et les cas particuliers sont sur notre page [visa et formalités](/visa-vietnam/).",
-            "**Cambodge** — visa de tourisme obligatoire, délivré à l'arrivée à la frontière fluviale pour 30 USD, en espèces et en dollars. Il n'est pas compris dans le prix du circuit, et c'est volontaire : un montant payé en liquide par le voyageur n'a pas à transiter par une facture.",
-            "**Passeport** — valable six mois après la date d'entrée, pour les deux pays, avec au moins une page vierge.",
+            "**Cambodge** — visa de tourisme obligatoire, délivré à l'arrivée à la frontière fluviale, en espèces et en dollars, autour de 40 USD selon France Diplomatie. Il n'est pas compris dans le prix du circuit, et c'est volontaire : un montant payé en liquide par le voyageur n'a pas à transiter par une facture.",
+            "**Passeport** — valable six mois après l'entrée au Vietnam, et six mois après la fin de validité du visa cambodgien, soit environ sept mois après l'entrée au Cambodge, avec au moins une page vierge.",
             "**Photo d'identité** — en prévoir deux, format classique : la frontière cambodgienne les demande encore sur papier."
           ]
         },
@@ -178,7 +178,7 @@
           "p": "**Angkor n'est pas un monument, c'est une ville de quatre cents kilomètres carrés.** Une journée permet d'en voir trois temples et d'en garder le souvenir d'une foule. Trois jours permettent d'y revenir aux heures où il n'y a personne, ce qui est une autre expérience du même endroit."
         },
         {
-          "p": "Le pass trois jours est compris dans le circuit, ce qui n'est pas anodin : c'est l'un des postes que les programmes courts suppriment en premier, parce qu'il coûte nettement plus cher que le pass d'une journée et qu'il n'apparaît pas dans le prix d'appel."
+          "p": "Notre circuit de dix-huit jours prévoit deux journées entières sur le site ; pour la troisième, il faut allonger le séjour d'une nuit. Le pass trois jours est compris dans les deux cas, ce qui n'est pas anodin : c'est l'un des postes que les programmes courts suppriment en premier, parce qu'il coûte nettement plus cher que le pass d'une journée et qu'il n'apparaît pas dans le prix d'appel."
         },
         {
           "ul": [
@@ -202,13 +202,13 @@
           "p": "**À partir de 1 740 € par personne pour dix-huit jours, hors vols internationaux.** Le prix suppose deux voyageurs partageant une chambre, des hôtels 3★ et 4★, un guide francophone à chaque étape et un véhicule privé avec chauffeur."
         },
         {
-          "p": "Ce qui s'ajoute, et qu'il faut compter avant de comparer : les vols Paris–Hanoï et retour, entre 600 et 950 € selon la saison ; le visa cambodgien, 30 USD ; l'assurance ; les repas libres et les boissons ; le supplément chambre individuelle. Notre page [budget](/budget-voyage-vietnam/) détaille les fourchettes poste par poste."
+          "p": "Ce qui s'ajoute, et qu'il faut compter avant de comparer : les vols Paris–Hanoï et retour, entre 600 et 950 € selon la saison ; le visa cambodgien, autour de 40 USD ; l'assurance ; les repas libres et les boissons ; le supplément chambre individuelle. Notre page [budget](/budget-voyage-vietnam/) détaille les fourchettes poste par poste."
         },
         {
           "p": "Un point de comparaison utile : le même nombre de jours au Vietnam seul coûte moins cher au jour le jour, parce que le vol intérieur et le bateau de frontière s'ajoutent ici. Le Cambodge n'est pas un pays plus cher ; c'est le fait de relier deux pays qui l'est."
         },
         {
-          "p": "Les tarifs sont ceux de [notre circuit Vietnam et Cambodge](/circuit-vietnam/vietnam-et-cambodge/), que nous opérons nous-mêmes depuis Da Nang. Il sert de base : les étapes, la durée et la gamme d'hôtels se modifient avant départ."
+          "p": "Les tarifs sont ceux de [notre circuit Vietnam et Cambodge](/circuit-vietnam/vietnam-et-cambodge/), dont [les variantes de 12 à 21 jours sont comparées ici](/circuit-vietnam-cambodge/), que nous opérons nous-mêmes depuis Da Nang. Il sert de base : les étapes, la durée et la gamme d'hôtels se modifient avant départ."
         }
       ]
     }
@@ -228,7 +228,7 @@
     },
     {
       "q": "Faut-il un visa pour le Cambodge quand on est français ?",
-      "a": "Oui. Contrairement au Vietnam, qui dispense les Français jusqu'à 45 jours, le Cambodge exige un visa de tourisme. Il se prend à l'arrivée à la frontière fluviale pour 30 USD, à payer en espèces et en dollars américains, avec une photo d'identité. Un e-visa existe en ligne mais n'est pas accepté à tous les postes fluviaux, ce qui en fait une précaution inutile sur cet itinéraire."
+      "a": "Oui. Contrairement au Vietnam, qui dispense les Français jusqu'à 45 jours, le Cambodge exige un visa de tourisme. Il se prend à l'arrivée à la frontière fluviale, autour de 40 USD, à payer en espèces et en dollars américains, avec une photo d'identité. Un e-visa existe en ligne mais n'est pas accepté à tous les postes fluviaux, ce qui en fait une précaution inutile sur cet itinéraire."
     },
     {
       "q": "Quelle est la meilleure période pour les deux pays à la fois ?",
