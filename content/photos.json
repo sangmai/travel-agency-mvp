@@ -538,5 +538,53 @@
       "licence": "Pexels",
       "page": "https://www.pexels.com/photo/cyclists-riding-through-kon-tum-s-golden-rice-fields-34544463/"
     }
+  },
+  "plage-parasols": {
+    "file": "plage-parasols.jpg",
+    "alt": "Parasols de paille et transats sur une plage de sable presque vide au Vietnam, mer bleue et ciel dégagé",
+    "place": "Plage au Vietnam",
+    "lat": null,
+    "credit": {
+      "title": "Four Brown Huts Near Sea Shore",
+      "author": "Pok Rie",
+      "licence": "Pexels",
+      "page": "https://www.pexels.com/photo/four-brown-huts-near-sea-shore-127264/"
+    }
+  },
+  "hanoi-brume": {
+    "file": "hanoi-brume.jpg",
+    "alt": "Six conducteurs de deux-roues arrêtés à un carrefour de Hanoï, les tours et une grue à demi effacées par un voile gris",
+    "place": "Hanoï",
+    "lat": 21,
+    "credit": {
+      "title": "Motorcyclists in Foggy Urban Landscape",
+      "author": "Jayce Q",
+      "licence": "Pexels",
+      "page": "https://www.pexels.com/photo/motorcyclists-in-foggy-urban-landscape-35621965/"
+    }
+  },
+  "aeroport-attente": {
+    "file": "aeroport-attente.jpg",
+    "alt": "Silhouettes de voyageurs devant la baie vitrée d'une aérogare de Da Nang, la piste en arrière-plan",
+    "place": "Aéroport de Da Nang",
+    "lat": 16,
+    "credit": {
+      "title": "Silhouette of Travelers at Airport Window",
+      "author": "DThereis Tan",
+      "licence": "Pexels",
+      "page": "https://www.pexels.com/photo/silhouette-of-travelers-at-airport-window-41507550/"
+    }
+  },
+  "danang-telephone": {
+    "file": "danang-telephone.jpg",
+    "alt": "Femme masquée consultant son téléphone le soir sur un trottoir de Da Nang, devant des motos garées",
+    "place": "Da Nang",
+    "lat": 16,
+    "credit": {
+      "title": "Woman Using Smartphone on Busy Da Nang Street",
+      "author": "Tom Shutkin",
+      "licence": "Pexels",
+      "page": "https://www.pexels.com/photo/woman-using-smartphone-on-busy-da-nang-street-40475251/"
+    }
   }
 }

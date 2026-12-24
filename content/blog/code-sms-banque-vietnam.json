@@ -1,0 +1,165 @@
+{
+  "slug": "code-sms-banque-vietnam",
+  "title": "Code SMS de la banque non reçu au Vietnam : que faire ?",
+  "description": "Le code de validation n'arrive pas et le paiement est bloqué : les réglages à vérifier, quoi faire sur place, et les dix minutes de préparation qui l'évitent.",
+  "ogTitle": "Code SMS de la banque non reçu au Vietnam",
+  "ogDescription": "Un paiement refusé faute de code, à dix mille kilomètres. Les réglages, les solutions, et ce qu'il faut faire avant de partir.",
+  "photo": "danang-telephone",
+  "photoAlt": "Femme masquée consultant son téléphone le soir sur un trottoir de Da Nang, devant des motos garées",
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "author": "",
+  "chapo": "Dix minutes avant le départ évitent la panne la plus pénible du voyage.",
+  "lede": "**Avant de partir, activez la validation par l'application de votre banque : elle fonctionne avec une simple connexion internet, sans SMS.** Si vous êtes déjà au Vietnam et que le code n'arrive pas, remettez votre carte SIM française dans le téléphone, activez l'itinérance et redémarrez. Si rien ne vient, n'essayez pas dix fois : payez autrement, et appelez votre banque.",
+  "sections": [
+    {
+      "h2": "Pourquoi le code n'arrive pas",
+      "blocs": [
+        {
+          "p": "**Le SMS est envoyé à votre numéro français. Si ce numéro n'est pas connecté à un réseau vietnamien, il n'a nulle part où arriver.** Le wifi de l'hôtel n'y change rien, sauf exception : un SMS ordinaire passe par le réseau mobile."
+        },
+        {
+          "tableau": {
+            "legende": "La panne, et la première chose à vérifier",
+            "colonnes": [
+              "Ce qui se passe",
+              "Cause probable",
+              "Premier geste"
+            ],
+            "lignes": [
+              [
+                "Aucun SMS, d'aucun expéditeur",
+                "SIM française retirée, désactivée, ou itinérance coupée",
+                "Réactiver la ligne et l'itinérance"
+              ],
+              [
+                "Les SMS des proches arrivent, pas ceux de la banque",
+                "Blocage entre l'expéditeur et le réseau étranger",
+                "Passer par l'application, ou un appel vocal"
+              ],
+              [
+                "Le code arrive trop tard",
+                "Réseau faible ou acheminement lent",
+                "Redemander un seul code, sur un autre réseau"
+              ],
+              [
+                "L'application demande elle-même un SMS",
+                "Téléphone non reconnu comme appareil de confiance",
+                "Appeler la banque pour réenregistrer l'appareil"
+              ],
+              [
+                "Aucun code demandé, paiement refusé",
+                "Pays bloqué ou plafond atteint",
+                "Vérifier les réglages de la carte"
+              ]
+            ],
+            "note": "Causes les plus courantes. Seule votre banque peut dire laquelle s'applique à votre compte."
+          }
+        },
+        {
+          "p": "Le problème n'a rien de rare. Sur [le forum du Routard](https://www.routard.com/forums/t/non-reception-des-codes-otp-bancaires-au-vietnam/480575), un voyageur raconte s'être retrouvé avec un compte bloqué : sa banque en ligne n'envoyait les codes que par SMS, et il fallait un code pour changer ce réglage. Un cercle sans sortie depuis l'étranger, mais qui se casse très bien depuis la France."
+        }
+      ]
+    },
+    {
+      "h2": "Avant le départ : les dix minutes qui comptent",
+      "blocs": [
+        {
+          "p": "**Faites ces vérifications depuis la France, avec votre ligne habituelle.** Presque toutes demandent justement un code pour être validées."
+        },
+        {
+          "ol": [
+            "**Activez la validation dans l'application bancaire** et faites un vrai achat en ligne pour la tester. Une réponse ministérielle au Sénat le confirme : ce mode [ne nécessite pas de numéro de téléphone](https://www.senat.fr/questions/base/2024/qSEQ241002067.html), seulement une connexion internet.",
+            "**Ne changez pas de téléphone juste avant de partir.** L'application devra reconnaître le nouvel appareil, souvent par SMS ou par courrier.",
+            "**Demandez à votre banque sa solution de secours** : appel vocal, courriel, boîtier. Elles existent dans certains établissements, sans être mises en avant.",
+            "**Vérifiez l'itinérance de votre forfait au Vietnam.** Certains petits forfaits la bloquent hors d'Europe. Recevoir un SMS à l'étranger est souvent gratuit, mais confirmez-le auprès de votre opérateur.",
+            "**Emportez deux cartes de deux banques différentes**, rangées séparément. C'est la vraie assurance contre un blocage.",
+            "**Notez hors du téléphone le numéro de votre banque joignable depuis l'étranger** et celui d'opposition."
+          ]
+        },
+        {
+          "p": "Réglez aussi en avance ce qui peut l'être : vols intérieurs, hôtels des premières nuits, carte enregistrée dans l'application Grab. Chaque paiement fait en France est un code de moins à attendre là-bas."
+        }
+      ]
+    },
+    {
+      "h2": "Garder sa ligne française sans payer d'itinérance",
+      "blocs": [
+        {
+          "p": "**Le bon montage tient en deux lignes dans un seul téléphone : la française pour les SMS, la vietnamienne pour internet.**"
+        },
+        {
+          "ul": [
+            "**Installez une eSIM vietnamienne** et laissez la SIM française à sa place. Si votre téléphone n'accepte pas l'eSIM, il lui faut deux emplacements.",
+            "**Choisissez la ligne vietnamienne pour les données mobiles**, et coupez l'itinérance des données sur la française. C'est ce réglage qui évite la facture.",
+            "**Laissez la ligne française allumée**, connectée au réseau. En mode avion ou désactivée dans les réglages, elle ne reçoit rien.",
+            "**Si vous devez retirer la SIM française**, gardez-la dans sa pochette avec l'outil d'extraction, et remettez-la le temps de recevoir un code."
+          ]
+        },
+        {
+          "p": "Attention à un détail nouveau : une SIM vietnamienne déplacée d'un téléphone à l'autre peut être suspendue jusqu'à une nouvelle vérification du visage. [Notre article sur internet au Vietnam](/blog/internet-vietnam/) compare SIM et eSIM."
+        },
+        {
+          "photo": "saigon-poste"
+        }
+      ]
+    },
+    {
+      "h2": "Vous y êtes, et le code n'arrive pas",
+      "blocs": [
+        {
+          "p": "**Suivez cet ordre, et arrêtez-vous avant de bloquer la carte.** Des demandes répétées ressemblent à une fraude."
+        },
+        {
+          "ol": [
+            "**Coupez le mode avion, réactivez la ligne française, redémarrez.** Attendez deux ou trois minutes que le réseau s'accroche.",
+            "**Sélectionnez un autre réseau à la main** dans les réglages : Viettel, Vinaphone ou Mobifone. Changer d'opérateur suffit parfois.",
+            "**Demandez à un proche de vous envoyer un SMS.** S'il arrive, votre ligne fonctionne et le problème vient de la banque.",
+            "**Ouvrez l'application bancaire en wifi** : la demande de validation y attend peut-être déjà.",
+            "**Appelez la banque.** Demandez un code vocal ou le réenregistrement de l'appareil. Tenez compte du décalage : il est cinq heures de plus au Vietnam en été, six en hiver.",
+            "**Payez autrement en attendant** : espèces, autre carte, ou paiement sur place à l'hôtel plutôt qu'en ligne."
+          ]
+        },
+        {
+          "p": "Un paiement en magasin avec le code de la carte et un retrait au distributeur ne demandent en principe pas de SMS. Tant que la carte n'est pas bloquée, vous n'êtes donc pas sans argent : c'est l'achat en ligne qui coince. [Payer et retirer au Vietnam](/blog/argent-vietnam/) détaille les frais et les plafonds."
+        },
+        {
+          "p": "**Personne ne doit vous demander ce code.** Ni un hôtel, ni un vendeur, ni un prétendu conseiller qui vous appelle. Si quelqu'un le réclame, c'est une fraude, même si la personne connaît votre nom et votre banque."
+        }
+      ]
+    },
+    {
+      "h2": "Si tout est bloqué",
+      "blocs": [
+        {
+          "p": "**Il reste trois recours, du plus simple au plus lent.** La seconde carte, d'abord. Un proche en France ensuite, qui peut envoyer de l'argent par un service de transfert, à retirer sur présentation du passeport. Enfin votre assistance : certains contrats liés aux cartes haut de gamme prévoient une avance de fonds."
+        },
+        {
+          "p": "Le consulat peut vous orienter, mais il ne débloque pas un compte. Et si vous voyagez avec une agence, prévenez votre interlocuteur sur place : il connaît les adresses qui acceptent la carte et peut décaler un règlement prévu ce jour-là."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Peut-on recevoir des SMS français au Vietnam ?",
+      "a": "Oui, si la carte SIM française est active dans le téléphone et que l'itinérance est autorisée par votre forfait. La réception d'un SMS à l'étranger est souvent gratuite, à confirmer auprès de votre opérateur. Coupez seulement les données mobiles en itinérance pour éviter une facture."
+    },
+    {
+      "q": "Comment valider un paiement à l'étranger sans SMS ?",
+      "a": "Avec l'application de votre banque, qui affiche une demande à confirmer par code secret, empreinte ou visage. Une connexion internet suffit, y compris le wifi de l'hôtel. Ce mode doit être activé avant le départ, car son activation demande souvent un SMS ou un courrier."
+    },
+    {
+      "q": "Le wifi permet-il de recevoir le code de ma banque ?",
+      "a": "Pas pour un SMS classique, qui passe par le réseau mobile. En revanche, une notification de l'application bancaire arrive par internet, donc aussi en wifi. C'est la raison pour laquelle il faut préférer l'application au SMS en voyage."
+    },
+    {
+      "q": "Faut-il prévenir sa banque avant un voyage au Vietnam ?",
+      "a": "C'est utile, surtout pour vérifier trois points : que les paiements hors d'Europe sont autorisés sur votre carte, que vos plafonds suffisent, et quelle solution remplace le SMS. Certaines banques permettent de tout régler dans l'application."
+    },
+    {
+      "q": "Peut-on retirer de l'argent si le code SMS n'arrive pas ?",
+      "a": "En principe oui. Un retrait au distributeur utilise le code secret de la carte, pas un SMS. Le blocage concerne surtout les achats en ligne et la connexion à l'espace client. Après plusieurs échecs, la banque peut toutefois suspendre la carte : n'insistez pas."
+    }
+  ]
+}

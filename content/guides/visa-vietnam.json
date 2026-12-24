@@ -7,7 +7,7 @@
   "photo": "hanoi",
   "photoAlt": "Vieille ville de Hanoï",
   "datePublished": "2026-10-28",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-24",
   "author": "",
   "faq": [
     {
@@ -29,6 +29,10 @@
     {
       "q": "Mon passeport doit-il être valable combien de temps ?",
       "a": "Au moins six mois à compter de la date d'entrée au Vietnam, et non de la date de retour. Un passeport qui expire cinq mois après l'arrivée fait refuser l'embarquement dès Paris — la compagnie aérienne contrôle avant la police vietnamienne, parce que c'est elle qui devrait assurer le retour."
+    },
+    {
+      "q": "Faut-il remplir une déclaration en ligne avant d'arriver au Vietnam ?",
+      "a": "Ce n'est pas obligatoire au 24 décembre 2026, mais c'est encouragé. La déclaration de préarrivée se remplit gratuitement sur prearrival.immigration.gov.vn dans les trois jours avant l'arrivée, et donne un code QR à présenter au contrôle. Elle concerne cinq aéroports : Hô Chi Minh-Ville, Hanoï, Da Nang, Cam Ranh et Phu Quoc. Ce n'est ni un visa ni un e-visa, et un site qui la facture n'est pas le site officiel."
     },
     {
       "q": "Les enfants ont-ils besoin de leur propre document ?",

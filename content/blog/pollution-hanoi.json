@@ -1,0 +1,200 @@
+{
+  "slug": "pollution-hanoi",
+  "title": "Pollution à Hanoï : quand elle gêne, et quoi changer",
+  "description": "D'octobre à avril, l'air de Hanoï passe certains jours en « très mauvais ». Les chiffres, l'application à regarder, et comment adapter un circuit sans annuler.",
+  "ogTitle": "Pollution à Hanoï : faut-il changer son voyage ?",
+  "ogDescription": "La plus belle saison du Nord est aussi celle du mauvais air à Hanoï. Ce que cela change à un circuit.",
+  "photo": "hanoi-brume",
+  "photoAlt": "Six conducteurs de deux-roues arrêtés à un carrefour de Hanoï, les tours et une grue à demi effacées par un voile gris",
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "author": "",
+  "chapo": "La saison qu'on recommande pour le Nord est aussi celle où l'air de sa capitale est le plus mauvais.",
+  "lede": "**La pollution de Hanoï est saisonnière : elle s'installe d'octobre à avril, avec des pics en décembre et en janvier.** Pour un voyageur en bonne santé qui passe deux ou trois jours en ville, c'est un désagrément. Pour une personne asthmatique, cardiaque, enceinte, ou avec un jeune enfant, c'est un critère d'itinéraire, à regarder avant de réserver. Dans les deux cas, on adapte le programme plutôt que d'annuler.",
+  "sections": [
+    {
+      "h2": "Ce que disent les chiffres",
+      "blocs": [
+        {
+          "p": "**La moyenne annuelle est élevée, et ce sont surtout les pics d'hiver qui la font monter.** Selon le service vietnamien de l'environnement, les particules fines PM2,5 se situent en moyenne entre 47 et 48 µg/m³ à Hanoï sur 2023-2025. L'Organisation mondiale de la santé recommande 5 µg/m³ en moyenne annuelle. Environ un jour sur trois [dépasse la norme vietnamienne](https://www.vietnam.vn/o-nhiem-khong-khi-ha-noi-khoanh-dung-diem-nong-siet-chat-phat-thai), et ces jours se concentrent en hiver."
+        },
+        {
+          "p": "Le 11 décembre 2025, plusieurs stations de la ville ont affiché [un indice supérieur à 220](https://e.vnexpress.net/news/news/environment/hanoi-s-air-quality-plummets-in-worst-pollution-wave-of-winter-4992561.html), pour le troisième jour de suite. Le 2 décembre 2026 au matin, la moyenne de la ville était à 222. Ces épisodes durent quelques jours, puis le vent ou la pluie les dispersent."
+        },
+        {
+          "p": "La cause tient autant à la météo qu'aux émissions. En hiver, l'air froid reste plaqué au sol, sans vent, sous une couche plus chaude. Le trafic, les chantiers, l'industrie et les brûlages agricoles émettent toute l'année ; en été, la pluie et le vent les évacuent mieux."
+        }
+      ]
+    },
+    {
+      "h2": "Brume, crachin ou pollution : ne pas confondre",
+      "blocs": [
+        {
+          "p": "**Un ciel blanc à Hanoï ne prouve rien, et un ciel bleu non plus.** Le Nord connaît en hiver une vraie brume et un crachin fin, sans rapport avec la pollution. À l'inverse, une matinée claire et sans vent peut être mauvaise."
+        },
+        {
+          "p": "Regardez l'indice, pas le ciel. L'application IQAir est gratuite et affiche les stations quartier par quartier. Elle utilise l'échelle américaine :"
+        },
+        {
+          "tableau": {
+            "legende": "Lire l'indice de qualité de l'air, et quoi en faire",
+            "colonnes": [
+              "Indice",
+              "Niveau",
+              "Voyageur en bonne santé",
+              "Personne fragile ou jeune enfant"
+            ],
+            "lignes": [
+              [
+                "0 à 100",
+                "Bon à moyen",
+                "Rien à changer",
+                "Rien à changer, sauf gêne"
+              ],
+              [
+                "101 à 150",
+                "Mauvais pour les personnes sensibles",
+                "Rien à changer",
+                "Réduire les longues marches"
+              ],
+              [
+                "151 à 200",
+                "Mauvais",
+                "Raccourcir les visites à pied",
+                "Privilégier l'intérieur"
+              ],
+              [
+                "201 à 300",
+                "Très mauvais",
+                "Musées, trajets en voiture, départ avancé",
+                "Éviter de sortir, quitter la ville si possible"
+              ],
+              [
+                "Plus de 300",
+                "Dangereux",
+                "Rester à l'intérieur",
+                "Rester à l'intérieur, demander un avis médical"
+              ]
+            ],
+            "note": "Niveaux de l'indice américain. Les deux dernières colonnes sont nos conseils d'organisation, pas un avis médical."
+          }
+        },
+        {
+          "p": "Le matin est souvent le pire moment en période de stagnation, ce qui contrarie l'habitude de visiter à l'aube. Ces jours-là, inversez : un musée le matin, le lac et le vieux quartier l'après-midi, après avoir vérifié l'indice."
+        }
+      ]
+    },
+    {
+      "h2": "Adapter le circuit, sans renoncer au Nord",
+      "blocs": [
+        {
+          "p": "**La réponse la plus efficace est de dormir moins longtemps à Hanoï.** Le Nord ne se réduit pas à sa capitale, et la plupart des étapes qui justifient le voyage sont ailleurs."
+        },
+        {
+          "ul": [
+            "**Une ou deux nuits à Hanoï au lieu de trois.** [Notre programme en trois jours](/blog/hanoi-trois-jours/) indique ce qui se garde en priorité.",
+            "**Gardez la journée libre de Hanoï pour la fin.** Si l'air est mauvais à l'arrivée, vous partez vers la suite et vous visitez la ville au retour.",
+            "**Allongez les étapes d'altitude ou de côte.** Pu Luong, Ha Giang et la baie de Lan Ha sont loin du trafic de la capitale. Ninh Binh, dans la plaine, peut en revanche être touchée par le même épisode.",
+            "**Descendez vers le Centre si vos dates le permettent.** Da Nang et Hoi An profitent du vent de mer. Attention toutefois : octobre et novembre y sont les mois des pluies et des inondations."
+          ]
+        },
+        {
+          "p": "C'est la raison pour laquelle notre circuit [Montagnes et baies du Nord](/circuit-vietnam/montagnes-et-baies-du-nord/) passe l'essentiel de ses nuits hors de la capitale."
+        },
+        {
+          "photo": "hagiang"
+        }
+      ]
+    },
+    {
+      "h2": "Faut-il éviter novembre et décembre ?",
+      "blocs": [
+        {
+          "p": "**Non, mais il faut savoir ce qu'on échange.** Nous classons novembre parmi les meilleurs mois du Nord, et nous le maintenons : ciel plus sec, sentiers praticables, températures douces en journée. Cela vaut pour les montagnes et la baie. Pour Hanoï elle-même, c'est aussi le début de la mauvaise saison de l'air."
+        },
+        {
+          "tableau": {
+            "legende": "Le compromis, saison par saison",
+            "colonnes": [
+              "Période",
+              "Air à Hanoï",
+              "Météo du Nord",
+              "Pour qui"
+            ],
+            "lignes": [
+              [
+                "Mai à septembre",
+                "Le meilleur de l'année en général",
+                "Chaud, humide, averses",
+                "Personnes sensibles à la pollution"
+              ],
+              [
+                "Octobre et novembre",
+                "Se dégrade, épisodes possibles",
+                "La plus agréable",
+                "La plupart des voyageurs, avec peu de nuits en ville"
+              ],
+              [
+                "Décembre à février",
+                "Le plus mauvais, pics fréquents",
+                "Frais, gris, brumeux",
+                "À éviter en cas d'asthme ou de maladie cardiaque"
+              ],
+              [
+                "Mars et avril",
+                "S'améliore peu à peu",
+                "Douce, un peu brumeuse",
+                "Bon compromis"
+              ]
+            ],
+            "note": "Tendances générales. Une semaine de vent en décembre peut être meilleure qu'une semaine immobile en octobre."
+          }
+        },
+        {
+          "p": "Pour croiser ce critère avec la pluie, les rizières et le Tết, voyez [quand partir au Nord Vietnam](/blog/quand-partir-nord-vietnam/)."
+        }
+      ]
+    },
+    {
+      "h2": "Se protéger sur place",
+      "blocs": [
+        {
+          "p": "**Un masque FFP2 bien ajusté filtre les particules fines ; un masque en tissu ou chirurgical, beaucoup moins.** Apportez-en quelques-uns de France : vous saurez ce que vous achetez. Les Hanoïens en portent tous les jours, personne ne vous regardera."
+        },
+        {
+          "ul": [
+            "**Préférez la voiture fermée au cyclo-pousse ou à la moto** les jours où l'indice dépasse 150.",
+            "**Demandez à l'hôtel s'il prête un purificateur d'air.** Certains en ont, il faut le demander avant l'arrivée.",
+            "**Fermez les fenêtres** et laissez la climatisation en recyclage intérieur quand l'appareil le permet.",
+            "**Emportez votre traitement de fond et de crise**, avec l'ordonnance, en bagage cabine."
+          ]
+        },
+        {
+          "p": "Si vous avez une maladie respiratoire ou cardiaque, parlez de la période et de la durée du séjour à votre médecin avant de réserver. [Notre page santé](/blog/sante-vietnam/) dit ce qui relève de lui et ce qui se règle sur place."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quand la pollution est-elle la plus forte à Hanoï ?",
+      "a": "D'octobre à avril, avec les pics les plus marqués en décembre et en janvier. L'air froid et l'absence de vent retiennent alors les particules au niveau du sol. De mai à septembre, la pluie et le vent dispersent mieux la pollution."
+    },
+    {
+      "q": "La pollution de Hanoï est-elle dangereuse pour un touriste ?",
+      "a": "Pour un adulte en bonne santé et un séjour de deux ou trois jours, elle cause surtout une gêne : gorge sèche, yeux irrités, fatigue. Pour une personne asthmatique ou cardiaque, une femme enceinte ou un jeune enfant, le risque est plus sérieux et mérite un avis médical avant de réserver."
+    },
+    {
+      "q": "Quel masque porter à Hanoï contre la pollution ?",
+      "a": "Un FFP2, ou un équivalent N95, bien ajusté au visage. Les masques chirurgicaux et en tissu laissent passer une bonne partie des particules fines par les bords. Apportez-les de France pour être sûr de la norme."
+    },
+    {
+      "q": "Où respire-t-on mieux au Vietnam en hiver ?",
+      "a": "Loin des grandes villes du Nord : sur la côte de Da Nang et de Hoi An, ventilée par la mer, et en règle générale dans les massifs peu peuplés. Hô Chi Minh-Ville est polluée elle aussi, souvent moins que Hanoï en hiver."
+    },
+    {
+      "q": "Comment connaître la qualité de l'air à Hanoï aujourd'hui ?",
+      "a": "Avec l'application ou le site IQAir, qui donnent l'indice en temps réel par quartier. Au-dessus de 150, raccourcissez les visites à pied ; au-dessus de 200, passez aux musées ou avancez votre départ vers l'étape suivante."
+    }
+  ]
+}

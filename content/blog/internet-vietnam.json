@@ -7,10 +7,10 @@
   "photo": "jonque-pont",
   "photoAlt": "Pont supérieur et petite piscine d'une jonque de croisière, îlots calcaires en arrière-plan",
   "datePublished": "2026-11-11",
-  "dateModified": "2026-11-11",
+  "dateModified": "2026-12-24",
   "author": "",
   "chapo": "La 4G couvre le pays mieux que bien des campagnes françaises, et coûte quelques euros le mois.",
-  "lede": "**Achetez une carte SIM locale ou activez une eSIM : la 4G vietnamienne est rapide, couvre presque tout le pays et coûte quelques euros pour un mois.** Le roaming depuis la France revient à dix ou vingt fois ce prix pour un service inférieur, et le wifi des hôtels suffit rarement dès qu'on sort de sa chambre. Un passeport et dix minutes à l'aéroport règlent la question pour tout le séjour.",
+  "lede": "**Achetez une carte SIM locale ou activez une eSIM : la 4G vietnamienne est rapide, couvre presque tout le pays et coûte quelques euros pour un mois.** Le roaming depuis la France revient à dix ou vingt fois ce prix pour un service inférieur, et le wifi des hôtels suffit rarement dès qu'on sort de sa chambre. Un passeport, une vérification du visage et un passage au comptoir règlent la question pour tout le séjour.",
   "sections": [
     {
       "h2": "SIM physique ou eSIM : laquelle choisir",
@@ -58,7 +58,7 @@
               [
                 "Condition",
                 "Téléphone compatible eSIM",
-                "Passeport au nom de l'acheteur"
+                "Passeport de l'acheteur et photo du visage"
               ]
             ],
             "note": "Le numéro vietnamien n'est pas un détail : certaines applications de VTC et certains restaurants rappellent pour confirmer, et un numéro étranger complique l'échange."
@@ -73,7 +73,10 @@
       "h2": "Acheter une carte SIM sur place",
       "blocs": [
         {
-          "p": "**Il faut votre passeport, et l'achat prend dix minutes.** L'enregistrement de la carte au nom du titulaire est obligatoire au Vietnam : un vendeur qui ne vous le demande pas vend une carte qui peut être coupée."
+          "p": "**Il faut votre passeport, et vous devez être présent : depuis le 15 avril 2026, l'opérateur vérifie aussi votre visage.** L'enregistrement au nom du titulaire est obligatoire. Un vendeur qui propose une carte déjà activée vend une ligne qui peut être coupée."
+        },
+        {
+          "p": "**Mettez la carte dans le bon téléphone dès le comptoir.** Si vous la déplacez ensuite dans un autre appareil, l'opérateur peut suspendre les appels et les SMS sortants dans les deux heures, jusqu'à une nouvelle vérification du visage. C'est [la règle en vigueur](https://mst.gov.vn/huong-dan-xac-thuc-thong-tin-thue-bao-di-dong-197260812202516555.htm) pour lutter contre le vol de lignes."
         },
         {
           "p": "Les trois opérateurs nationaux sont Viettel, Vinaphone et Mobifone. Viettel a historiquement la meilleure couverture dans les zones de montagne ; les trois se valent dans les villes et sur le littoral. Cela compte si votre circuit passe par Ha Giang ou Pu Luong, dont la position et l'éloignement se lisent sur notre [carte du Vietnam](/carte-vietnam/)."
@@ -87,7 +90,7 @@
           ]
         },
         {
-          "p": "Ne faites pas sauter votre forfait français pendant ce temps : gardez-le actif en veille pour recevoir les SMS de votre banque, qui arrivent par le réseau français et pas par la carte locale. C'est le motif n° 1 de blocage de carte bancaire en voyage."
+          "p": "Ne faites pas sauter votre forfait français pendant ce temps : gardez-le actif en veille pour recevoir les SMS de votre banque, qui arrivent par le réseau français et pas par la carte locale. Et si le code n'arrive pas, voici [quoi vérifier et dans quel ordre](/blog/code-sms-banque-vietnam/)."
         },
         {
           "photo": "hanoi-matin"
@@ -196,7 +199,7 @@
     },
     {
       "q": "Que faut-il pour acheter une carte SIM vietnamienne ?",
-      "a": "Votre passeport, et rien d'autre. L'enregistrement de la carte au nom du titulaire est obligatoire au Vietnam : si un vendeur ne vous le demande pas, la carte risque d'être désactivée. L'achat prend une dizaine de minutes, au comptoir de l'aéroport ou dans une boutique officielle de l'opérateur, où le même forfait coûte moins cher."
+      "a": "Votre passeport et votre présence : depuis avril 2026, l'opérateur vérifie aussi votre visage à l'enregistrement. Si un vendeur ne vous demande rien, la carte risque d'être désactivée. L'achat se fait au comptoir de l'aéroport ou dans une boutique officielle de l'opérateur, où le même forfait coûte moins cher."
     },
     {
       "q": "La 4G fonctionne-t-elle partout au Vietnam ?",
@@ -204,7 +207,7 @@
     },
     {
       "q": "Faut-il garder son forfait français actif ?",
-      "a": "Oui, en veille, sans activer le roaming data. Les codes de validation de votre banque arrivent par SMS sur le réseau français et non sur la carte vietnamienne, et ne pas les recevoir est le premier motif de blocage de carte bancaire en voyage. Un téléphone double SIM, ou une eSIM locale en parallèle de votre carte française, règle la question."
+      "a": "Oui, ligne allumée, itinérance des données coupée. Les codes de validation de votre banque arrivent par SMS sur votre numéro français et non sur la carte vietnamienne. Vérifiez avant de partir que votre forfait autorise l'itinérance au Vietnam. Un téléphone double SIM, ou une eSIM locale en parallèle de votre carte française, règle la question."
     },
     {
       "q": "Quelles applications installer avant de partir au Vietnam ?",

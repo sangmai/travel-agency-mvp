@@ -583,5 +583,57 @@
       1920
     ],
     "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoQAAsAA4BaJbACdGuAAsrPhYsRUAD+4YZf7fPSYlFSZj/U/dNlmlq1FDpjYaClOkioiLmmRQOeU413++BMj+Tpy8TXFfmnygAAAA=="
+  },
+  "plage-parasols": {
+    "w": 1920,
+    "h": 1206,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoQAAoAA4BaJbACdAEOwCTyAAD+vHEuwDQXcq9KcGbx8KqHjpE2TOn37dcWXpB7la5f2d+tYGq4gAAA"
+  },
+  "hanoi-brume": {
+    "w": 1920,
+    "h": 1080,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoQAAkAA4BaJZwATgAJz9ajgQAA/gg2KRKdymm4PEiEHb0P5zH0jGg1mjQsVzwuIjKRKFiBatAAAA=="
+  },
+  "aeroport-attente": {
+    "w": 1920,
+    "h": 1440,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAwAA4BaJYwCdAEPglegmAAA/vS3jbvhf7jVN3pCuhLjosaVbOFhCYMk20o0LQ10SeBFEE9WT47NR/KHYqZhKbKeeVZHi8lCgIAA"
+  },
+  "danang-telephone": {
+    "w": 1920,
+    "h": 1280,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwAgCdASoQAAsAA4BaJQBdgMX11cFZOwUtQAD+9FcuuXDXphpDvpl3yfvLO7l73C3mOPG2l9EE2wO6iw7tRsIXgmnXAV1t3Zi+phIZQAr3TAE8iwY3Bv3aq6tPwZBKrqFiAA=="
   }
 }

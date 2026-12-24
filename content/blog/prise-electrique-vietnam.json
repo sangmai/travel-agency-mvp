@@ -7,7 +7,7 @@
   "photo": "hanoi-matin",
   "photoAlt": "Rue de Hanoï au petit matin, avec ses faisceaux de câbles électriques suspendus au-dessus des trottoirs",
   "datePublished": "2026-12-02",
-  "dateModified": "2026-12-02",
+  "dateModified": "2026-12-24",
   "author": "",
   "chapo": "Même voltage qu'en France. Un adaptateur à trois euros règle tout le reste.",
   "lede": "**Le Vietnam est en 220 volts et 50 hertz, exactement comme la France : aucun transformateur n'est nécessaire, et tous vos appareils fonctionnent tels quels.** La seule question est celle de la forme des trous. Le pays utilise des prises de type A, C et F, et si un chargeur européen à deux broches rondes entre presque partout, une fiche française munie de sa broche de terre ne rentre pas dans une prise plate. Un adaptateur universel à quelques euros suffit — et beaucoup d'hôtels en prêtent.",
@@ -63,7 +63,7 @@
           }
         },
         {
-          "p": "Deux conseils qui valent plus que l'adaptateur lui-même. **Une batterie externe** dispense de chercher une prise sur une journée de route, et c'est le vrai sujet dans les étapes de montagne — voir ce que recouvre [une nuit chez l'habitant](/blog/nuit-chez-l-habitant-vietnam/). Et **une petite multiprise européenne** transforme l'unique prise d'une chambre en quatre : c'est l'objet le plus utile du bagage, et il dispense d'acheter plusieurs adaptateurs."
+          "p": "Deux conseils qui valent plus que l'adaptateur lui-même. **Une batterie externe** dispense de chercher une prise sur une journée de route, et c'est le vrai sujet dans les étapes de montagne — voir ce que recouvre [une nuit chez l'habitant](/blog/nuit-chez-l-habitant-vietnam/). En avion, elle voyage en cabine, jamais en soute, à raison de deux par personne et sans s'en servir à bord : [les règles depuis juillet 2026](/blog/vapoteuse-batterie-medicaments-vietnam/). Et **une petite multiprise européenne** transforme l'unique prise d'une chambre en quatre : c'est l'objet le plus utile du bagage, et il dispense d'acheter plusieurs adaptateurs."
         }
       ]
     },
@@ -99,7 +99,7 @@
     },
     {
       "q": "Y a-t-il des coupures de courant au Vietnam ?",
-      "a": "Oui, surtout en montagne et pendant les orages, de quelques minutes à quelques heures. Ce n'est pas un signe de mauvaise adresse mais une réalité du réseau dans les zones isolées. Deux objets règlent le problème : une batterie externe, indispensable sur les journées de route, et une petite multiprise européenne qui transforme l'unique prise d'une chambre en quatre — c'est l'accessoire le plus utile du bagage."
+      "a": "Oui, surtout en montagne et pendant les orages, de quelques minutes à quelques heures. Ce n'est pas un signe de mauvaise adresse mais une réalité du réseau dans les zones isolées. Deux objets règlent le problème : une batterie externe, indispensable sur les journées de route et à garder en cabine lors des vols, et une petite multiprise européenne qui transforme l'unique prise d'une chambre en quatre — c'est l'accessoire le plus utile du bagage."
     }
   ]
 }

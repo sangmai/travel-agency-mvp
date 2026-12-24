@@ -1,0 +1,220 @@
+{
+  "slug": "vietnam-en-aout",
+  "title": "Vietnam en août et en juillet : où aller, où renoncer",
+  "description": "Août n'est pas un mauvais mois partout : la côte du Centre reçoit au moins trois fois moins de pluie que Phu Quoc. Où aller, et quoi garder pour plus tard.",
+  "ogTitle": "Vietnam en août : où aller, où renoncer",
+  "ogDescription": "Le Centre au soleil, le Nord vert et mouillé, Phu Quoc sous la mousson. Les chiffres, ville par ville.",
+  "photo": "plage-parasols",
+  "photoAlt": "Parasols de paille et transats sur une plage de sable presque vide au Vietnam, mer bleue et ciel dégagé",
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "author": "",
+  "chapo": "Un seul pays, et trois mois d'août différents.",
+  "lede": "**Oui, on peut partir au Vietnam en août, à condition de construire le voyage autour du Centre.** Hué, Da Nang, Hoi An et Quy Nhon sont alors dans la fin de leur saison sèche. Le Nord est chaud, très vert et arrosé. Phu Quoc, elle, reçoit près de 490 mm de pluie dans le mois : c'est la seule grande étape que nous déconseillons franchement en plein été.",
+  "sections": [
+    {
+      "h2": "Ce que disent les relevés, ville par ville",
+      "blocs": [
+        {
+          "p": "**L'écart entre deux étapes compte plus que l'écart entre deux mois.** Voici les moyennes de juillet et d'août. Elles décrivent un mois habituel, pas celui que vous aurez."
+        },
+        {
+          "tableau": {
+            "legende": "Pluie moyenne en été, par étape",
+            "colonnes": [
+              "Étape",
+              "Juillet",
+              "Août",
+              "Jours de pluie en août",
+              "Notre lecture"
+            ],
+            "lignes": [
+              [
+                "Quy Nhon",
+                "44 mm",
+                "77 mm",
+                "9 à 10",
+                "Le plus sec"
+              ],
+              [
+                "Da Nang et Hoi An",
+                "93 mm",
+                "141 mm",
+                "11 à 12",
+                "Bon, plage le matin"
+              ],
+              [
+                "Hué",
+                "95 mm",
+                "139 mm",
+                "10 à 11",
+                "Bon, mais très chaud"
+              ],
+              [
+                "Hô Chi Minh-Ville",
+                "231 mm",
+                "219 mm",
+                "17",
+                "Faisable, averses fréquentes"
+              ],
+              [
+                "Da Lat",
+                "233 mm",
+                "238 mm",
+                "23",
+                "Frais, mais mouillé"
+              ],
+              [
+                "Hanoï",
+                "254 mm",
+                "274 mm",
+                "17",
+                "Faisable, lourd et humide"
+              ],
+              [
+                "Phu Quoc",
+                "419 mm",
+                "486 mm",
+                "23 à 24",
+                "À garder pour l'hiver"
+              ]
+            ],
+            "note": "Moyennes climatiques de l'Institut vietnamien des sciences et technologies de la construction et de l'Organisation météorologique mondiale, arrondies. Hoi An est à trente kilomètres de Da Nang, dont nous reprenons le relevé."
+          }
+        },
+        {
+          "p": "Dix-sept jours de pluie ne veulent pas dire dix-sept journées perdues. Hanoï compte en moyenne près de 160 heures de soleil en août : la pluie d'été tombe souvent en averses fortes, avec des éclaircies entre deux. Ce qui fatigue, c'est la chaleur humide, avec 32 à 34 °C l'après-midi dans presque toutes les villes du pays."
+        },
+        {
+          "photo": "quynhon-barques"
+        }
+      ]
+    },
+    {
+      "h2": "L'itinéraire qui tient en août",
+      "blocs": [
+        {
+          "p": "**Commencez par le Nord, finissez par le Centre, et laissez le Sud pour un autre voyage.** On met ainsi les étapes incertaines au début, et la plage à la fin, là où elle a le plus de chances d'être belle."
+        },
+        {
+          "tableau": {
+            "legende": "Quinze jours en août, sans courir",
+            "colonnes": [
+              "Jours",
+              "Étape",
+              "Pourquoi ici"
+            ],
+            "lignes": [
+              [
+                "1 à 3",
+                "Hanoï",
+                "Visites tôt le matin, musées et cafés l'après-midi"
+              ],
+              [
+                "4 à 5",
+                "Ninh Binh",
+                "Barque à l'ouverture, avant la chaleur"
+              ],
+              [
+                "6",
+                "Baie de Lan Ha",
+                "Mer chaude ; départ soumis à la météo"
+              ],
+              [
+                "7 à 8",
+                "Hué",
+                "Citadelle à l'ouverture, jardins et tombeaux ensuite"
+              ],
+              [
+                "9 à 14",
+                "Hoi An et sa plage",
+                "La vieille ville le soir, An Bang le matin"
+              ],
+              [
+                "15",
+                "Départ de Da Nang",
+                "Vol retour avec une correspondance"
+              ]
+            ],
+            "note": "Une nuit de marge avant le vol international vaut plus qu'une étape de plus : c'est elle qui absorbe un vol intérieur retardé."
+          }
+        },
+        {
+          "p": "Notre circuit [Vietnam en famille](/circuit-vietnam/vietnam-en-famille/) suit cette logique, Nord puis Centre, avec aucun transfert de plus de trois heures. Il est conçu pour le printemps et l'automne ; en août, on avance les visites et on allonge la fin à Hoi An. Pour prolonger au bord de l'eau, [notre comparaison des plages](/blog/plages-vietnam-extension-balneaire/) donne la saison de chacune, et [Quy Nhon](/blog/quy-nhon/) est l'option la plus sèche du tableau."
+        }
+      ]
+    },
+    {
+      "h2": "Les typhons : le vrai risque, et sa bonne échelle",
+      "blocs": [
+        {
+          "p": "**Un typhon en août est possible, au Nord comme dans le nord du Centre. Il ne condamne pas le voyage, il condamne un programme sans marge.**"
+        },
+        {
+          "p": "Le ministère français des Affaires étrangères situe la saison d'août à novembre dans l'ensemble du pays, avec un Nord surtout concerné de juin à octobre et un Centre [plus exposé à partir de septembre](https://www.diplomatie.gouv.fr/fr/information-par-pays/vietnam/dernieres-minutes-et-alertes)."
+        },
+        {
+          "p": "L'été 2025 donne la mesure. Le 22 juillet, la tempête Wipha a touché terre dans le delta du fleuve Rouge, au sud de Hanoï. Le 25 août, le typhon Kajiki est arrivé par Ha Tinh, entre Hanoï et Hué : des dizaines de vols annulés, deux aéroports régionaux fermés, trois trains supprimés. Dans ce genre d'épisode, un circuit perd un à trois jours."
+        },
+        {
+          "ul": [
+            "**Gardez la nuit en baie loin du vol retour.** Une croisière est annulée sur décision des autorités portuaires, parfois le matin même.",
+            "**Évitez de caler un vol intérieur la veille du vol international.** C'est l'enchaînement qui coûte le plus cher quand un aéroport ferme.",
+            "**Lisez la clause « événement climatique » de votre assurance** avant de la souscrire. [Ce qu'une assurance couvre vraiment](/blog/assurance-vietnam/) varie beaucoup d'un contrat à l'autre.",
+            "**En montagne, renoncez sans discuter quand le guide le dit.** Après de fortes pluies, le danger vient des glissements de terrain sur les routes, plus que de l'averse."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Ce qu'il faut accepter, et ce qu'on y gagne",
+      "blocs": [
+        {
+          "p": "**Août a trois défauts que les brochures taisent.** Le premier est la chaleur : entre onze heures et quinze heures, on ne visite pas une citadelle, on déjeune et on se repose. Le deuxième est la fréquentation : les familles vietnamiennes sont elles aussi en vacances, et les plages proches des villes se remplissent le week-end. Le troisième est le prix du vol, au plus haut avec Noël."
+        },
+        {
+          "p": "Et il a deux qualités réelles. Les rizières du Nord sont d'un vert plein, avant de virer à l'or à la mi-septembre. Et la mer du Centre est chaude et généralement calme, alors qu'elle devient mauvaise dès octobre."
+        },
+        {
+          "p": "Sapa et Ha Giang restent possibles, avec des sentiers glissants, des sangsues et des panoramas parfois bouchés. Si le trek est la raison de votre voyage, attendez la fin septembre : [le calendrier du Nord](/blog/quand-partir-nord-vietnam/) explique ce que vous y gagnez. Si vous n'avez que l'été, gardez un seul massif et trois nuits sur place, pour laisser une chance au ciel de s'ouvrir."
+        },
+        {
+          "photo": "rizieres"
+        }
+      ]
+    },
+    {
+      "h2": "Réserver un voyage d'été : dans quel ordre",
+      "blocs": [
+        {
+          "p": "**Le vol d'abord, quatre à six mois avant, puis les chambres familiales, puis le reste.** Ce sont les deux postes qui manquent en premier ; les visites se réservent plus tard."
+        },
+        {
+          "p": "Prenez un billet qui arrive à Hanoï et repart de Da Nang, ou l'inverse : vous économisez une journée de retour vers le nord. [Notre article sur les vols](/blog/vols-paris-vietnam/) détaille ce montage. Pour vérifier que vos étapes tiennent dans vos dates, [le planificateur](/organiser-son-voyage-au-vietnam/) compte les nuits et les trajets et signale ce qui dépasse."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Est-ce une bonne idée d'aller au Vietnam en août ?",
+      "a": "Oui si le voyage s'appuie sur le Centre : Hué, Da Nang, Hoi An et Quy Nhon y reçoivent en moyenne de 77 à 141 mm de pluie dans le mois, contre 274 à Hanoï et 486 à Phu Quoc. Le Nord reste faisable, chaud et arrosé. Évitez de construire un séjour d'août autour de Phu Quoc."
+    },
+    {
+      "q": "Où aller à la plage au Vietnam en août ?",
+      "a": "Sur la côte du Centre : An Bang près de Hoi An, Da Nang, Lang Co ou Quy Nhon, qui est la plus sèche des quatre. La mer y est chaude et le plus souvent calme. Phu Quoc est alors en pleine mousson, avec 23 à 24 jours de pluie en moyenne dans le mois."
+    },
+    {
+      "q": "Y a-t-il des typhons au Vietnam en août ?",
+      "a": "C'est possible. Le Nord est surtout concerné de juin à octobre, le Centre davantage à partir de septembre. En août 2025, le typhon Kajiki a touché la province de Ha Tinh et fait annuler des dizaines de vols. Prévoyez une nuit de marge avant le vol international et une assurance qui couvre l'événement climatique."
+    },
+    {
+      "q": "Vaut-il mieux partir en juillet ou en août ?",
+      "a": "En juillet, si vous avez le choix. Le Centre est un peu plus sec, avec 93 mm en moyenne à Da Nang contre 141 en août. Au Nord et à Hô Chi Minh-Ville, la différence est trop faible pour décider d'une date."
+    },
+    {
+      "q": "Fait-il trop chaud au Vietnam en été avec des enfants ?",
+      "a": "Il fait 32 à 34 °C l'après-midi, avec une forte humidité. Cela se gère en visitant tôt, en rentrant à l'hôtel de onze heures à quinze heures et en choisissant des adresses avec piscine. Prévoyez moins d'étapes et des nuits plus longues au même endroit qu'au printemps."
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "slug": "vapoteuse-batterie-medicaments-vietnam",
+  "title": "Vapoteuse, batterie, médicaments : les règles du Vietnam",
+  "description": "Cigarette électronique interdite, batteries externes limitées à deux, médicaments à déclarer, préarrivée en ligne : ce qui a changé, et quoi laisser chez vous.",
+  "ogTitle": "Vapoteuse, batterie, médicaments : ce que le Vietnam interdit",
+  "ogDescription": "Six règles récentes, ce qu'elles coûtent quand on les ignore, et ce qui n'est pas obligatoire malgré ce qu'on lit.",
+  "photo": "aeroport-attente",
+  "photoAlt": "Silhouettes de voyageurs devant la baie vitrée d'une aérogare de Da Nang, la piste en arrière-plan",
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "author": "",
+  "chapo": "Six règles récentes, dont une que beaucoup de sites présentent à tort comme obligatoire.",
+  "lede": "**Laissez votre cigarette électronique en France : le Vietnam l'interdit, sans exception pour les touristes.** C'est la plus stricte des règles récentes, et ce n'est pas la seule. Les batteries externes sont limitées à deux par personne en avion depuis juillet 2026, certains médicaments courants se déclarent à la douane, et une déclaration en ligne avant l'arrivée est désormais proposée. Voici ce qui est obligatoire, ce qui est conseillé, et ce qui ne vous concerne pas.",
+  "sections": [
+    {
+      "h2": "Les six règles, en un tableau",
+      "blocs": [
+        {
+          "tableau": {
+            "legende": "Ce qui a changé et ce que vous devez faire",
+            "colonnes": [
+              "Sujet",
+              "La règle",
+              "Ce que vous faites"
+            ],
+            "lignes": [
+              [
+                "Cigarette électronique, tabac chauffé",
+                "Interdits. Amende de 3 à 5 millions de dongs et destruction",
+                "Ne pas l'emporter"
+              ],
+              [
+                "Batterie externe en avion",
+                "Deux au maximum, en cabine, sans les utiliser",
+                "Vérifier la puissance en Wh avant de partir"
+              ],
+              [
+                "Médicaments contenant un stupéfiant ou un psychotrope",
+                "7 ou 10 jours de traitement sans permis, à déclarer",
+                "Ordonnance, emballage d'origine, déclaration"
+              ],
+              [
+                "Déclaration de préarrivée en ligne",
+                "Gratuite, recommandée, non obligatoire",
+                "La remplir dans les trois jours avant le vol"
+              ],
+              [
+                "Carte SIM locale",
+                "Passeport et vérification du visage",
+                "Acheter en boutique officielle"
+              ],
+              [
+                "Dépassement de séjour",
+                "Contrôles durcis, amende, départ parfois bloqué",
+                "Lire la date tamponnée à l'arrivée"
+              ]
+            ],
+            "note": "Vérifié le 24 décembre 2026. Ces règles bougent vite : relisez les sources officielles dans la semaine du départ."
+          }
+        }
+      ]
+    },
+    {
+      "h2": "Cigarette électronique : l'interdiction est totale",
+      "blocs": [
+        {
+          "p": "**Ni achat, ni importation, ni usage : le Vietnam a interdit les cigarettes électroniques et le tabac chauffé en 2025.** Les appareils de type IQOS sont donc concernés au même titre que les vapoteuses. Le gouvernement britannique le dit sans détour à ses voyageurs : [on ne peut ni en acheter sur place ni en apporter](https://www.gov.uk/foreign-travel-advice/vietnam/safety-and-security)."
+        },
+        {
+          "p": "Depuis le 15 mai 2026, le décret 90/2026 punit l'usage d'une amende de [3 à 5 millions de dongs](https://luatvietnam.vn/tin-van-ban-moi/tu-15-5-2026-nguoi-hut-thuoc-la-dien-tu-bi-phat-den-5-trieu-dong-186-108347-article.html), soit de l'ordre de 100 à 160 €, et l'appareil est détruit. Vous verrez pourtant des gens vapoter dans les rues de Saïgon. Cela ne vous protège pas."
+        },
+        {
+          "p": "La règle vaut aussi avant l'arrivée : Vietnam Airlines refuse ces appareils [en cabine comme en soute](https://www.vietnamairlines.com/en/travel-information/baggage/restricted-baggage/cigarette-and-electronic-cigarette). Si vous vapotez pour arrêter de fumer, parlez-en à un pharmacien avant le départ : patchs et gommes sont l'alternative la plus simple à préparer. Les cigarettes classiques restent légales."
+        }
+      ]
+    },
+    {
+      "h2": "Batterie externe : deux, en cabine, éteintes",
+      "blocs": [
+        {
+          "p": "**Depuis le 1er juillet 2026, chaque passager peut emporter deux batteries externes au maximum, et jamais en soute.** C'est une directive de [l'aviation civile vietnamienne](https://caa.gov.vn/hoat-dong-nganh/tu-ngay-01-7-2026-sac-du-phong-phai-duoc-van-chuyen-trong-hanh-ly-xach-tay-20260624135011119.htm), qui applique une règle internationale. Elle concerne donc vos vols intérieurs."
+        },
+        {
+          "ul": [
+            "**Jusqu'à 100 Wh** : autorisée. C'est le cas des modèles courants ; une batterie de 20 000 mAh représente environ 74 Wh.",
+            "**De 100 à 160 Wh** : accord de la compagnie à demander avant le vol.",
+            "**Au-delà de 160 Wh** : refusée.",
+            "**Pendant tout le vol** : interdiction de s'en servir pour charger un téléphone, et de la recharger. Gardez-la hors du sac de cabine, dans un endroit visible.",
+            "**Contacts protégés** : une pochette individuelle ou un morceau de ruban adhésif sur les bornes suffit."
+          ]
+        },
+        {
+          "p": "Pour calculer : multipliez les ampères-heures par la tension, soit 3,7 V sur la plupart des modèles. Si la capacité n'est plus lisible sur l'appareil, changez-en : un agent peut refuser ce qu'il ne peut pas vérifier. Une fois au sol, elle reste très utile, comme l'explique [notre article sur les prises](/blog/prise-electrique-vietnam/)."
+        },
+        {
+          "photo": "avion-noibai"
+        }
+      ]
+    },
+    {
+      "h2": "Médicaments : ceux qui posent problème sont ordinaires",
+      "blocs": [
+        {
+          "p": "**La codéine, le tramadol, certains somnifères et anxiolytiques sont des produits contrôlés au Vietnam.** Vous pouvez les apporter pour votre propre usage, en quantité limitée."
+        },
+        {
+          "tableau": {
+            "legende": "Quantités admises sans permis d'importation",
+            "colonnes": [
+              "Catégorie",
+              "Exemples",
+              "Durée maximale"
+            ],
+            "lignes": [
+              [
+                "Stupéfiants",
+                "Codéine, tramadol, morphine, oxycodone",
+                "7 jours de traitement"
+              ],
+              [
+                "Psychotropes",
+                "Zolpidem, alprazolam, diazépam, méthylphénidate",
+                "10 jours de traitement"
+              ],
+              [
+                "Précurseurs",
+                "Pseudoéphédrine, éphédrine",
+                "10 jours de traitement"
+              ]
+            ],
+            "note": "Durées indiquées par l'ambassade du Vietnam en Australie, calculées sur la posologie de l'ordonnance. Les exemples sont donnés à titre indicatif : faites vérifier les vôtres."
+          }
+        },
+        {
+          "p": "[L'ambassade précise](https://vietnamembassy.org.au/index.php/vi/mang-thuoc-vao-viet-nam) que ces médicaments doivent être déclarés à la douane, dans un emballage étiqueté, avec une ordonnance mentionnant votre nom, votre âge, le produit, le dosage, la quantité et les coordonnées du médecin. Au-delà de ces durées, il faut une autorisation : contactez l'ambassade du Vietnam à Paris plusieurs semaines avant."
+        },
+        {
+          "p": "Un cas à part : la France [déconseille le voyage](https://www.diplomatie.gouv.fr/fr/information-par-pays/vietnam/conseils-aux-voyageurs-sante) aux personnes sous traitement de substitution, méthadone ou Suboxone, même munies d'une ordonnance. N'arrêtez et ne modifiez jamais un traitement pour passer une frontière sans en parler à votre médecin."
+        }
+      ]
+    },
+    {
+      "h2": "Préarrivée en ligne : gratuite, utile, pas obligatoire",
+      "blocs": [
+        {
+          "p": "**Non, la déclaration de préarrivée n'est pas un visa, et elle n'est pas obligatoire au 24 décembre 2026.** Beaucoup de sites écrivent le contraire. Les notices officielles parlent d'un usage volontaire, encouragé pour gagner du temps au contrôle."
+        },
+        {
+          "p": "Le service a commencé à Hô Chi Minh-Ville le 15 avril 2026, puis s'est étendu à Hanoï, Da Nang, Cam Ranh et Phu Quoc. On remplit le formulaire dans les trois jours avant l'arrivée et on reçoit un code QR. La seule adresse est **prearrival.immigration.gov.vn**, disponible en français. Elle ne demande aucun paiement : un site qui facture la démarche est un intermédiaire, ou pire."
+        },
+        {
+          "p": "Pour le visa lui-même, rien ne change pour un Français : dispense jusqu'à quarante-cinq jours, détaillée sur [notre page visa](/visa-vietnam/)."
+        }
+      ]
+    },
+    {
+      "h2": "Carte SIM et durée de séjour : deux détails qui bloquent",
+      "blocs": [
+        {
+          "p": "**Une carte SIM s'enregistre désormais avec votre passeport et votre visage.** Si vous la déplacez ensuite dans un autre téléphone, l'opérateur peut suspendre vos appels et SMS sortants dans les deux heures, jusqu'à une nouvelle vérification. Choisissez donc le bon téléphone dès le comptoir. Le reste est dans [internet au Vietnam](/blog/internet-vietnam/)."
+        },
+        {
+          "p": "Dernier point, le plus coûteux : la France signale depuis août 2026 [un durcissement sur les dépassements de séjour](https://www.diplomatie.gouv.fr/fr/information-par-pays/vietnam/dernieres-minutes-et-alertes). L'amende dépend de la durée, et une enquête peut retenir un voyageur plusieurs semaines. Seule compte la date inscrite dans le passeport par la police aux frontières. Lisez-la avant de quitter le guichet."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Peut-on emmener sa cigarette électronique au Vietnam ?",
+      "a": "Non. Les cigarettes électroniques et le tabac chauffé y sont interdits, importation comprise, sans exception pour les visiteurs. L'usage expose à une amende de 3 à 5 millions de dongs, environ 100 à 160 €, et à la destruction de l'appareil. Les cigarettes classiques restent autorisées."
+    },
+    {
+      "q": "Combien de batteries externes peut-on prendre dans l'avion au Vietnam ?",
+      "a": "Deux par passager, en bagage cabine uniquement, depuis le 1er juillet 2026. Jusqu'à 100 Wh, aucune démarche. Entre 100 et 160 Wh, il faut l'accord préalable de la compagnie. Leur utilisation et leur recharge sont interdites pendant tout le vol."
+    },
+    {
+      "q": "La déclaration de préarrivée est-elle obligatoire pour le Vietnam ?",
+      "a": "Non, pas au 24 décembre 2026. Elle est gratuite et encouragée dans cinq aéroports internationaux, sur prearrival.immigration.gov.vn, dans les trois jours avant l'arrivée. Elle ne remplace pas un visa lorsqu'il est nécessaire. Vérifiez son statut avant de partir, il peut évoluer."
+    },
+    {
+      "q": "Peut-on entrer au Vietnam avec de la codéine ou du tramadol ?",
+      "a": "Oui, pour un usage personnel et dans la limite de 7 jours de traitement sans permis. Il faut l'ordonnance, l'emballage d'origine et une déclaration à la douane. Pour une durée plus longue, une autorisation est nécessaire : renseignez-vous auprès de l'ambassade du Vietnam avant le départ."
+    },
+    {
+      "q": "Que risque-t-on en cas de dépassement de séjour au Vietnam ?",
+      "a": "Une amende qui varie selon la durée, et dans certains cas une enquête administrative qui peut retenir le voyageur plusieurs semaines. La date qui fait foi est celle que la police aux frontières inscrit dans le passeport à l'arrivée."
+    }
+  ]
+}
