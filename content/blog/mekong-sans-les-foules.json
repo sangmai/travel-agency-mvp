@@ -7,7 +7,7 @@
   "photo": "mekong",
   "photoAlt": "Le marché flottant de Cai Rang vu du ciel, barques chargées de fruits sur l'eau ocre du Mékong, à l'heure où il est encore actif",
   "datePublished": "2026-11-26",
-  "dateModified": "2026-11-26",
+  "dateModified": "2026-12-28",
   "author": "",
   "chapo": "Le delta ne se vide qu'au-delà de trois heures de route, et à condition d'y dormir.",
   "lede": "**L'excursion d'une journée au départ de Saigon est le produit le plus vendu du Vietnam, et c'est le seul endroit du pays où vous ferez la queue en barque.** My Tho, Ben Tre : une heure et demie de route, quatre arrêts identiques pour tous les autocars, retour le soir. Ce n'est pas une arnaque, c'est une logistique — c'est le bout de delta le plus proche de la ville. Le delta commence vraiment plus loin, et la règle est simple : au-delà de trois heures de Saigon, et une nuit sur place au minimum. Voici ce que cela change et où aller.",
@@ -45,14 +45,14 @@
       ]
     },
     {
-      "h2": "Trois marchés flottants, trois foules différentes",
+      "h2": "Les marchés flottants : ce qu'il en reste",
       "blocs": [
         {
           "p": "**Le choix du marché compte autant que l'heure, et il est rarement présenté comme un choix.**"
         },
         {
           "tableau": {
-            "legende": "Les trois marchés flottants qui existent encore",
+            "legende": "Trois marchés flottants, trois situations",
             "colonnes": [
               "Marché",
               "Où",
@@ -64,13 +64,13 @@
                 "Cai Rang",
                 "Can Tho",
                 "Forte, embouteillage de barques à touristes vers 8 h",
-                "Le plus grand marché de gros du delta. Spectaculaire, et filmé par cent téléphones"
+                "Le plus grand marché de gros du delta : environ 200 bateaux début 2025, et beaucoup de barques de visite"
               ],
               [
                 "Cai Be",
                 "Entre My Tho et Vinh Long",
-                "Moyenne",
-                "Plus petit et plus commerçant que touristique, avec les vergers de l'île de Tan Phong à côté"
+                "Ne plus y aller pour cela",
+                "Presque plus aucun bateau marchand. Restent les vergers de l'île de Tan Phong, à côté"
               ],
               [
                 "Long Xuyen",
@@ -81,6 +81,9 @@
             ],
             "note": "Les marchés flottants reculent partout, concurrencés par les ponts et les camions. Ce qu'on voit aujourd'hui n'existera pas sous cette forme dans vingt ans, et ce n'est pas un argument de vente : c'est une raison de ne pas s'en contenter comme unique motif de descendre dans le delta."
           }
+        },
+        {
+          "p": "Cai Be figure encore dans beaucoup de programmes. La radio nationale vietnamienne le décrit en décembre 2026 comme [un marché presque disparu](https://vov.vn/du-lich/cho-noi-cai-be-bao-gio-hoi-sinh-sau-gan-10-nam-vang-bong-ghe-thuyen-post1359595.vov), en attente d'un projet de relance. Si un programme vous le promet, demandez ce que vous y verrez."
         },
         {
           "p": "Long Xuyen est la réponse la plus franche à la question posée par cet article, avec sa contrepartie : il est à l'écart de l'axe classique, il n'y a rien d'organisé pour vous y recevoir, et il faut l'insérer dans un itinéraire qui passe par Chau Doc — typiquement celui qui continue vers le Cambodge, dont nous parlons dans [combiner Vietnam et Cambodge](/blog/vietnam-cambodge-combiner/)."
@@ -127,7 +130,7 @@
   "faq": [
     {
       "q": "Comment visiter le delta du Mékong sans les foules ?",
-      "a": "En allant au-delà de trois heures de route depuis Saigon, et en dormant sur place. La zone des excursions à la journée — My Tho, Ben Tre — concentre l'essentiel des visiteurs parce qu'elle est à une heure et demie de la ville. Au-delà, les excursions ne sont plus rentables et la fréquentation s'effondre. Concrètement : Can Tho et le marché de Cai Rang pour l'étape classique, Cai Be pour une version plus calme, Long Xuyen vers Chau Doc pour un marché de gros que presque aucun étranger ne visite."
+      "a": "En allant au-delà de trois heures de route depuis Saigon, et en dormant sur place. La zone des excursions à la journée — My Tho, Ben Tre — concentre l'essentiel des visiteurs parce qu'elle est à une heure et demie de la ville. Au-delà, les excursions ne sont plus rentables et la fréquentation s'effondre. Concrètement : Can Tho et le marché de Cai Rang pour l'étape classique, Long Xuyen vers Chau Doc pour un marché de gros que presque aucun étranger ne visite."
     },
     {
       "q": "L'excursion d'une journée au delta du Mékong vaut-elle le coup ?",
@@ -135,7 +138,7 @@
     },
     {
       "q": "Quel marché flottant choisir dans le delta du Mékong ?",
-      "a": "Cai Rang à Can Tho est le plus grand marché de gros du delta et le plus spectaculaire, au prix d'un embouteillage de barques à touristes vers huit heures. Cai Be, entre My Tho et Vinh Long, est plus petit et reste davantage commerçant que touristique. Long Xuyen, en An Giang sur la route de Chau Doc, est un marché de gros qui travaille pour lui-même et ne reçoit presque aucun visiteur étranger — c'est la réponse la plus franche, et la moins commode à organiser."
+      "a": "Cai Rang à Can Tho est le plus grand marché de gros du delta et le plus spectaculaire, au prix d'un embouteillage de barques à touristes vers huit heures. Cai Be, entre My Tho et Vinh Long, n'a presque plus de bateaux marchands et ne se justifie plus pour son marché. Long Xuyen, en An Giang sur la route de Chau Doc, est un marché de gros qui travaille pour lui-même et ne reçoit presque aucun visiteur étranger — c'est la réponse la plus franche, et la moins commode à organiser."
     },
     {
       "q": "Combien de nuits passer dans le delta du Mékong ?",

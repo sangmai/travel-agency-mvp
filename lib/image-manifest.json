@@ -635,5 +635,57 @@
       1920
     ],
     "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwAgCdASoQAAsAA4BaJQBdgMX11cFZOwUtQAD+9FcuuXDXphpDvpl3yfvLO7l73C3mOPG2l9EE2wO6iw7tRsIXgmnXAV1t3Zi+phIZQAr3TAE8iwY3Bv3aq6tPwZBKrqFiAA=="
+  },
+  "passeport-sac": {
+    "w": 1920,
+    "h": 1080,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoQAAkAA4BaJZwCdAEf6Rrhcf+AAP55GHsgTbxWpeepN+0uLCAxOFO7LOGgxJghFvAhXEA7BnQ1loUMC8gsA4AA"
+  },
+  "macaque-danang": {
+    "w": 1920,
+    "h": 1080,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoQAAkAA4BaJZQCdAEQWi/SWsPAAP26Rq4qFnPp9a0KB8eNTU+CP9+bz+NS9tEiNHUo9XLEY5k2MT3sGDjoyeXiKAA="
+  },
+  "immeuble-saigon": {
+    "w": 1920,
+    "h": 1080,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAkAA4BaJZwAD42OJ6s6AAD+0Z9kGg4NF5DbrVFSXN3tZzpwPDBhpmdTWEy3dnlkZOaVrSR6EIOYTy/tFeOw8gAAAA=="
+  },
+  "foule-lanternes-hoian": {
+    "w": 1920,
+    "h": 1080,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQAgCdASoQAAkAA4BaJQBOj+AQVpgF9E8ajgAA/vMRySsnk27oLs9FcVLEwaiaiBMuJTuR7FDL8dxefuMoWCPWtBFARtqDM1EttbmQUIsOsHiBMUls0t3yPZJEkHN/AAA="
   }
 }

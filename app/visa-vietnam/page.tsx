@@ -198,6 +198,17 @@ export default async function Visa() {
                   de mise à jour figure en haut.
                 </p>
               </article>
+              <article className="guide__bloc">
+                <h3 className="d3">Si vous perdez le passeport sur place</h3>
+                <p>
+                  La dispense disparaît avec le tampon d&apos;entrée, et il faut
+                  un visa de sortie pour repartir.{" "}
+                  <a href="/blog/passeport-perdu-vietnam/">
+                    Les démarches, dans l&apos;ordre
+                  </a>
+                  .
+                </p>
+              </article>
             </div>
           </div>
         </section>

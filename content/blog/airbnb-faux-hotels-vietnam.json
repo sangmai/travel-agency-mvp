@@ -1,0 +1,159 @@
+{
+  "slug": "airbnb-faux-hotels-vietnam",
+  "title": "Airbnb et faux hôtels au Vietnam : réserver sans piège",
+  "description": "L'appartement refusé par l'immeuble, la page Facebook copiée, l'acompte envolé : les règles de 2026 et cinq vérifications à faire avant de payer un logement.",
+  "ogTitle": "Airbnb et faux hôtels au Vietnam : les pièges",
+  "ogDescription": "Un appartement peut être en ligne et interdit dans son immeuble. Une page d'hôtel peut être belle, vérifiée et fausse.",
+  "photo": "immeuble-saigon",
+  "photoAlt": "Façade d'un grand immeuble d'habitation de Hô Chi Minh-Ville la nuit, quelques balcons éclairés",
+  "datePublished": "2026-12-28",
+  "dateModified": "2026-12-28",
+  "author": "",
+  "chapo": "L'annonce existe. La chambre, pas toujours.",
+  "lede": "**Au Vietnam, un hôtel réservé sur une plateforme connue pose rarement problème. Les ennuis viennent de deux endroits : l'appartement loué dans un immeuble d'habitation, et la page Facebook qui imite un véritable hôtel.** Le premier peut vous laisser à la porte avec vos valises. La seconde prend l'acompte et disparaît. Les deux se repèrent avant de payer.",
+  "sections": [
+    {
+      "h2": "Airbnb au Vietnam : autorisé, mais pas partout",
+      "blocs": [
+        {
+          "p": "**La location courte durée n'est pas interdite dans le pays. C'est l'appartement en copropriété qui pose question, et la règle dépend de la ville et de l'immeuble.**"
+        },
+        {
+          "p": "Hô Chi Minh-Ville a changé de position en 2026. Depuis le 25 avril, la décision 19/2026 autorise de nouveau les séjours courts en appartement, [à plusieurs conditions](https://tuoitre.vn/dulichtphcm/luu-tru-ngan-ngay-trong-chung-cu-tp-hcm-quy-dinh-moi-va-nhung-dieu-can-biet-107113553.htm) : l'usage doit correspondre à celui prévu pour l'immeuble, le propriétaire s'enregistre comme hébergement touristique, et il déclare chaque voyageur, vietnamien ou étranger."
+        },
+        {
+          "p": "À Hanoï, ce sont encore la loi sur le logement de 2023, plus restrictive, et le règlement de chaque immeuble [qui s'appliquent](https://vietcetera.com/en/ho-chi-minh-city-re-allows-airbnb-in-apartments-with-tighter-control). Dans les deux villes, des syndics ont affiché leur propre interdiction. Une annonce peut donc être active, bien notée, et refusée par le gardien."
+        },
+        {
+          "tableau": {
+            "legende": "Ce que vous louez, et le risque",
+            "colonnes": [
+              "Logement",
+              "Risque de refus à l'arrivée",
+              "Notre lecture"
+            ],
+            "lignes": [
+              [
+                "Hôtel, ou appart-hôtel avec réception",
+                "Très faible",
+                "Le plus simple"
+              ],
+              [
+                "Maison d'hôte, homestay",
+                "Faible",
+                "Le propriétaire déclare lui-même"
+              ],
+              [
+                "Maison entière avec un hôte",
+                "Faible",
+                "Vérifier qu'il vous enregistre"
+              ],
+              [
+                "Appartement dans une tour d'habitation",
+                "Réel",
+                "À n'accepter qu'avec un écrit"
+              ]
+            ],
+            "note": "Lecture de notre part, à partir des règles ci-dessus. Il n'existe pas de statistique publique sur les refus."
+          }
+        }
+      ]
+    },
+    {
+      "h2": "Pourquoi on vous demande votre passeport",
+      "blocs": [
+        {
+          "p": "**Ce n'est pas une arnaque : c'est la loi, et c'est même bon signe.** Tout hébergement doit déclarer un étranger à la police dans les douze heures qui suivent son arrivée."
+        },
+        {
+          "p": "L'obligation pèse sur l'hébergeur, pas sur vous. Depuis décembre 2025, celui qui l'oublie risque [de 3 à 20 millions de dongs d'amende](https://lsvn.vn/nha-nghi-khach-san-khong-khai-bao-tam-tru-cho-khach-nuoc-ngoai-se-bi-phat-toi-20-trieu-dong-a166232.html) selon le nombre de clients, soit d'une centaine à plusieurs centaines d'euros. Le contrôle existe : à la mi-décembre 2026, dans le delta du fleuve Rouge, la police a dressé procès-verbal à une habitante qui avait reçu [trois proches suédois](https://vov.vn/phap-luat/bi-xu-phat-vi-khong-khai-bao-tam-tru-cho-nguoi-nuoc-ngoai-post1360332.vov) sans les déclarer."
+        },
+        {
+          "p": "Un hôte qui ne demande rien, ou qui propose de « ne pas s'embêter avec ça », n'est donc pas arrangeant. Il n'est probablement pas en règle. L'inverse compte aussi : donnez une photo du passeport, ou laissez-le scanner, puis récupérez-le. Il n'a pas à rester à la réception, et [un passeport égaré coûte plus d'une semaine](/blog/passeport-perdu-vietnam/)."
+        }
+      ]
+    },
+    {
+      "h2": "La fausse page d'hôtel : comment elle fonctionne",
+      "blocs": [
+        {
+          "p": "**Même nom, mêmes photos, mêmes avis : seule la destination du virement change.**"
+        },
+        {
+          "p": "Le scénario décrit par [les autorités vietnamiennes](https://mustsharenews.com/vietnam-tourists-fake-hotel/) est toujours le même. Une page copie celle d'un établissement réel et propose un tarif inférieur, valable quelques heures. L'acompte part par virement. On vous annonce ensuite une erreur de libellé et l'on réclame un second paiement « pour débloquer le remboursement ». Le vrai hôtel découvre l'affaire le jour de votre arrivée."
+        },
+        {
+          "p": "Les étrangers ne sont pas épargnés : une enseignante de l'université RMIT raconte avoir aidé [un touriste britannique piégé à Mui Ne](https://www.rmit.edu.vn/news/all-news/2025/apr/scammed-in-paradise-facebook-fraud-hits-vietnams-tourism-industry). Et le badge bleu ne prouve rien : une cliente a perdu [près de 40 000 dollars](https://e.vnexpress.net/news/travel/tourist-loses-40-000-after-booking-resort-rooms-through-fake-facebook-page-4846638.html) sur une page qui l'affichait."
+        },
+        {
+          "photo": "phuquoc"
+        }
+      ]
+    },
+    {
+      "h2": "Cinq vérifications avant de payer",
+      "blocs": [
+        {
+          "ol": [
+            "**Partez du site ou de la fiche cartographique de l'hôtel, jamais d'une publicité.** Appelez le numéro qui y figure et faites confirmer la réservation.",
+            "**Refusez le virement vers un compte au nom d'une personne.** C'est le signal le plus net. Une carte bancaire ou une plateforme laissent un recours ; un virement, presque aucun.",
+            "**Restez dans la messagerie de la plateforme.** Un hôte qui vous demande de payer « en direct, moins cher » vous retire votre seule protection.",
+            "**Pour un appartement, posez trois questions par écrit** : l'immeuble autorise-t-il les séjours courts ? êtes-vous enregistré comme hébergement touristique ? déclarez-vous mon passeport à la police ?",
+            "**Comparez l'adresse, pas le nom.** Des hôtels sans lien entre eux portent des noms presque identiques, en particulier dans le vieux quartier de Hanoï."
+          ]
+        },
+        {
+          "p": "La même méthode vaut pour une agence, y compris Jasmin Travel, qui opère nos circuits. Demandez la licence d'opérateur international et le nom exact de la société qui encaisse : ils doivent correspondre. Nous expliquons [comment vérifier une agence locale](/agence-de-voyage-vietnam/)."
+        }
+      ]
+    },
+    {
+      "h2": "Si c'est déjà arrivé",
+      "blocs": [
+        {
+          "ul": [
+            "**Refusé à la porte** : prévenez la plateforme tout de suite, depuis sa messagerie, avec une photo du règlement ou du gardien. Prenez un hôtel pour la nuit et gardez la facture.",
+            "**Acompte volé** : appelez votre banque dans l'heure pour contester ou rappeler le paiement, puis conservez toutes les captures d'écran. En France, la plainte pour escroquerie en ligne se dépose sur THESEE, depuis service-public.fr.",
+            "**On vous réclame un second paiement pour être remboursé** : c'est la suite de l'arnaque. Ne payez plus rien."
+          ]
+        },
+        {
+          "p": "Trouver une chambre le soir même est rarement difficile dans une ville vietnamienne, hors Tết et grands ponts. [Nos délais de réservation](/blog/reserver-a-l-avance-vietnam/) indiquent les dates où il ne faut pas improviser."
+        }
+      ]
+    },
+    {
+      "h2": "Quand l'appartement reste une bonne idée",
+      "blocs": [
+        {
+          "p": "**À partir d'une semaine au même endroit, avec des enfants ou pour travailler, une cuisine et un lave-linge changent le séjour.** Choisissez alors un appart-hôtel avec une réception : même confort, et l'enregistrement est fait."
+        },
+        {
+          "p": "Pour un circuit où l'on change d'étape tous les deux jours, l'appartement n'apporte rien. Il faut un hôte présent à chaque arrivée, personne ne garde les valises et le petit-déjeuner n'est pas compris. Si c'est la rencontre que vous cherchez, regardez plutôt [la nuit chez l'habitant](/blog/nuit-chez-l-habitant-vietnam/), en sachant ce qu'elle est vraiment."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Airbnb est-il légal au Vietnam ?",
+      "a": "Oui, mais sous conditions. L'hébergeur doit s'enregistrer et déclarer les voyageurs étrangers à la police. Pour un appartement en copropriété, l'immeuble doit aussi l'accepter. À Hô Chi Minh-Ville, la décision 19/2026 encadre ces locations depuis le 25 avril 2026."
+    },
+    {
+      "q": "Pourquoi un hôtel vietnamien garde-t-il mon passeport ?",
+      "a": "Il en a besoin pour déclarer votre séjour à la police dans les douze heures. Une photo ou un scan suffit : vous pouvez demander qu'il vous soit rendu aussitôt, et il vaut mieux le faire."
+    },
+    {
+      "q": "Comment savoir si une page Facebook d'hôtel est fausse ?",
+      "a": "Ne vous fiez ni aux photos ni au badge bleu. Appelez l'hôtel au numéro de son site officiel ou de sa fiche cartographique et faites confirmer la réservation. Un tarif très bas valable quelques heures et un virement vers un compte personnel sont les deux signaux les plus nets."
+    },
+    {
+      "q": "Que risque un voyageur si son hôte ne le déclare pas ?",
+      "a": "L'obligation et l'amende visent d'abord l'hébergeur. Pour vous, le risque est surtout pratique : un contrôle dans la soirée, des explications à fournir et un logement à quitter. Demandez confirmation de l'enregistrement le soir de l'arrivée."
+    },
+    {
+      "q": "Vaut-il mieux réserver un hôtel ou un Airbnb au Vietnam ?",
+      "a": "L'hôtel, dans la plupart des cas. Il est simple à déclarer, garde les bagages et sert un petit-déjeuner. L'appartement devient intéressant à partir d'une semaine au même endroit, de préférence dans une résidence avec réception."
+    }
+  ]
+}

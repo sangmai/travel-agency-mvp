@@ -1,0 +1,206 @@
+{
+  "slug": "passeport-perdu-vietnam",
+  "title": "Passeport perdu au Vietnam : que faire, et dans quel ordre",
+  "description": "Le laissez-passer du consulat ne suffit pas : il faut aussi un visa de sortie, cinq jours ouvrés au minimum. Les démarches dans l'ordre, et l'erreur à éviter.",
+  "ogTitle": "Passeport perdu au Vietnam : les démarches, dans l'ordre",
+  "ogDescription": "Police, consulat, immigration : trois guichets, un seul ordre possible, et un délai que personne ne peut raccourcir.",
+  "photo": "passeport-sac",
+  "photoAlt": "Main tenant un passeport au-dessus d'un sac de voyage en cuir posé sur le sol gris d'un aéroport",
+  "datePublished": "2026-12-28",
+  "dateModified": "2026-12-28",
+  "author": "",
+  "chapo": "Le consulat vous rend un document. Il ne vous rend pas le droit de sortir.",
+  "lede": "**Un passeport perdu au Vietnam retient rarement un voyageur moins d'une semaine, et ce n'est pas à cause du consulat.** Une fois le document français remplacé, il faut encore obtenir un visa de sortie auprès de l'immigration vietnamienne. Le ministère français des Affaires étrangères l'annonce à cinq jours ouvrés au minimum, et précise que ni l'ambassade ni le consulat ne peuvent raccourcir ce délai. Voici l'ordre à suivre, et l'erreur qui oblige à revenir en arrière.",
+  "sections": [
+    {
+      "h2": "Avant de déclarer : cherchez, mais une seule journée",
+      "blocs": [
+        {
+          "p": "**Une déclaration de perte ne s'annule pas.** Le passeport déclaré est invalidé et signalé au niveau international. S'il réapparaît le lendemain au fond d'un sac, il ne permet plus de passer une frontière : il faut le rendre à l'administration."
+        },
+        {
+          "p": "Avant d'aller au poste, faites donc le tour des endroits où un passeport reste au Vietnam sans être perdu :"
+        },
+        {
+          "ul": [
+            "**La réception de l'hôtel**, et celle de l'hôtel précédent. Le passeport y est demandé à l'arrivée pour déclarer votre séjour, et il n'est pas toujours rendu aussitôt.",
+            "**Le loueur de moto ou de vélo**, s'il l'a gardé en caution. C'est une mauvaise habitude à refuser dès le départ : laissez une somme d'argent ou une photocopie.",
+            "**Le coffre de la chambre**, la poche intérieure de la valise, la pochette des billets d'avion."
+          ]
+        },
+        {
+          "p": "En cas de vol certain, ne perdez pas cette journée : allez directement à la police."
+        }
+      ]
+    },
+    {
+      "h2": "Les trois étapes, dans le seul ordre qui marche",
+      "blocs": [
+        {
+          "p": "**Police, puis consulat, puis immigration. Chaque guichet réclame le papier du précédent.**"
+        },
+        {
+          "tableau": {
+            "legende": "Le parcours complet",
+            "colonnes": [
+              "Étape",
+              "Où",
+              "Ce que vous en retirez",
+              "Délai"
+            ],
+            "lignes": [
+              [
+                "1. Déclaration",
+                "Police du lieu de la perte ou du vol",
+                "Un procès-verbal vietnamien",
+                "Variable ; demandez-le le jour même"
+              ],
+              [
+                "2. Document de voyage",
+                "Ambassade à Hanoï ou consulat général à Hô Chi Minh-Ville",
+                "Un laissez-passer ou un passeport d'urgence",
+                "Variable : votre identité et votre nationalité sont vérifiées"
+              ],
+              [
+                "3. Visa de sortie",
+                "Service de l'immigration vietnamienne",
+                "Le droit de quitter le pays",
+                "Cinq jours ouvrés au minimum"
+              ]
+            ],
+            "note": "Le dernier délai est celui du ministère français. Il peut atteindre plusieurs semaines si la durée de séjour autorisée est dépassée."
+          }
+        },
+        {
+          "p": "Le délai du visa de sortie figure dans [les conseils officiels aux voyageurs](https://www.diplomatie.gouv.fr/fr/information-par-pays/vietnam/conseils-aux-voyageurs-entree-sejour). Additionnez les trois étapes et comptez un week-end au milieu : dix jours est une estimation prudente, qui est la nôtre et non un délai officiel. Ne rachetez donc pas de vol avant d'avoir le visa de sortie en main."
+        }
+      ]
+    },
+    {
+      "h2": "L'erreur qui coûte le plus cher : quitter la ville trop vite",
+      "blocs": [
+        {
+          "p": "**Le procès-verbal ne peut être établi que par la police de l'endroit où le passeport a disparu.** Le consulat d'Australie l'écrit [sans ambiguïté](https://hcmc.vietnam.embassy.gov.au/hchi/lostorstolenpassportsinvietnamlostorstolenpassportsinvietnam.html) : on ne peut pas le demander ailleurs, et l'immigration n'accepte pas de déclaration consulaire à la place."
+        },
+        {
+          "p": "La situation typique : le passeport disparaît à Hoi An, le voyageur panique et file à Hanoï voir son ambassade. Il doit alors revenir huit cents kilomètres au sud pour un papier. Restez sur place, obtenez le procès-verbal, partez ensuite."
+        },
+        {
+          "p": "Le ministère français prévient aussi que se faire comprendre peut être difficile, et qu'un commissariat [propose parfois d'enregistrer une perte plutôt qu'un vol](https://www.diplomatie.gouv.fr/fr/information-par-pays/vietnam/conseils-aux-voyageurs-securite). Il recommande d'insister, car la déclaration de vol est exigée pour obtenir le document de remplacement et servira à votre assurance. Faites-vous accompagner par quelqu'un qui parle vietnamien : la réception de l'hôtel, votre guide ou l'agence."
+        },
+        {
+          "p": "Demandez deux exemplaires tamponnés, et photographiez-les avant de sortir du poste."
+        }
+      ]
+    },
+    {
+      "h2": "Laissez-passer ou passeport d'urgence : lequel demander",
+      "blocs": [
+        {
+          "p": "**Pour rentrer en France, le laissez-passer. Pour aller dans un autre pays, le passeport d'urgence.**"
+        },
+        {
+          "tableau": {
+            "legende": "Les deux documents possibles",
+            "colonnes": [
+              "",
+              "Laissez-passer",
+              "Passeport d'urgence"
+            ],
+            "lignes": [
+              [
+                "À quoi il sert",
+                "Le seul retour en France",
+                "Se rendre dans un autre pays"
+              ],
+              [
+                "Validité",
+                "30 jours",
+                "1 an"
+              ],
+              [
+                "Coût relevé",
+                "55 €",
+                "45 €"
+              ]
+            ],
+            "note": "Usage : ministère des Affaires étrangères. Tarifs et validité du laissez-passer : Le Petit Journal, janvier 2025. À confirmer auprès du poste consulaire."
+          }
+        },
+        {
+          "p": "Les deux postes reçoivent sur rendez-vous, aux heures de bureau. [Le Petit Journal](https://lepetitjournal.com/hanoi/vol-ou-perte-de-son-passeport-au-vietnam-que-faire-390512) signale que la perte d'un passeport n'y est pas traitée comme une urgence hors de ces horaires. Il n'y a pas de guichet à Da Nang pour cette démarche : depuis le Centre, il faut prévoir le déplacement."
+        },
+        {
+          "p": "Apportez une pièce d'identité avec photo si vous en avez une autre, une copie du passeport perdu, des photos d'identité, le procès-verbal et la preuve de votre billet retour. Si votre vol fait escale, demandez à la compagnie si le pays de transit accepte un laissez-passer. Posez aussi la question avant tout vol intérieur."
+        },
+        {
+          "photo": "avion-noibai"
+        }
+      ]
+    },
+    {
+      "h2": "Le visa de sortie, l'étape dont personne ne parle",
+      "blocs": [
+        {
+          "p": "**Vous êtes entré sans visa ? Il vous en faut quand même un pour sortir.** La dispense de 45 jours est attachée au tampon d'entrée, et ce tampon est parti avec le passeport."
+        },
+        {
+          "p": "La demande se fait auprès de l'immigration, avec le nouveau document et le procès-verbal. Vérifiez l'adresse le jour même. Un [guide spécialisé](https://vietnamspot.ru/en/blog/vietnam-lost-passport) signale que le bureau de Hanoï a déménagé en juin 2026 et que l'ancienne adresse, rue Tran Phu, est fermée ; nous n'avons pas trouvé d'annonce officielle qui le confirme. Le ministère français donne le contact direct : foreigners@immigration.gov.vn, +84 24 3938 7320. Le même guide indique un coût d'environ 25 dollars."
+        },
+        {
+          "p": "Attention au calendrier : votre durée de séjour autorisée continue de courir pendant les démarches. Si la fin des 45 jours approche, dites-le dès le premier rendez-vous. La [page visa](/visa-vietnam/) rappelle comment ces jours se comptent."
+        }
+      ]
+    },
+    {
+      "h2": "Passeport abîmé : le même problème, avant le départ",
+      "blocs": [
+        {
+          "p": "**Une page déchirée ou un passeport passé à la machine peuvent vous arrêter à l'embarquement, et l'appréciation se fait au comptoir.** La compagnie doit vous ramener si le pays vous refuse : elle préfère souvent ne pas vous embarquer."
+        },
+        {
+          "p": "Regardez la page d'identité, la couture et la couverture deux mois avant de partir. Si un doute existe, faites-le remplacer : cela coûte un rendez-vous en mairie, pas un voyage. Et vérifiez la date, car le Vietnam demande six mois de validité à l'entrée."
+        }
+      ]
+    },
+    {
+      "h2": "Ce qui se prépare en cinq minutes",
+      "blocs": [
+        {
+          "ul": [
+            "**Une copie de la page d'identité**, envoyée à votre propre adresse électronique.",
+            "**Une photo du tampon d'entrée**, prise en sortant de l'aéroport. Elle prouve votre date d'arrivée.",
+            "**Une deuxième pièce d'identité** rangée ailleurs que le passeport : la carte d'identité suffit.",
+            "**Deux photos d'identité** au fond de la valise.",
+            "**Le passeport au coffre de l'hôtel**, comme le conseille le ministère, et une photocopie sur soi."
+          ]
+        },
+        {
+          "p": "Vérifiez enfin ce que votre assurance prévoit pour les nuits d'hôtel supplémentaires et le changement de vol : [les points à lire dans le contrat](/blog/assurance-vietnam/). Pour les vols à l'arraché, une façon classique de perdre un sac ici, [trois gestes suffisent](/blog/securite-vietnam/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Combien de temps faut-il pour quitter le Vietnam après la perte de son passeport ?",
+      "a": "Comptez rarement moins d'une semaine. Le visa de sortie demande à lui seul cinq jours ouvrés au minimum selon le ministère français des Affaires étrangères, auxquels s'ajoutent la déclaration à la police et la délivrance du document de voyage par l'ambassade ou le consulat. Dix jours est une estimation prudente."
+    },
+    {
+      "q": "Peut-on quitter le Vietnam avec un simple laissez-passer ?",
+      "a": "Non, pas seul. Le laissez-passer remplace le passeport, mais il ne contient ni visa ni tampon d'entrée. Il faut obtenir en plus un visa de sortie auprès de l'immigration vietnamienne avant de prendre l'avion."
+    },
+    {
+      "q": "Où déclarer la perte de son passeport au Vietnam ?",
+      "a": "Au poste de police de l'endroit où il a été perdu ou volé, et nulle part ailleurs : une autre ville ne peut pas établir le procès-verbal. Il faut ensuite aller à l'ambassade de France à Hanoï ou au consulat général à Hô Chi Minh-Ville."
+    },
+    {
+      "q": "J'ai retrouvé mon passeport après l'avoir déclaré perdu, puis-je l'utiliser ?",
+      "a": "Non. Un passeport déclaré perdu ou volé est invalidé et signalé à Interpol. Il ne permet plus de franchir une frontière et doit être restitué à l'administration française."
+    },
+    {
+      "q": "Faut-il garder son passeport sur soi au Vietnam ?",
+      "a": "Le ministère français conseille de le laisser au coffre de l'hôtel et de circuler avec une photocopie. Gardez-le en revanche avec vous, dans le bagage cabine, les jours de vol, de train et de changement d'hôtel."
+    }
+  ]
+}

@@ -586,5 +586,53 @@
       "licence": "Pexels",
       "page": "https://www.pexels.com/photo/woman-using-smartphone-on-busy-da-nang-street-40475251/"
     }
+  },
+  "passeport-sac": {
+    "file": "passeport-sac.jpg",
+    "alt": "Main tenant un passeport au-dessus d'un sac de voyage en cuir posé sur le sol gris d'un aéroport",
+    "place": "Aéroport",
+    "lat": 21,
+    "credit": {
+      "title": "Brown Leather Duffel Bag",
+      "author": "nappy",
+      "licence": "Pexels",
+      "page": "https://www.pexels.com/photo/brown-leather-duffel-bag-1058959/"
+    }
+  },
+  "macaque-danang": {
+    "file": "macaque-danang.jpg",
+    "alt": "Jeune macaque assis sur une grosse branche gravée de graffitis, dans la forêt de Da Nang",
+    "place": "Da Nang",
+    "lat": 16,
+    "credit": {
+      "title": "Rhesus Macaque Perched on Tree in Da Nang",
+      "author": "Karolina",
+      "licence": "Pexels",
+      "page": "https://www.pexels.com/photo/rhesus-macaque-perched-on-tree-in-da-nang-31390044/"
+    }
+  },
+  "immeuble-saigon": {
+    "file": "immeuble-saigon.jpg",
+    "alt": "Façade d'un grand immeuble d'habitation de Hô Chi Minh-Ville la nuit, quelques balcons éclairés",
+    "place": "Hô Chi Minh-Ville",
+    "lat": 10,
+    "credit": {
+      "title": "City Apartment Building at Night in Vietnam",
+      "author": "Flint Huynh",
+      "licence": "Pexels",
+      "page": "https://www.pexels.com/photo/city-apartment-building-at-night-in-vietnam-34047443/"
+    }
+  },
+  "foule-lanternes-hoian": {
+    "file": "foule-lanternes-hoian.jpg",
+    "alt": "Groupe serré de visiteurs, le soir, devant les lanternes colorées d'une boutique de Hoi An",
+    "place": "Hoi An",
+    "lat": 15,
+    "credit": {
+      "title": "Photo of People Standing Near Lighted Lanterns",
+      "author": "Quang Nguyen Vinh",
+      "licence": "Pexels",
+      "page": "https://www.pexels.com/photo/photo-of-people-standing-near-lighted-lanterns-2476637/"
+    }
   }
 }

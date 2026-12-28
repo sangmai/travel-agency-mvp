@@ -134,6 +134,10 @@ import aChezHabitant from "@/content/blog/nuit-chez-l-habitant-vietnam.json";
 import aPuLuong from "@/content/blog/pu-luong-montagne-quatre-heures-hanoi.json";
 import aProvinces from "@/content/blog/provinces-vietnam-fusion.json";
 import aVols from "@/content/blog/vols-paris-vietnam.json";
+import aPasseport from "@/content/blog/passeport-perdu-vietnam.json";
+import aMorsure from "@/content/blog/morsure-chien-singe-vietnam.json";
+import aLogement from "@/content/blog/airbnb-faux-hotels-vietnam.json";
+import aDecu from "@/content/blog/decu-par-le-vietnam.json";
 import aAout from "@/content/blog/vietnam-en-aout.json";
 import aPollution from "@/content/blog/pollution-hanoi.json";
 import aRegles from "@/content/blog/vapoteuse-batterie-medicaments-vietnam.json";
@@ -157,6 +161,10 @@ const GUIDES: Guide[] = [gQuandPartirAuVietnam, gBudgetVoyageVietnam, gVisaVietn
 /* Articles, newest first: the index shows them in that order and the sitemap
    reads their real modification date. */
 const ARTICLES: Article[] = [
+  aPasseport,
+  aMorsure,
+  aLogement,
+  aDecu,
   aAout,
   aPollution,
   aRegles,

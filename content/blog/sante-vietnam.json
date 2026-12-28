@@ -7,7 +7,7 @@
   "photo": "cuisine",
   "photoAlt": "Bánh tráng nướng sur le gril : galette de riz garnie d'œuf, de ciboule et de crevettes séchées, cuisine de rue vietnamienne",
   "datePublished": "2026-11-11",
-  "dateModified": "2026-12-24",
+  "dateModified": "2026-12-28",
   "author": "",
   "chapo": "Rien d'obligatoire en venant de France, plusieurs choses à préparer quand même.",
   "lede": "**Aucun vaccin n'est exigé pour entrer au Vietnam depuis la France, ce qui ne veut pas dire qu'il n'y a rien à préparer.** Ce qui relève du médecin — vaccins, paludisme, traitement de fond — se décide en consultation deux mois avant le départ, et nous ne nous y substituons pas. Ce qui relève du voyage — l'eau, la glace, les moustiques, les pharmacies, ce qu'on met dans sa trousse — est ce que nous voyons tous les jours, et c'est l'objet de cette page.",
@@ -26,6 +26,9 @@
         },
         {
           "p": "Emportez vos ordonnances, en français et de préférence avec les dénominations communes internationales. Un pharmacien vietnamien reconnaîtra « paracétamol » et pas un nom de marque française. Codéine, tramadol et certains somnifères sont limités et à déclarer : [les quantités admises](/blog/vapoteuse-batterie-medicaments-vietnam/)."
+        },
+        {
+          "p": "Posez-lui aussi la question de la rage, surtout avec des enfants ou pour un voyage à vélo. Elle est présente au Vietnam, et une morsure se traite le jour même : [les gestes et le vaccin](/blog/morsure-chien-singe-vietnam/)."
         }
       ]
     },

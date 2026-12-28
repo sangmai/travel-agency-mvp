@@ -251,6 +251,17 @@ export default async function VoyageEnFamille() {
                   non pas un confort mais une condition.
                 </p>
               </article>
+              <article className="guide__bloc">
+                <h3 className="d3">On regarde les animaux, on ne les touche pas</h3>
+                <p>
+                  Chiots, chats et singes attirent les enfants, et la rage est
+                  présente au Vietnam. Posez la règle avant le départ, et lisez{" "}
+                  <a href="/blog/morsure-chien-singe-vietnam/">
+                    ce qu&apos;il faut faire en cas de morsure
+                  </a>
+                  .
+                </p>
+              </article>
             </div>
           </div>
         </section>

@@ -7,7 +7,7 @@
   "photo": "hanoi",
   "photoAlt": "Vieille ville de Hanoï",
   "datePublished": "2026-10-28",
-  "dateModified": "2026-12-24",
+  "dateModified": "2026-12-28",
   "author": "",
   "faq": [
     {
@@ -45,6 +45,10 @@
     {
       "q": "Phu Quoc est-elle vraiment sans visa ?",
       "a": "Pour l'île seule, oui : toutes les nationalités y bénéficient d'une exemption de trente jours, à condition d'arriver directement de l'étranger ou par la zone de transit international d'un autre aéroport vietnamien. L'exemption ne vaut que pour Phu Quoc, ne se prolonge pas, et ne se transforme pas en visa sur place. Dès que l'itinéraire touche le continent, le régime général s'applique. C'est une règle d'île, pas une règle de pays."
+    },
+    {
+      "q": "Que devient ma dispense de visa si je perds mon passeport au Vietnam ?",
+      "a": "Elle disparaît avec le tampon d'entrée. Il faut un procès-verbal de la police locale, un document de voyage du consulat, puis un visa de sortie de l'immigration vietnamienne, soit cinq jours ouvrés au minimum pour cette dernière étape."
     }
   ]
 }
