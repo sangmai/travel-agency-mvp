@@ -1,0 +1,187 @@
+{
+  "slug": "sapa-ha-giang-ou-pu-luong",
+  "title": "Sapa, Ha Giang ou Pu Luong : quelle montagne choisir ?",
+  "description": "Trois montagnes, trois budgets de temps : deux nuits à Pu Luong, deux à Sapa, trois à Ha Giang plus la route. Le tableau pour trancher, sans les additionner.",
+  "ogTitle": "Sapa, Ha Giang ou Pu Luong : comment trancher",
+  "ogDescription": "La bonne question n'est pas la plus belle des trois. C'est le nombre de nuits que vous pouvez lui donner.",
+  "photo": "sapa-vallee",
+  "photoAlt": "Vallée de la région de Sapa vue d'en haut : hameaux, route en lacets et terrasses au pied de montagnes sombres",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "author": "",
+  "chapo": "On choisit souvent sur photo. Il vaut mieux choisir sur calendrier.",
+  "lede": "**Comptez cinq jours pour Ha Giang, trois pour Sapa ou Pu Luong, trajets compris.** Cette seule ligne élimine déjà une montagne sur trois dans la plupart des voyages. Le reste se joue sur le mois de départ, sur ce que vous supportez en matière de virages et de foule, et sur le confort que vous attendez le soir. Voici comment nous tranchons, et pourquoi en voir deux dans un voyage de quinze jours est presque toujours une erreur.",
+  "sections": [
+    {
+      "h2": "Le tableau pour décider",
+      "blocs": [
+        {
+          "p": "**Les trois ont des rizières en terrasses. Elles n'ont presque rien d'autre en commun.**"
+        },
+        {
+          "tableau": {
+            "legende": "Trois montagnes, côte à côte",
+            "colonnes": [
+              "",
+              "Sapa",
+              "Ha Giang",
+              "Pu Luong"
+            ],
+            "lignes": [
+              [
+                "Route depuis Hanoï",
+                "5 h 30",
+                "5 h 30 à 6 h, puis la boucle",
+                "4 h à 4 h 30"
+              ],
+              [
+                "Nuits utiles sur place",
+                "2",
+                "3",
+                "2"
+              ],
+              [
+                "Jours pris sur le voyage",
+                "3",
+                "5",
+                "3"
+              ],
+              [
+                "Paysage",
+                "Haute montagne, vallées profondes",
+                "Plateau de calcaire, cols, canyon",
+                "Vallées basses, hameaux, forêt"
+              ],
+              [
+                "Moisson",
+                "Début à fin septembre",
+                "Septembre",
+                "Début juin et fin septembre"
+              ],
+              [
+                "Fréquentation",
+                "Forte, ville touristique",
+                "Moyenne, motos nombreuses",
+                "Faible"
+              ],
+              [
+                "Meilleur hébergement",
+                "Hôtels de luxe",
+                "Maisons d'hôtes simples",
+                "Écolodges avec piscine"
+              ],
+              [
+                "Effort",
+                "Marche à la carte",
+                "Longues heures de route",
+                "Marche facile"
+              ]
+            ],
+            "note": "Les durées sont celles de notre base de trajets, en voiture. Les dates de moisson bougent d'une à deux semaines selon les années."
+          }
+        }
+      ]
+    },
+    {
+      "h2": "Sapa : la plus équipée, et la plus construite",
+      "blocs": [
+        {
+          "p": "**Choisissez Sapa si vous voulez de la vraie altitude et un vrai hôtel.** C'est la seule des trois où l'on dort dans un établissement de luxe, et la seule d'où l'on monte au Fansipan, le plus haut sommet du pays, en téléphérique."
+        },
+        {
+          "p": "Le revers se voit dès l'arrivée : une ville de béton, des chantiers, des rues commerçantes, et une foule vietnamienne et étrangère le week-end. Le Sapa des photos existe toujours, mais il commence à quelques kilomètres, dans les vallées. Dormir dans un village plutôt qu'en ville change tout le séjour."
+        },
+        {
+          "p": "Évitez-la de décembre à février si vous venez pour la vue : il y fait souvent moins de 10 °C, et la brume peut tout effacer pendant deux jours. Nous y envoyons peu de voyageurs, et nous disons pourquoi sur notre page [rizières en terrasses](/rizieres-vietnam/)."
+        }
+      ]
+    },
+    {
+      "h2": "Ha Giang : la plus spectaculaire, et la plus exigeante",
+      "blocs": [
+        {
+          "p": "**Choisissez Ha Giang si la montagne est la raison du voyage, pas une étape.** Le col de Ma Pi Leng et le plateau de Dong Van n'ont pas d'équivalent dans le pays."
+        },
+        {
+          "p": "Mais la boucle, c'est de la route : 5 h 30 de lacets rien qu'entre Ha Giang et Dong Van, et il faut y consacrer trois nuits. Avec de jeunes enfants ou un mal des transports sérieux, réfléchissez bien. Les hébergements y sont simples, quel que soit votre budget."
+        },
+        {
+          "p": "La plupart des récits parlent de moto. On peut très bien la faire [en voiture avec chauffeur](/blog/ha-giang-sans-moto/), et c'est souvent plus sage : un permis B [ne suffit pas pour conduire](/blog/permis-scooter-vietnam/). Les étrangers ont aussi besoin d'un permis de zone frontalière, que l'agence obtient pour vous."
+        }
+      ]
+    },
+    {
+      "h2": "Pu Luong : la plus simple à placer",
+      "blocs": [
+        {
+          "p": "**Choisissez Pu Luong si vous avez deux semaines et que la montagne n'est qu'une partie du voyage.** C'est la plus proche de Hanoï, elle s'enchaîne avec Ninh Binh ou Mai Chau, et elle donne deux moissons par an."
+        },
+        {
+          "p": "Elle ne vous donnera pas de haute montagne : les vallées sont basses, les reliefs doux. Quelqu'un qui rêve de sommets sera déçu. Quelqu'un qui rêve de marcher entre des maisons sur pilotis sans croiser un car sera content. Le détail est dans [Pu Luong, la montagne à quatre heures de Hanoï](/blog/pu-luong-montagne-quatre-heures-hanoi/)."
+        }
+      ]
+    },
+    {
+      "h2": "Selon votre voyage",
+      "blocs": [
+        {
+          "p": "**Le nombre de jours d'abord, le mois ensuite, les goûts à la fin.**"
+        },
+        {
+          "ul": [
+            "**Dix jours pour tout le pays :** Pu Luong, ou aucune. Une montagne de cinq jours vous coûterait la moitié du voyage.",
+            "**Quinze jours du nord au sud :** Pu Luong. Sapa si vous tenez à l'altitude et acceptez de retirer une étape.",
+            "**Quinze jours dans le Nord seulement :** Ha Giang, sans hésiter.",
+            "**Avec des enfants de moins de dix ans :** Pu Luong, pour les trajets courts et les piscines.",
+            "**En juin :** Pu Luong, pour sa première moisson.",
+            "**En septembre :** les trois sont superbes ; Ha Giang et Sapa sont alors très demandées, réservez tôt.",
+            "**D'octobre à décembre :** Ha Giang, pour les champs de sarrasin en fleur.",
+            "**En janvier ou février :** Pu Luong, moins haute, donc moins exposée au froid. Aucune des trois ne garantit la vue."
+          ]
+        },
+        {
+          "photo": "sarrasin"
+        },
+        {
+          "p": "Le calendrier complet, altitude par altitude, est dans [quand partir dans le Nord](/blog/quand-partir-nord-vietnam/)."
+        }
+      ]
+    },
+    {
+      "h2": "Pourquoi pas deux",
+      "blocs": [
+        {
+          "p": "**Parce que les relier coûte presque autant que d'y aller.** Sapa et Ha Giang se touchent sur la carte ; sur le terrain, passer de l'une à l'autre prend une journée de petites routes. Pu Luong est de l'autre côté de Hanoï. Ajoutez les nuits, et deux montagnes occupent une bonne semaine."
+        },
+        {
+          "p": "Avec trois semaines, ou un voyage réservé au Nord, la combinaison devient raisonnable. En dessous, elle remplace la baie, Hué ou Hoi An par des paysages voisins de ceux que vous venez de voir. C'est la première coupe que nous proposons quand [un itinéraire est trop chargé](/blog/itineraire-vietnam-trop-charge/)."
+        },
+        {
+          "p": "Deux de nos circuits partent de ce raisonnement : [Montagnes et baies du Nord](/circuit-vietnam/montagnes-et-baies-du-nord/) passe par Pu Luong, [Ha Giang, Cao Bang et Ba Be](/circuit-vietnam/vietnam-authentique-hors-sentiers/) fait le plateau en voiture. Pour vérifier que votre montagne tient dans vos dates, essayez [l'outil d'itinéraire](/organiser-son-voyage-au-vietnam/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Sapa ou Ha Giang : laquelle choisir ?",
+      "a": "Sapa si vous avez trois jours et tenez au confort. Ha Giang si vous en avez cinq et que la montagne est le but du voyage : les paysages y sont plus spectaculaires, mais la route est longue et les hébergements simples."
+    },
+    {
+      "q": "Sapa ou Pu Luong ?",
+      "a": "Pu Luong pour le calme, les trajets courts et les hameaux ; Sapa pour l'altitude, le Fansipan et les hôtels de luxe. Pu Luong s'intègre plus facilement à un voyage de quinze jours."
+    },
+    {
+      "q": "Peut-on faire Sapa et Ha Giang dans le même voyage ?",
+      "a": "Oui, avec trois semaines ou un voyage consacré au Nord. Comptez une bonne semaine pour les deux. Dans un voyage de quinze jours du nord au sud, il faudrait sacrifier la baie ou le Centre."
+    },
+    {
+      "q": "Sapa est-elle trop touristique ?",
+      "a": "La ville, oui, surtout le week-end. Les vallées alentour restent belles, à condition de dormir dans un village et de marcher plutôt que de rester au centre."
+    },
+    {
+      "q": "Quelle montagne en hiver ?",
+      "a": "De décembre à février, Sapa et Ha Giang descendent souvent sous 10 °C, avec de la brume. Pu Luong, plus basse, est plus douce, mais ses terrasses sont nues."
+    }
+  ]
+}

@@ -634,5 +634,53 @@
       "licence": "Pexels",
       "page": "https://www.pexels.com/photo/photo-of-people-standing-near-lighted-lanterns-2476637/"
     }
+  },
+  "car-crepuscule": {
+    "file": "car-crepuscule.jpg",
+    "alt": "Autocar blanc vu de l'arrière sur une voie rapide de Hô Chi Minh-Ville, sous un ciel orange de fin de journée",
+    "place": "Hô Chi Minh-Ville",
+    "lat": 10,
+    "credit": {
+      "title": "White Bus Traveling on Road at Sunset",
+      "author": "Vietnam Tri Duong Photographer",
+      "licence": "Pexels",
+      "page": "https://www.pexels.com/photo/white-bus-traveling-on-road-at-sunset-25424403/"
+    }
+  },
+  "scooters-hanoi": {
+    "file": "scooters-hanoi.jpg",
+    "alt": "Rangée de scooters garés contre un mur de pierre décoré de drapeaux vietnamiens, à Hanoï",
+    "place": "Hanoï",
+    "lat": 21,
+    "credit": {
+      "title": "Street Scene with Colorful Scooters and Cafe Decor",
+      "author": "Nguyen Ngoc Tien",
+      "licence": "Pexels",
+      "page": "https://www.pexels.com/photo/street-scene-with-colorful-scooters-and-cafe-decor-32381153/"
+    }
+  },
+  "sapa-vallee": {
+    "file": "sapa-vallee.jpg",
+    "alt": "Vallée de la région de Sapa vue d'en haut : hameaux, route en lacets et terrasses au pied de montagnes sombres",
+    "place": "Sapa",
+    "lat": 22,
+    "credit": {
+      "title": "A view of a valley with mountains and houses",
+      "author": "Lucas Tran",
+      "licence": "Pexels",
+      "page": "https://www.pexels.com/photo/a-view-of-a-valley-with-mountains-and-houses-27629338/"
+    }
+  },
+  "laichau-vallee": {
+    "file": "laichau-vallee.jpg",
+    "alt": "Ville de Lai Chau dans sa vallée, dans le Nord-Ouest du Vietnam, sous une nappe de nuages bas",
+    "place": "Lai Chau",
+    "lat": 22,
+    "credit": {
+      "title": "Aerial View of Lai Chau City, Vietnam",
+      "author": "Quang Nguyen Vinh",
+      "licence": "Pexels",
+      "page": "https://www.pexels.com/photo/aerial-view-of-lai-chau-city-vietnam-14036110/"
+    }
   }
 }

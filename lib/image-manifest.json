@@ -687,5 +687,57 @@
       1920
     ],
     "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQAgCdASoQAAkAA4BaJQBOj+AQVpgF9E8ajgAA/vMRySsnk27oLs9FcVLEwaiaiBMuJTuR7FDL8dxefuMoWCPWtBFARtqDM1EttbmQUIsOsHiBMUls0t3yPZJEkHN/AAA="
+  },
+  "car-crepuscule": {
+    "w": 1920,
+    "h": 1080,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAQCdASoQAAkAA4BaJbACdAEQYLvT2dAA/ie4/uvIQ1chO1ESFyN6FiWqEagVTCBcgza+Gks626BSHsunZW7LuScnO3IMtbpM516nHdPAV5XiBPDoLJU5OlsYoTmjgH8AAA=="
+  },
+  "scooters-hanoi": {
+    "w": 1920,
+    "h": 1080,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAkAA4BaJYwCdAEQUNS06ugA/bqftjbZR+RkfD5Dvy3HOZ/d3YTYfE+jYshAMf858AZ5Kk7796drQDlVmOrcTlXZzDwN+i1AAA=="
+  },
+  "sapa-vallee": {
+    "w": 1920,
+    "h": 1080,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoQAAkAA4BaJYwCw7EU+Gm4WgoAAP70SWaT8jHu/7TJ+pbCCFtHJrQQX9dudtcyBSp42vtXQsaQAAAA"
+  },
+  "laichau-vallee": {
+    "w": 1920,
+    "h": 1080,
+    "widths": [
+      256,
+      384,
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAkAA4BaJYgCdAD0RoDJgAD+hByPASq4I1fSvyMKpd2XAooPSMRGJnKaoZBw0618P8tRthfiilIIQCvaWrizRVWQAA=="
   }
 }

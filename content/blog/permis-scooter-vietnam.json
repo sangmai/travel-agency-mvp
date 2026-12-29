@@ -1,0 +1,190 @@
+{
+  "slug": "permis-scooter-vietnam",
+  "title": "Scooter au Vietnam : votre permis français suffit-il ?",
+  "description": "Avec un permis B, non. Le permis international coûte 7,25 € et se demande un mois avant, mais il ne crée pas la catégorie moto. Amendes, assurance, choix.",
+  "ogTitle": "Conduire un scooter au Vietnam avec un permis français",
+  "ogDescription": "Le loueur ne vous demandera rien. La police et votre assureur, si.",
+  "photo": "scooters-hanoi",
+  "photoAlt": "Rangée de scooters garés contre un mur de pierre décoré de drapeaux vietnamiens, à Hanoï",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "author": "",
+  "chapo": "Le loueur vous tend les clés contre un passeport. Cela ne dit rien de votre droit de conduire.",
+  "lede": "**Pour conduire un scooter de plus de 50 cm³ au Vietnam, il faut un permis français qui couvre la moto, accompagné d'un permis international.** Le permis B seul ne suffit pas, même traduit, même avec un permis international. Presque aucun loueur ne vous le dira. L'amende n'est pas le vrai problème : c'est l'assurance, qui peut refuser de payer après un accident. Voici comment savoir où vous en êtes, en regardant simplement le dos de votre permis.",
+  "sections": [
+    {
+      "h2": "Regardez le dos de votre permis",
+      "blocs": [
+        {
+          "p": "**Le permis international traduit vos droits ; il n'en ajoute aucun.** Tout dépend donc des catégories déjà inscrites sur votre permis français."
+        },
+        {
+          "tableau": {
+            "legende": "Où en êtes-vous ?",
+            "colonnes": [
+              "Votre permis français",
+              "Avec le permis international, au Vietnam"
+            ],
+            "lignes": [
+              [
+                "B seulement",
+                "Non pour un scooter de plus de 50 cm³"
+              ],
+              [
+                "B + formation de 7 heures pour les 125",
+                "Très incertain : ne comptez pas dessus"
+              ],
+              [
+                "A1",
+                "Oui jusqu'à 125 cm³"
+              ],
+              [
+                "A2 ou A",
+                "Oui ; vérifiez la cylindrée du véhicule loué"
+              ]
+            ],
+            "note": "Lecture d'un voyageur en court séjour, avec permis français et permis international présentés ensemble. En cas de doute sur votre catégorie, interrogez l'autorité vietnamienne ou votre assureur par écrit."
+          }
+        },
+        {
+          "p": "La ligne qui surprend est la deuxième. En France, un titulaire du permis B depuis deux ans peut conduire une 125 après [sept heures de formation](https://www.service-public.gouv.fr/particuliers/vosdroits/F45). Mais il reçoit une attestation, pas une catégorie A1. Devant un policier vietnamien ou un expert d'assurance, vous présentez un permis B et un papier en français."
+        },
+        {
+          "p": "Vérifiez aussi ce que vous louez. Beaucoup de scooters proposés aux visiteurs font 110 ou 125 cm³, mais certains modèles dépassent 125, et le seuil change tout : la catégorie exigée comme l'amende."
+        }
+      ]
+    },
+    {
+      "h2": "Le permis international : 7,25 €, et un mois d'avance",
+      "blocs": [
+        {
+          "p": "**Le ministère des Affaires étrangères est net : il faut [le permis international joint au permis français](https://www.diplomatie.gouv.fr/fr/information-par-pays/vietnam/conseils-aux-voyageurs-informations-utiles).** L'un sans l'autre ne vaut rien."
+        },
+        {
+          "ul": [
+            "**Où.** En ligne, sur le site de France Titres (ANTS). C'est [la voie officielle](https://www.service-public.gouv.fr/particuliers/vosdroits/F11534).",
+            "**Combien.** 7,25 €, frais d'envoi compris.",
+            "**Quand.** Au moins un mois avant le départ. Comptez environ quinze jours de réception après la validation du dossier.",
+            "**Avec quoi.** Pièce d'identité, justificatif de domicile, permis en cours de validité, photo-signature numérique."
+          ]
+        },
+        {
+          "p": "Il doit être demandé depuis la France : une fois à Hanoï, c'est trop tard. Méfiez-vous des sites qui vendent un « permis international » en vingt-quatre heures : ces documents [n'ont aucune valeur légale](https://vietcetera.com/en/why-many-foreigners-ride-illegally-in-vietnam-without-realizing-it)."
+        },
+        {
+          "p": "Un mot pour vos compagnons de route : le Vietnam reconnaît les permis internationaux de la [convention de Vienne de 1968](https://vietcetera.com/en/why-many-foreigners-ride-illegally-in-vietnam-without-realizing-it), pas ceux de la convention de Genève de 1949. Un ami américain ou canadien n'est donc pas en règle avec le sien."
+        }
+      ]
+    },
+    {
+      "h2": "Ce que vous risquez au contrôle",
+      "blocs": [
+        {
+          "p": "**De 2 à 4 millions de dongs jusqu'à 125 cm³, de 6 à 8 millions au-delà.**"
+        },
+        {
+          "tableau": {
+            "legende": "Amendes prévues par le décret 168/2024",
+            "colonnes": [
+              "Situation",
+              "Amende",
+              "En euros, environ"
+            ],
+            "lignes": [
+              [
+                "Sans permis valable, jusqu'à 125 cm³",
+                "2 à 4 millions de dongs",
+                "65 à 130 €"
+              ],
+              [
+                "Sans permis valable, plus de 125 cm³",
+                "6 à 8 millions de dongs",
+                "195 à 260 €"
+              ],
+              [
+                "Permis valable, mais oublié à l'hôtel",
+                "200 000 à 300 000 dongs",
+                "6 à 10 €"
+              ]
+            ],
+            "note": "Montants relevés dans [une synthèse juridique vietnamienne](https://thuviennhadat.vn/phap-luat/nghi-dinh-168-doi-voi-xe-may-10-muc-phat-can-biet-632712.html). Un permis « qui ne correspond pas au véhicule conduit » est traité comme une absence de permis. Le décret a été modifié en août 2026 ; nous n'avons pas trouvé de changement de ces montants."
+          }
+        },
+        {
+          "p": "S'y ajoute l'alcool, avec une règle plus simple qu'en France : [zéro](https://www.diplomatie.gouv.fr/fr/information-par-pays/vietnam/conseils-aux-voyageurs-informations-utiles). Une bière au déjeuner suffit à être en infraction. Le casque est obligatoire, passager compris."
+        },
+        {
+          "p": "Les contrôles visent aussi les étrangers, en particulier dans les stations balnéaires. À Phan Thiet, où deux étrangers se sont tués en novembre 2024 dans une collision entre leurs deux motos, la police a demandé aux loueurs de [ne plus louer sans permis adapté](https://e.vnexpress.net/news/news/traffic/foreigners-renting-motorbikes-without-licenses-pose-traffic-risks-4825610.html)."
+        }
+      ]
+    },
+    {
+      "h2": "L'assurance, le vrai sujet",
+      "blocs": [
+        {
+          "p": "**Une amende de 100 € se paie. Un rapatriement refusé, non.** De nombreux contrats excluent les deux-roues, ou ne couvrent l'accident que si vous aviez un permis valable dans le pays."
+        },
+        {
+          "p": "Trois questions à poser à votre assureur par courriel, en gardant la réponse :"
+        },
+        {
+          "ul": [
+            "Suis-je couvert comme **conducteur** d'un deux-roues, et jusqu'à quelle cylindrée ?",
+            "Quel permis exigez-vous au Vietnam ?",
+            "Suis-je couvert comme **passager** d'un moto-taxi ?"
+          ]
+        },
+        {
+          "p": "La carte bancaire haut de gamme ne règle pas la question : sa notice contient les mêmes clauses. Et les dommages causés à autrui sont un sujet distinct des frais médicaux. Tout est détaillé dans [l'assurance voyage pour le Vietnam](/blog/assurance-vietnam/)."
+        },
+        {
+          "p": "Côté véhicule, demandez au loueur le certificat d'assurance obligatoire et la carte d'immatriculation. Et ne laissez jamais votre passeport en caution : une somme d'argent ou une copie suffit. S'il disparaît, [les démarches prennent plus d'une semaine](/blog/passeport-perdu-vietnam/)."
+        }
+      ]
+    },
+    {
+      "h2": "Si vous n'êtes pas en règle : quatre solutions",
+      "blocs": [
+        {
+          "p": "**Aucune ne vous prive du paysage.**"
+        },
+        {
+          "ul": [
+            "**Le moto-taxi par application**, casque fourni et prix affiché. En ville, c'est imbattable : voir [Grab et les taxis](/blog/grab-taxi-vietnam/).",
+            "**La moto avec conducteur**, dite *easy rider*. Vous êtes passager, aucun permis ne vous est demandé. Vérifiez votre couverture.",
+            "**Le vélo**, idéal autour de Hoi An, de Ninh Binh ou de Mai Chau. Attention aux modèles électriques puissants, qui peuvent relever d'une autre catégorie.",
+            "**La voiture avec chauffeur**, pour les cols. C'est notre choix pour [la boucle de Ha Giang](/blog/ha-giang-sans-moto/)."
+          ]
+        },
+        {
+          "p": "Et si vous êtes en règle ? Alors conduisez, mais pas à Hanoï ni à Saïgon pour commencer, pas de nuit, et pas sur la première route de montagne venue. Emportez votre propre casque : le ministère juge ceux vendus sur place [de qualité aléatoire](https://www.diplomatie.gouv.fr/fr/information-par-pays/vietnam/conseils-aux-voyageurs-securite)."
+        },
+        {
+          "p": "Nos circuits se font avec chauffeur, ce qui évacue la question. Si vous tenez à une journée à moto, dites-le dans votre demande : [nous verrons ce qui est possible avec un conducteur](/#devis)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Peut-on conduire un scooter au Vietnam avec un permis B français ?",
+      "a": "Non, pas au-delà de 50 cm³. Le permis international ne fait que traduire les catégories de votre permis : s'il ne porte que la catégorie B, il ne vous autorise pas à conduire un scooter de 110 ou 125 cm³."
+    },
+    {
+      "q": "Le permis international est-il obligatoire au Vietnam ?",
+      "a": "Oui. Le ministère français des Affaires étrangères demande le permis international joint au permis français. Il coûte 7,25 €, se demande en ligne auprès de France Titres, au moins un mois avant le départ."
+    },
+    {
+      "q": "Quelle est l'amende pour conduite sans permis au Vietnam ?",
+      "a": "De 2 à 4 millions de dongs jusqu'à 125 cm³, soit environ 65 à 130 €, et de 6 à 8 millions au-delà, soit environ 195 à 260 €. Un permis qui ne correspond pas au véhicule est traité comme une absence de permis."
+    },
+    {
+      "q": "La formation 125 de sept heures est-elle valable au Vietnam ?",
+      "a": "Ne comptez pas dessus. Elle donne une attestation française, pas la catégorie A1 sur votre permis. Demandez à votre assureur une réponse écrite avant de louer."
+    },
+    {
+      "q": "Les loueurs vérifient-ils le permis ?",
+      "a": "Rarement. Qu'un loueur vous remette un scooter ne vous donne aucun droit de le conduire, et ne vous protège ni au contrôle ni auprès de votre assurance."
+    }
+  ]
+}
